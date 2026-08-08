@@ -1,0 +1,222 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-hd-home-platform-artwork-revision-20260808",
+  "created_at": "2026-08-08T21:36:14Z",
+  "manifest_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_HD_Home_Platform_Artwork_Revision_Authorization_2026-08-08.json",
+  "authorization": {
+    "handoff_commit": "dba641313b88ae374ba2db9c16b8c1f061572f84",
+    "handoff_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_HD_Home_Platform_Artwork_Revision_Authorization_2026-08-08.json",
+    "prior_hd_result_commit": "23c995349804ce80002cf6975010e1da527fb789",
+    "prior_hd_result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_HD_Image_Derived_Wordmark_Particle_Revision_Result_2026-08-08.json",
+    "prior_target_commit": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+    "owner_decision": "owner-authorized artwork revision",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "status": "PASS",
+  "status_summary": "The exact owner-downloaded HD artwork replaced the prior single-line source on the specified governed branch. Literal and adaptive image-derived targets preserve the complete blAIne / Home Platform composition; native 1280x800 runtime and deterministic 1920x1080 evidence passed. Main was not changed and owner visual acceptance remains pending.",
+  "repository": {
+    "name": "blainesmith33/blAIne_av_studio",
+    "branch": "gacp/blaine-av-studio-hd-home-platform-artwork-revision-20260808",
+    "base_commit": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+    "implementation_parent": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+    "implementation_commit": "76071acbc96323079292111c12a26e88f2681938",
+    "authoritative_main_baseline": "790798904db67391961644504cb98468d060782f"
+  },
+  "source_artwork": {
+    "owner_path": "/home/deck/Downloads/ChatGPT Image Aug 8, 2026, 02_21_28 PM.png",
+    "repository_path": "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+    "media_type": "image/png",
+    "byte_count": 911433,
+    "dimensions": "1672x941",
+    "source_pixel_format": "8-bit RGB",
+    "decoded_pixel_format": "RGBA with alpha 255 for all 1573352 pixels",
+    "sha256": "36f72f7ff66d717987452083970deede81d1441411ebb09dee898e6f24266f66",
+    "byte_identity_verified": true,
+    "content_inspection": "The exact file is materially higher resolution than 369x121 and contains the expected stylized blAIne primary line over Home Platform, dark charcoal background, pale outer letters, cyan/blue AI, and blue glow.",
+    "publication_basis": "The governing handoff explicitly authorizes the exact local source and its byte-identical tracked copy; no broader rights claim is made."
+  },
+  "density_modes": {
+    "meaningful_visible_pixel_rule": "alpha >= 16 and maximum RGB-channel distance > 16 from the rounded four-corner background average RGBA (2,3,5,255)",
+    "literal": {
+      "sampling": "one target at the exact center of every meaningful visible source pixel",
+      "particle_count": 120397,
+      "cyan_region_count": 57044,
+      "primary_line_target_count": 110646,
+      "home_platform_target_count": 9751,
+      "source_rgba_preserved": true
+    },
+    "adaptive": {
+      "sampling": "one target per occupied 2x2 source block, selecting the strongest-background-contrast actual source pixel with row-major tie breaking",
+      "particle_count": 31282,
+      "cyan_region_count": 14521,
+      "source_rgba_preserved": true
+    }
+  },
+  "rendering": {
+    "behavior_preserved": "fixed-seed scatter, four-second assembly, assembled hold, deterministic restart, resizing, native fullscreen, off-screen capture, and clean exit",
+    "placement": "normalized centered 90-percent aspect fit using the 1672:941 source ratio against actual drawable or capture dimensions",
+    "background": "render clear color now derives from the same four-corner average used by extraction",
+    "batching": "one SDL_RenderGeometry submission for bounded cyan glow and one for all particles per frame",
+    "highest_fidelity_practical_mode": "literal",
+    "dependencies_changed": false,
+    "dependencies": [
+      "SteamOS sdl2-compat 2.32.56-2, Zlib license",
+      "libpng 1.6.58, libpng-2.0 license",
+      "zlib 1.3.1"
+    ],
+    "vendored": false,
+    "operating_system_mutated": false
+  },
+  "implemented": [
+    "replaced the tracked source PNG with a byte-identical copy of the exact owner download",
+    "retained the existing deterministic foreground rule after verifying it excludes background texture while preserving both text lines and cyan glow",
+    "updated source-characteristic, literal/adaptive count, two-line coverage, coordinate, color, motion, restart, and invalid-input test expectations",
+    "made window and capture background clearing source-derived instead of tied to the prior image's color",
+    "updated the window title and narrowly scoped usage/provenance/performance documentation",
+    "produced inspected literal-mode assembled evidence at native 1280x800 and deterministic 1920x1080",
+    "preserved prior proof and revision branches, architecture, dependencies, density modes, batching, controls, and main"
+  ],
+  "changed_files": [
+    "README.md",
+    "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+    "apps/wordmark-demo/src/main.cpp",
+    "docs/evidence/wordmark-home-platform-literal-1280x800.png",
+    "docs/evidence/wordmark-home-platform-literal-1920x1080.png",
+    "docs/wordmark-particle-proof.md",
+    "tests/wordmark_scene_tests.cpp"
+  ],
+  "evidence": [
+    {
+      "path": "docs/evidence/wordmark-home-platform-literal-1280x800.png",
+      "mode": "literal",
+      "dimensions": "1280x800",
+      "sha256": "ed77c1778d26bfdbe27ee9cf21274a114e747c9a699a3d64b3abf70a09a2d3d2"
+    },
+    {
+      "path": "docs/evidence/wordmark-home-platform-literal-1920x1080.png",
+      "mode": "literal",
+      "dimensions": "1920x1080",
+      "sha256": "c1dcbc1732202efcf48cc8a102a68f274793083826d364d43d205a35c3059dfe"
+    }
+  ],
+  "validation": [
+    {
+      "name": "bootstrap-and-governed-state",
+      "status": "PASS",
+      "evidence": "Read both AGENTS files, the complete workflow, exact handoff, and prior HD result; verified identities/remotes, clean tracked state, required base/upstream at 550b2e85f22eec935eafcd88411beff0c0cc616a, and target main at 790798904db67391961644504cb98468d060782f."
+    },
+    {
+      "name": "source-integrity-and-content-gate",
+      "status": "PASS",
+      "evidence": "Verified the exact unambiguous local path as a readable 911,433-byte 1672x941 RGB PNG. Visual inspection confirmed the complete expected two-line composition. Source and tracked copy passed cmp and matched SHA-256 36f72f7ff66d717987452083970deede81d1441411ebb09dee898e6f24266f66."
+    },
+    {
+      "name": "required-base-preflight",
+      "status": "PASS",
+      "evidence": "Before modification, a fresh release configure/build passed both existing CTests and the studio smoke check at exact base commit 550b2e85f22eec935eafcd88411beff0c0cc616a."
+    },
+    {
+      "name": "clean-release-build-and-ctest",
+      "status": "PASS",
+      "evidence": "A final fresh disposable Ninja release build compiled all 13 targets with GCC 15.2.0 and no warnings; CTest passed particle-core and wordmark-scene, 2 of 2."
+    },
+    {
+      "name": "focused-extraction-and-scene-tests",
+      "status": "PASS",
+      "evidence": "Tests verified 1672x941 RGB-to-RGBA decoding, 1573352 opaque decoded pixels, corner background (2,3,5,255), 120397 literal and 31282 adaptive targets, 57044 literal cyan targets, 110646 primary-line and 9751 Home Platform targets, source RGBA preservation, native/1080p aspect fit and bounds, deterministic motion/draw data/restart, alpha rule, missing PNG, and invalid dimensions."
+    },
+    {
+      "name": "deterministic-repeat",
+      "status": "PASS",
+      "evidence": "The complete focused test executable passed ten consecutive runs. Two separate literal 1920x1080 BMP captures were byte-identical at SHA-256 08cb97fab789b7b70e5ab3a12083ede8006693b7067e60b1a81cce0c0eaebbc9."
+    },
+    {
+      "name": "address-and-undefined-behavior-sanitizers",
+      "status": "PASS",
+      "evidence": "Particle-core and Home Platform image-derived tests passed under AddressSanitizer and UndefinedBehaviorSanitizer with leak detection disabled because LeakSanitizer cannot operate under the SDK sandbox's ptrace confinement."
+    },
+    {
+      "name": "studio-and-demo-smoke",
+      "status": "PASS",
+      "evidence": "The studio reported version 0.0.1 and successful engine initialization. Demo help preserved literal/adaptive selection, native presentation, capture sizing, restart, fullscreen/resize, and exit controls."
+    },
+    {
+      "name": "steam-deck-literal-native-runtime",
+      "status": "PASS",
+      "evidence": "Highest-fidelity literal mode opened in the active SteamOS Wayland session with actual drawable 1280x800, rendered 120397 particles using two submissions, captured after the assembled hold, and exited cleanly: 216 frames, 24.120 ms average, 124.854 ms maximum observed frame interval including startup/capture work."
+    },
+    {
+      "name": "steam-deck-adaptive-native-runtime",
+      "status": "PASS",
+      "evidence": "Adaptive mode opened at actual drawable 1280x800, rendered 31282 particles using two submissions, preserved both text lines in inspected output, captured, and exited cleanly: 449 frames, 11.215 ms average, 25.847 ms maximum observed frame interval."
+    },
+    {
+      "name": "deterministic-1080p-rendering",
+      "status": "PASS",
+      "evidence": "Literal mode produced and repeated a 1920x1080 off-screen assembled framebuffer using the same source-derived targets and proportions while the Deck window remained native; the documented capture run measured 23.758 ms average and 63.093 ms maximum observed frame interval."
+    },
+    {
+      "name": "visual-evidence-inspection",
+      "status": "PASS",
+      "evidence": "The 1280x800 and 1920x1080 evidence images were dimension-checked and visually inspected. Both clearly show blAIne over Home Platform with source typography, exact wording/capitalization, correct spacing, pale outer letters, cyan AI, bounded glow, unchanged aspect ratio, no clipping, no missing letter regions, and no obvious coarse-grid loss at normal size. This is evidence, not owner acceptance."
+    },
+    {
+      "name": "dependency-and-linkage-review",
+      "status": "PASS",
+      "evidence": "Linkage remained SDL2-compatible runtime, libpng, zlib, and standard runtime only. No dependency, license, vendoring, or operating-system state changed."
+    },
+    {
+      "name": "scope-safety-and-exclusions",
+      "status": "PASS",
+      "evidence": "The exact seven-file staged scope was within the handoff allowlist and passed git diff --check and sensitive-content scanning. Generated build output and agent-local directories remained ignored/untracked. No excluded subsystem, material behavior, architecture work, dependency change, destructive Git action, or main merge occurred."
+    },
+    {
+      "name": "post-publication-synchronization",
+      "status": "PASS",
+      "evidence": "Local HEAD, configured upstream, and remote working branch resolved to 76071acbc96323079292111c12a26e88f2681938; required base branch remained 550b2e85f22eec935eafcd88411beff0c0cc616a; main remained 790798904db67391961644504cb98468d060782f; tracked worktree and index were clean."
+    }
+  ],
+  "confirmed_exclusions": [
+    "no merge into target main",
+    "no deletion or history rewrite of prior proof or revision branches",
+    "no general renderer, broad backend redesign, GPU simulation, shader system, 3D, or unrelated post-processing architecture",
+    "no editor, timeline, audio, audio reactivity, project I/O, AI authoring, export, deployment, networking, or asset-library architecture",
+    "no sand, smoke, wind, turbulence, dispersal, or other new particle-material behavior",
+    "no package installation, vendored dependency, force-push, amend, squash, rebase, branch deletion, or destructive action",
+    "no final visual acceptance or merge authorization on behalf of the owner"
+  ],
+  "visual_review": {
+    "self_accepted": false,
+    "owner_review_required": true,
+    "assessment": "The inspected native and 1080p frames faithfully present the complete two-line source at high density, but brand fidelity, glow treatment, and substantive acceptance remain owner decisions."
+  },
+  "blockers": [],
+  "action_outcomes": {
+    "target_stage": "performed-and-verified",
+    "target_commit": "performed-and-verified",
+    "target_push": "performed-non-force-and-verified",
+    "target_main_merge": "not-authorized-and-not-performed",
+    "gacp_result_stage": "pending",
+    "gacp_result_commit": "pending",
+    "gacp_result_push": "pending"
+  },
+  "publication": {
+    "target_repository": "blainesmith33/blAIne_av_studio",
+    "target_branch": "gacp/blaine-av-studio-hd-home-platform-artwork-revision-20260808",
+    "target_commit": "76071acbc96323079292111c12a26e88f2681938",
+    "target_main_commit_unchanged": "790798904db67391961644504cb98468d060782f",
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_branch": "gacp/blaine-av-studio-hd-home-platform-artwork-revision-result-20260808",
+    "gacp_base_commit": "dba641313b88ae374ba2db9c16b8c1f061572f84",
+    "result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_HD_Home_Platform_Artwork_Revision_Result_2026-08-08.json",
+    "receipt_publication": "commit-containing-this-receipt"
+  },
+  "exceptions": [
+    "LeakSanitizer could not run under SDK ptrace confinement; AddressSanitizer and UndefinedBehaviorSanitizer passed with leak detection disabled."
+  ],
+  "ready_for_real_migration": false,
+  "next_gate": "Owner substantive visual review of the native 1280x800 and deterministic 1920x1080 literal-mode evidence. No merge or subsequent particle-behavior slice is authorized by this handoff."
+}
