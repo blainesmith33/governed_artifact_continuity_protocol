@@ -1,0 +1,113 @@
+{
+  "protocol": "GACP",
+  "schema_version": "1.0",
+  "handoff_id": "blaine-av-studio-wordmark-edge-quality-revision-2026-08-08",
+  "created_at": "2026-08-08",
+  "source_environment": "ChatGPT owner-facing coordination",
+  "authorization": {
+    "status": "owner-authorized",
+    "basis": "After viewing the website-derived particle animation, the owner approved continuing the direction and requested that the visibly rough letter edges be cleaned up.",
+    "prior_result_commit": "11a064c2fecd2b5e5cdc1654fde502ce229a4f89",
+    "prior_result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_Website_Brand_Artwork_Revision_Result_2026-08-08.json",
+    "prior_target_commit": "ca1c078f9bc77b91c2597ab261485256048cb377",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "objective": "Refine only the website-derived wordmark particle proof's contour and settled-state presentation so the animation retains visible particle assembly but resolves into a clean, anti-aliased reproduction of the authoritative 4K blAIne / Home Platform artwork, with cyan glow visually separated from glyph geometry.",
+  "target": {
+    "repository": "blainesmith33/blAIne_av_studio",
+    "base_branch": "gacp/blaine-av-studio-website-brand-artwork-revision-20260808",
+    "required_base_commit": "ca1c078f9bc77b91c2597ab261485256048cb377",
+    "working_branch": "gacp/blaine-av-studio-wordmark-edge-quality-revision-20260808",
+    "authoritative_main_baseline": "790798904db67391961644504cb98468d060782f",
+    "merge_to_main": false
+  },
+  "owner_visual_findings": [
+    "The website-derived font and overall brand direction are correct and should be preserved.",
+    "The edges of the letters look visibly rough, fuzzy, or chewed up, especially on curved glyph contours.",
+    "The animation is working and should be refined rather than replaced."
+  ],
+  "authorized_work": [
+    "Preserve the exact governed 3840x2160 website-derived source artwork and its recorded provenance and SHA-256; do not regenerate, substitute, or alter the brand typography.",
+    "Inspect the current target extraction, interpolation, geometry, particle radius, alpha, jitter, and glow paths to establish the precise cause of rough contours.",
+    "Implement the smallest deterministic edge-quality correction needed to retain loose visible particles during motion while progressively converging to a clean assembled silhouette.",
+    "Remove residual positional jitter at full settlement and ensure target positions are exact and stable.",
+    "Use source-derived coverage/alpha and suitably reduced size or opacity for contour particles where that improves anti-aliasing.",
+    "A deterministic source-derived clean reconstruction/composite layer is authorized during the final convergence and hold if needed: it must fade in progressively from the same 4K master while the particle layer converges or fades, and at full settlement it must reproduce the source silhouette rather than obscure it with separated circles.",
+    "Keep cyan glow in a separate bounded rendering pass or layer so glow does not deform, square off, or blur the actual AI contour.",
+    "Preserve the existing scatter, four-second assembly, replay, resize/fullscreen, capture, literal/adaptive modes, stable seed, source colors, two-line layout, and controls except for narrowly necessary convergence timing or rendering adjustments.",
+    "Produce deterministic before/after comparison evidence at 1280x800 and corrected assembled evidence at 1920x1080, including at least one near-settled frame and one fully settled hold frame.",
+    "Run scoped validation, commit and non-force push the new target branch, publish the durable GACP result, and stop for owner visual review."
+  ],
+  "acceptance_requirements": {
+    "motion": "Particles remain clearly visible and organic during assembly; the correction must not turn the entire animation into a simple logo crossfade.",
+    "convergence": "Particle jitter and granular contour irregularity diminish continuously as settlement approaches, without a distracting last-frame pop.",
+    "final_silhouette": "At full settlement, blAIne and Home Platform have smooth anti-aliased contours faithful to the authoritative source at normal viewing size, with no chewed, scalloped, dotted, or fuzzy glyph boundary.",
+    "typography": "The exact website-derived wordmark, capitalization, spacing, proportions, pale outer letters, cyan AI, and centered Home Platform treatment remain unchanged.",
+    "glow": "Cyan illumination remains attractive and bounded but does not reduce edge legibility or alter glyph shape.",
+    "evidence": "Native 1280x800 and deterministic 1920x1080 evidence must be visually inspected at original resolution; automated PASS is not owner acceptance.",
+    "performance": "Measure Deck adaptive-mode frame intervals and particle/draw submission counts. Prefer no material regression; document any justified tradeoff."
+  },
+  "allowed_target_paths": [
+    "README.md",
+    "apps/wordmark-demo/CMakeLists.txt",
+    "apps/wordmark-demo/include/blaine/demo/wordmark_scene.hpp",
+    "apps/wordmark-demo/src/main.cpp",
+    "apps/wordmark-demo/src/wordmark_scene.cpp",
+    "docs/evidence/",
+    "docs/wordmark-particle-proof.md",
+    "tests/CMakeLists.txt",
+    "tests/wordmark_scene_tests.cpp"
+  ],
+  "confirmed_exclusions": [
+    "no change to the 3840x2160 source artwork or website repository",
+    "no font, wording, capitalization, spacing, or brand-layout redesign",
+    "no merge into AV Studio main",
+    "no deletion or history rewrite of prior branches",
+    "no broad renderer architecture rewrite or new dependency unless strictly required and separately stopped for approval",
+    "no sand, wind, smoke, turbulence, dispersal, audio, timeline, editor, AI authoring, export pipeline, deployment, or networking",
+    "no force-push, amend, squash, rebase, branch deletion, package installation, or destructive action",
+    "no final visual acceptance on behalf of the owner"
+  ],
+  "validation_requirements": [
+    "Read target and GACP AGENTS.md files completely, the governing workflow, this handoff, and the referenced prior result.",
+    "Verify repository identity, remote state, exact required base commit, target main baseline, and tracked dirty state before modification.",
+    "Run a clean installed-SDK release build and complete CTest before and after modification.",
+    "Add deterministic tests for zero settled jitter, exact target convergence, contour coverage/composite opacity progression, source-derived color/alpha, bounded separate glow, restart, and capture reproducibility as applicable to the chosen correction.",
+    "Run repeated focused tests, smoke tests, deterministic capture-hash checks, git diff --check, exact scope review, and sensitive/publication scanning.",
+    "Capture a matched prior-versus-corrected native assembled comparison, corrected native near-settled and settled frames, and corrected deterministic 1920x1080 settled evidence.",
+    "Inspect evidence at original resolution and report concrete edge findings for curved and diagonal glyph regions, subtitle legibility, transition continuity, and AI glow separation.",
+    "Report adaptive and literal particle counts, draw submissions/layers, average and maximum observed native adaptive frame intervals, and any fallback.",
+    "Confirm AV Studio main remains exactly 790798904db67391961644504cb98468d060782f and local/upstream/remote working branch synchronization after publication."
+  ],
+  "stop_conditions": [
+    "Any required repository, governance file, prior result, exact base, source-artwork identity, or main baseline cannot be verified.",
+    "The correction would require changing the authoritative artwork, typography, website repository, dependency set, or broader renderer architecture.",
+    "The final hold remains visibly rough at native size, convergence visibly pops, or the correction becomes merely a full-scene crossfade instead of particle assembly.",
+    "Build, tests, deterministic evidence, graphical validation, visual inspection, scope checks, or publication verification fails.",
+    "A destructive action, sensitive publication, scope expansion, or main merge would be required."
+  ],
+  "publication": {
+    "target_repository_branch": "gacp/blaine-av-studio-wordmark-edge-quality-revision-20260808",
+    "target_commit_authorized": true,
+    "target_push_authorized": true,
+    "target_main_unchanged_required": true,
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_result_branch": "gacp/blaine-av-studio-wordmark-edge-quality-revision-result-20260808",
+    "result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_Wordmark_Edge_Quality_Revision_Result_2026-08-08.json",
+    "result_commit_and_non_force_push_authorized": true
+  },
+  "required_result": {
+    "status": "PASS, BLOCKED, or FAIL",
+    "include": [
+      "root-cause findings and exact correction selected",
+      "target base, branch, implementation commit, changed files, and main-unchanged evidence",
+      "settlement/jitter, contour coverage, clean reconstruction/composite, glow separation, and transition behavior",
+      "before/after native evidence plus near-settled, settled 1280x800, and settled 1920x1080 evidence paths and hashes",
+      "visual inspection findings, particle counts, draw submissions/layers, performance measurements, and deterministic validation",
+      "exclusions, exceptions, blockers, and next owner gate"
+    ],
+    "next_gate": "Owner substantive visual review. No merge or material-effect behavior is authorized."
+  }
+}
