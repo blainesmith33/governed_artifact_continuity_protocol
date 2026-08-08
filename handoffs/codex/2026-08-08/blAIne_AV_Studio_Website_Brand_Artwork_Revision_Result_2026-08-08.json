@@ -1,0 +1,309 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-website-derived-brand-artwork-revision-20260808",
+  "created_at": "2026-08-08T22:24:27Z",
+  "manifest_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_Website_Brand_Artwork_Revision_Authorization_2026-08-08.json",
+  "authorization": {
+    "handoff_commit": "9175f3a9b32ab2b22635ea4c7316c53bf977765c",
+    "handoff_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_Website_Brand_Artwork_Revision_Authorization_2026-08-08.json",
+    "prior_result_commit": "8497b21e710102e9a10ec666037956b4ff11cdfd",
+    "prior_result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_HD_Home_Platform_Artwork_Revision_Result_2026-08-08.json",
+    "prior_target_commit": "76071acbc96323079292111c12a26e88f2681938",
+    "owner_decision": "owner-authorized website-derived brand artwork revision",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "status": "PASS",
+  "status_summary": "The original local blaineai.me wordmark markup, CSS, colors, glow, and resolved Noto Sans typography produced a direct 3840x2160 lossless master on the specified governed AV Studio branch. Literal and adaptive extraction passed; deterministic adaptive native 1280x800 and 1920x1080 evidence was captured and inspected. Neither AV Studio main nor the website repository was modified.",
+  "repository": {
+    "name": "blainesmith33/blAIne_av_studio",
+    "branch": "gacp/blaine-av-studio-website-brand-artwork-revision-20260808",
+    "base_commit": "76071acbc96323079292111c12a26e88f2681938",
+    "implementation_parent": "76071acbc96323079292111c12a26e88f2681938",
+    "implementation_commit": "ca1c078f9bc77b91c2597ab261485256048cb377",
+    "authoritative_main_baseline": "790798904db67391961644504cb98468d060782f"
+  },
+  "website_source": {
+    "local_root": "/run/media/deck/blAIne-476GB-SAM/blAIne/repositories/website/blaineai.me",
+    "repository_remote": "https://github.com/blainesmith33/blaineai.me_website.git",
+    "branch": "main",
+    "commit": "b761f1bfc8a27f2b137a579fabade3eac82a975a",
+    "upstream_commit": "b761f1bfc8a27f2b137a579fabade3eac82a975a",
+    "governance_files_present": [],
+    "markup": {
+      "path": "site/index.html",
+      "selector": ".splash-wordmark",
+      "exact_content": "bl<span>AI</span>ne",
+      "sha256": "80c2049704920fef59dccae339a5ae57def2250ab867b59195953628942f4106"
+    },
+    "css": {
+      "path": "site/styles.css",
+      "selectors_and_resources": [
+        "body font-family",
+        ":root --bg, --text-strong, and --accent",
+        ".splash-wordmark",
+        ".splash-wordmark span",
+        "h3"
+      ],
+      "sha256": "e41963ff01ec1416b9aaa36434914bc896354d473fcc25d409429f79945ec0e7",
+      "primary": "font weight 720; letter spacing -0.065em; line height 0.95; #f5f8fa outer letters; #4fc3ff AI; 1rem and 3rem cyan glow layers",
+      "subtitle": "website h3-derived weight 590, letter spacing -0.018em, line height 1.1, #f5f8fa"
+    },
+    "resolved_typography": {
+      "requested_stack": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif",
+      "resolved_family": "Noto Sans",
+      "resolution_basis": "Inter was not installed; the website's UI sans/system fallback resolved locally to Noto Sans",
+      "font_files": [
+        {
+          "path": "/usr/share/fonts/noto/NotoSans-Bold.ttf",
+          "sha256": "1df075a380fc7cb898acf64c1f7b3b4dd780de3caa860178bf929de35817a913"
+        },
+        {
+          "path": "/usr/share/fonts/noto/NotoSans-Medium.ttf",
+          "sha256": "635d93d1131d791f2576de90b3bb0f7cdf61929906e8420a61b5f7f8e76420bb"
+        }
+      ]
+    },
+    "initial_and_final_state": "main tracking origin/main at the same commit, no tracked changes, and the same two pre-existing untracked planning files",
+    "untouched": true
+  },
+  "source_artwork": {
+    "repository_path": "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+    "generation_method": "Google Chrome 151.0.7922.108 rendered a standalone HTML component directly at a 3840x2160 viewport using the exact website wordmark markup, declarations, resolved local type resources, and a root-size scale that preserves rem-based type and glow proportions; no raster source, upscaling, redraw, guessed font, or image generation was used",
+    "media_type": "image/png",
+    "byte_count": 240356,
+    "dimensions": "3840x2160",
+    "source_pixel_format": "8-bit RGB, non-interlaced",
+    "decoded_pixel_format": "RGBA with alpha 255 for all 8294400 pixels",
+    "sha256": "d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048",
+    "direct_target_resolution_render": true,
+    "content_inspection": "The master clearly contains exact blAIne above centered Home Platform on website #05080c, with the original pale outer letters, cyan AI, negative tracking, proportions, and bounded cyan glow.",
+    "publication_basis": "The governing handoff explicitly authorizes read-only website-derived reproduction and bounded publication in AV Studio; no broader rights claim is made."
+  },
+  "density_modes": {
+    "meaningful_visible_pixel_rule": "alpha >= 16 and maximum RGB-channel distance > 16 from the rounded four-corner background average RGBA (5,8,12,255)",
+    "literal": {
+      "sampling": "one target at the exact center of every meaningful visible source pixel",
+      "particle_count": 981222,
+      "cyan_region_count": 471288,
+      "primary_line_target_count": 958713,
+      "home_platform_target_count": 22509,
+      "source_rgba_preserved": true
+    },
+    "adaptive": {
+      "sampling": "one target per occupied 2x2 source block, selecting the strongest-background-contrast actual source pixel with row-major tie breaking",
+      "particle_count": 247142,
+      "cyan_region_count": 118242,
+      "primary_line_target_count": 241126,
+      "home_platform_target_count": 6016,
+      "source_rgba_preserved": true
+    }
+  },
+  "rendering": {
+    "behavior_preserved": "fixed-seed scatter, four-second assembly, assembled hold, deterministic restart, resizing, native fullscreen, off-screen capture, and clean exit",
+    "placement": "normalized centered 90-percent aspect fit using the 3840:2160 source ratio against actual drawable or capture dimensions",
+    "background": "source-derived four-corner website background average",
+    "batching": "one SDL_RenderGeometry submission for bounded cyan glow and one for all particles per frame",
+    "highest_fidelity_practical_mode": "adaptive",
+    "fallback_reason": "literal was fully validated but averaged 216.306 ms per frame at 981222 particles; adaptive retained nearly continuous normal-size coverage at 247142 particles and approximately 48 ms per frame",
+    "dependencies_changed": false,
+    "dependencies": [
+      "SteamOS sdl2-compat 2.32.56-2, Zlib license",
+      "libpng 1.6.58, libpng-2.0 license",
+      "zlib 1.3.1"
+    ],
+    "vendored": false,
+    "operating_system_mutated": false
+  },
+  "implemented": [
+    "inspected the local website checkout read-only and recorded the exact source markup, CSS, colors, glow, typography resolution, commit, dirty-state observation, and source hashes",
+    "rendered the website treatment directly at 3840x2160 and replaced only the governed AV Studio particle source asset",
+    "recalibrated exact source dimensions, background, literal/adaptive counts, line coverage, cyan classification, aspect-fit expectations, window title, and documentation",
+    "preserved deterministic extraction, normalized placement, particle motion, batching, controls, architecture, and dependencies",
+    "produced and inspected deterministic adaptive assembled evidence at native 1280x800 and 1920x1080",
+    "preserved the website repository, prior revision branches, and AV Studio main"
+  ],
+  "changed_files": [
+    "README.md",
+    "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+    "apps/wordmark-demo/src/main.cpp",
+    "docs/evidence/wordmark-website-brand-adaptive-1280x800.png",
+    "docs/evidence/wordmark-website-brand-adaptive-1920x1080.png",
+    "docs/wordmark-particle-proof.md",
+    "tests/wordmark_scene_tests.cpp"
+  ],
+  "evidence": [
+    {
+      "path": "docs/evidence/wordmark-website-brand-adaptive-1280x800.png",
+      "mode": "adaptive",
+      "dimensions": "1280x800",
+      "sha256": "c43c7773aac485221441c87c4d1c7b91e0e353a219fccac88acc8017d97305ca",
+      "repeat_bmp_sha256": "59492c3ecff0e684b6bb32d0682449037af02916deccdce8ffedde91cc861c8c"
+    },
+    {
+      "path": "docs/evidence/wordmark-website-brand-adaptive-1920x1080.png",
+      "mode": "adaptive",
+      "dimensions": "1920x1080",
+      "sha256": "3510c912e2916ee44570884d498765325543f29544c9e6441775bfd9c5b48431",
+      "repeat_bmp_sha256": "2ac6b32216e702e8ab8cd0d870ba137386a733979cd5a79f7b535614f3ac4511"
+    }
+  ],
+  "runtime_measurements": {
+    "native_adaptive_runs": [
+      {
+        "drawable": "1280x800",
+        "particles": 247142,
+        "frames": 109,
+        "average_frame_ms": 49.506,
+        "maximum_frame_ms": 137.144,
+        "draw_submissions": 2
+      },
+      {
+        "drawable": "1280x800",
+        "particles": 247142,
+        "frames": 110,
+        "average_frame_ms": 47.834,
+        "maximum_frame_ms": 110.876,
+        "draw_submissions": 2
+      }
+    ],
+    "production_adaptive_runs": [
+      {
+        "capture": "1920x1080",
+        "native_drawable": "1280x800",
+        "frames": 110,
+        "average_frame_ms": 48.103,
+        "maximum_frame_ms": 113.588,
+        "draw_submissions": 2
+      },
+      {
+        "capture": "1920x1080",
+        "native_drawable": "1280x800",
+        "frames": 110,
+        "average_frame_ms": 47.711,
+        "maximum_frame_ms": 91.990,
+        "draw_submissions": 2
+      }
+    ],
+    "literal_practicality_run": {
+      "drawable": "1280x800",
+      "particles": 981222,
+      "frames": 101,
+      "average_frame_ms": 216.306,
+      "maximum_frame_ms": 772.773,
+      "draw_submissions": 2
+    }
+  },
+  "validation": [
+    {
+      "name": "governance-bootstrap",
+      "status": "PASS",
+      "evidence": "Read the target and GACP AGENTS.md files, complete GACP workflow, exact handoff, and prior result; no website AGENTS.md existed. Verified target, website, and GACP identities, remotes, branches, upstreams, commits, and initial state."
+    },
+    {
+      "name": "required-base-preflight",
+      "status": "PASS",
+      "evidence": "At exact target base 76071acbc96323079292111c12a26e88f2681938, a fresh installed-SDK release configure/build completed all 13 targets and CTest passed 2 of 2 before modification."
+    },
+    {
+      "name": "website-source-and-untouched-gate",
+      "status": "PASS",
+      "evidence": "The original wordmark was unambiguous in site/index.html and site/styles.css. Initial and final checkout state, HEAD/upstream, tracked diff, file sizes, mtimes, and SHA-256 values matched; the same two pre-existing untracked planning files remained. No website write, index, branch, stash, cleanup, or publication occurred."
+    },
+    {
+      "name": "master-generation-integrity",
+      "status": "PASS",
+      "evidence": "Chrome wrote a direct 3840x2160 8-bit RGB PNG from the verified website component at target viewport size. File inspection, decoded tests, 240356-byte size, SHA-256 d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048, and original-resolution visual inspection passed."
+    },
+    {
+      "name": "clean-release-build-and-ctest",
+      "status": "PASS",
+      "evidence": "A final fresh disposable Ninja release build compiled all 13 targets with GCC 15.2.0; CTest passed particle-core and wordmark-scene, 2 of 2."
+    },
+    {
+      "name": "focused-extraction-and-scene-tests",
+      "status": "PASS",
+      "evidence": "Tests verified 3840x2160 decoding, 8294400 opaque pixels, corner background (5,8,12,255), 981222 literal and 247142 adaptive targets, exact cyan and line counts, source RGBA preservation, native/1080p aspect fit and bounds, deterministic motion/draw data/restart, alpha rule, missing PNG, and invalid dimensions."
+    },
+    {
+      "name": "deterministic-repeat",
+      "status": "PASS",
+      "evidence": "The complete focused wordmark test passed ten consecutive runs. Two native captures were byte-identical at BMP SHA-256 59492c3ecff0e684b6bb32d0682449037af02916deccdce8ffedde91cc861c8c; two 1080p captures were byte-identical at 2ac6b32216e702e8ab8cd0d870ba137386a733979cd5a79f7b535614f3ac4511."
+    },
+    {
+      "name": "address-and-undefined-behavior-sanitizers",
+      "status": "PASS",
+      "evidence": "Particle-core and website-brand scene tests passed under AddressSanitizer and UndefinedBehaviorSanitizer with leak detection disabled because LeakSanitizer is incompatible with the SDK sandbox ptrace confinement."
+    },
+    {
+      "name": "studio-and-demo-smoke",
+      "status": "PASS",
+      "evidence": "The studio reported version 0.0.1 and successful engine initialization. Demo help preserved literal/adaptive selection, native presentation, capture sizing, restart, fullscreen/resize, and exit controls."
+    },
+    {
+      "name": "steam-deck-graphical-runtime",
+      "status": "PASS",
+      "evidence": "Literal and adaptive modes opened in the active SteamOS graphical session with actual 1280x800 drawable, reported exact counts and two submissions, reached assembled hold, captured, and exited cleanly. Adaptive was selected for evidence after literal's measured 216.306 ms average interval established the documented fallback."
+    },
+    {
+      "name": "visual-evidence-inspection",
+      "status": "PASS",
+      "evidence": "The 1280x800 and 1920x1080 PNGs were dimension-checked and inspected at original resolution. Both clearly show complete blAIne over centered Home Platform with website typography, exact capitalization, pale/cyan treatment, bounded glow, unchanged proportions, near-continuous adaptive coverage, and no clipping. This is evidence, not owner acceptance."
+    },
+    {
+      "name": "scope-safety-dependencies-and-sensitive-scan",
+      "status": "PASS",
+      "evidence": "Exactly seven allowed paths changed. git diff --check and sensitive-content scanning passed. No CMake/dependency, architecture, particle behavior, generated build output, machine-local state, or excluded subsystem changed; nothing was installed or vendored."
+    },
+    {
+      "name": "post-publication-synchronization",
+      "status": "PASS",
+      "evidence": "Local HEAD, configured upstream, and remote working branch resolve to ca1c078f9bc77b91c2597ab261485256048cb377; target main remains 790798904db67391961644504cb98468d060782f; the target tracked worktree and index are clean."
+    }
+  ],
+  "confirmed_exclusions": [
+    "no modification, commit, stash, reset, cleanup, branch change, or publication in the website repository",
+    "no merge into AV Studio main",
+    "no deletion or history rewrite of prior proof or revision branches",
+    "no guessed, generated, or redrawn replacement for the website wordmark",
+    "no renderer redesign, dependency change, GPU simulation, shader system, 3D, editor, timeline, audio, AI authoring, export, deployment, networking, or asset-library architecture",
+    "no sand, wind, smoke, turbulence, dispersal, or other new particle-material behavior",
+    "no package installation, force-push, amend, squash, rebase, branch deletion, or destructive action",
+    "no final visual acceptance or merge authorization on behalf of the owner"
+  ],
+  "visual_review": {
+    "self_accepted": false,
+    "owner_review_required": true,
+    "assessment": "The inspected native and 1080p assembled frames reproduce the actual website brand treatment from the verified 4K master at high adaptive density. Brand fidelity and substantive acceptance remain owner decisions."
+  },
+  "blockers": [],
+  "action_outcomes": {
+    "target_stage": "performed-and-verified",
+    "target_commit": "performed-and-verified",
+    "target_push": "performed-non-force-and-verified",
+    "target_main_merge": "not-authorized-and-not-performed",
+    "website_mutation": "not-authorized-and-not-performed",
+    "gacp_result_stage": "pending",
+    "gacp_result_commit": "pending",
+    "gacp_result_push": "pending"
+  },
+  "publication": {
+    "target_repository": "blainesmith33/blAIne_av_studio",
+    "target_branch": "gacp/blaine-av-studio-website-brand-artwork-revision-20260808",
+    "target_commit": "ca1c078f9bc77b91c2597ab261485256048cb377",
+    "target_main_commit_unchanged": "790798904db67391961644504cb98468d060782f",
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_branch": "gacp/blaine-av-studio-website-brand-artwork-revision-result-20260808",
+    "gacp_base_commit": "9175f3a9b32ab2b22635ea4c7316c53bf977765c",
+    "result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_Website_Brand_Artwork_Revision_Result_2026-08-08.json",
+    "receipt_publication": "commit-containing-this-receipt"
+  },
+  "exceptions": [
+    "Literal per-visible-pixel mode passed functional and graphical validation but was not practical for review evidence at 981222 particles; adaptive 2x2 mode was used as the documented highest-fidelity practical fallback.",
+    "LeakSanitizer could not run under SDK ptrace confinement; AddressSanitizer and UndefinedBehaviorSanitizer passed with leak detection disabled."
+  ],
+  "ready_for_real_migration": false,
+  "next_gate": "Owner substantive visual review of the native 1280x800 and deterministic 1920x1080 adaptive evidence. No merge or subsequent particle-behavior slice is authorized by this handoff."
+}
