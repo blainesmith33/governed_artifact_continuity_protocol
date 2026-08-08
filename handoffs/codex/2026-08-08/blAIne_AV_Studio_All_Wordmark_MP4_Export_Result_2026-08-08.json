@@ -1,0 +1,229 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-all-wordmark-mp4-exports-20260808",
+  "created_at": "2026-08-08T23:48:45Z",
+  "manifest_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_All_Wordmark_MP4_Export_Handoff_2026-08-08.json",
+  "authorization": {
+    "handoff_commit": "0525f0a25ccbd7036d19a4dea622c3129f287163",
+    "handoff_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_All_Wordmark_MP4_Export_Handoff_2026-08-08.json",
+    "preferred_visual_result_commit": "a119ed5d339ea26ceda9149ffdb3b91339e91eaa",
+    "preferred_visual_implementation_commit": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "status": "PASS",
+  "status_summary": "Every distinct runnable governed wordmark revision through the edge-quality implementation was exported as a deterministic offline 1920x1080, 60 fps, H.264/yuv420p MP4 with no audio. Five exports passed independent raw-render and byte-identical encode repeats, ffprobe checks, full decode, and visual motion review. Generated videos remain ignored and local; main was not changed.",
+  "repository": {
+    "name": "blainesmith33/blAIne_av_studio",
+    "branch": "gacp/blaine-av-studio-all-wordmark-mp4-exports-20260808",
+    "base_commit": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+    "implementation_commit": "b3f8edad31e59c481d478534b73a29e776aa6d19",
+    "authoritative_main_baseline": "790798904db67391961644504cb98468d060782f"
+  },
+  "outputs": {
+    "local_export_root": "/run/media/deck/blAIne-476GB-SAM/blAIne/repositories/blAIne_av_studio/exports/wordmark-history/2026-08-08",
+    "mp4_count": 5,
+    "tracked_manifest_path": "docs/wordmark-history-export-manifest.json",
+    "local_manifest_path": "exports/wordmark-history/2026-08-08/manifest.json",
+    "human_index_path": "exports/wordmark-history/2026-08-08/README.md",
+    "tracked_contact_sheet_path": "docs/evidence/wordmark-history-mp4-contact-sheet.png",
+    "local_contact_sheet_path": "exports/wordmark-history/2026-08-08/evidence/contact-sheet.png",
+    "pipeline_path": "tools/wordmark-export/export-wordmark-history.sh",
+    "preferred_export": "05-edge-cleaned-preferred-wordmark.mp4"
+  },
+  "inventory": {
+    "included": [
+      {
+        "ordinal": 1,
+        "filename": "01-provisional-mask-proof.mp4",
+        "label": "Provisional plaintext-mask proof",
+        "source_commit": "1c218588b17bdf41307b69f821f8a079d029e27f",
+        "source_asset_sha256": "1b52d35d5d205507e0213cb65585b60e70089c614bd3ff5048f8868eca7363b2",
+        "mode": "historical-default",
+        "particle_count": 774,
+        "authentic_internal_resolution": "960x540",
+        "output_resolution": "1920x1080",
+        "mp4_sha256": "b8123fb8751a3c9b4a665556802b6ce272a747b88f718f2ecc3ca309a64ba6e3",
+        "bytes": 2798181
+      },
+      {
+        "ordinal": 2,
+        "filename": "02-hd-image-derived-wordmark.mp4",
+        "label": "HD image-derived wordmark",
+        "source_commit": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+        "source_asset_sha256": "f3bf3f482783e691ebda84f5311fa6636f810fd4a64b3831439f08fab3320330",
+        "mode": "literal",
+        "particle_count": 12369,
+        "authentic_internal_resolution": "1920x1080",
+        "output_resolution": "1920x1080",
+        "mp4_sha256": "89f8f848d9e86fbcd88f39d672b1474611efe122ed5f842e2be6aee4b120b691",
+        "bytes": 28392922
+      },
+      {
+        "ordinal": 3,
+        "filename": "03-hd-home-platform-generated-artwork.mp4",
+        "label": "HD blAIne / Home Platform generated artwork",
+        "source_commit": "76071acbc96323079292111c12a26e88f2681938",
+        "source_asset_sha256": "36f72f7ff66d717987452083970deede81d1441411ebb09dee898e6f24266f66",
+        "mode": "literal",
+        "particle_count": 120397,
+        "authentic_internal_resolution": "1920x1080",
+        "output_resolution": "1920x1080",
+        "mp4_sha256": "174c7cec87e11b5d8b2f559dcdfebe41193aafdb320ef1bf65ce023d3158033b",
+        "bytes": 83327206
+      },
+      {
+        "ordinal": 4,
+        "filename": "04-website-brand-wordmark.mp4",
+        "label": "Website-derived brand wordmark",
+        "source_commit": "ca1c078f9bc77b91c2597ab261485256048cb377",
+        "source_asset_sha256": "d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048",
+        "mode": "adaptive",
+        "particle_count": 247142,
+        "authentic_internal_resolution": "1920x1080",
+        "output_resolution": "1920x1080",
+        "mp4_sha256": "bc5344efda4f99728afd443b73d37db2f0f8487dbca22ead60d8ade2a951dc2f",
+        "bytes": 95447264
+      },
+      {
+        "ordinal": 5,
+        "filename": "05-edge-cleaned-preferred-wordmark.mp4",
+        "label": "Edge-cleaned preferred wordmark",
+        "source_commit": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+        "source_asset_sha256": "d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048",
+        "mode": "adaptive",
+        "particle_count": 247142,
+        "authentic_internal_resolution": "1920x1080",
+        "output_resolution": "1920x1080",
+        "mp4_sha256": "c5cc6563c2b4ed8bce1e3da79cfe1b25518cd9c4f819f1e601b56faf4dc6d5fa",
+        "bytes": 94973196,
+        "preferred": true
+      }
+    ],
+    "excluded": [
+      {
+        "source_commit": "6c6398ae69b0675cd322efda79a5f05619f29553",
+        "reason": "The governed continuity baseline predates the wordmark demo and has no runnable wordmark revision."
+      },
+      {
+        "source_commit": "96e55257d3d308d2928f09f27c678f1a72bfab7e",
+        "reason": "Project-definition-only revision; no runnable wordmark implementation."
+      },
+      {
+        "source_commit": "790798904db67391961644504cb98468d060782f",
+        "reason": "Particle-core-only revision; no runnable wordmark implementation."
+      }
+    ],
+    "deduplication": "All five runnable revisions have distinct representative-frame SHA-256 values. Website-brand and edge-quality revisions share authoritative source artwork but differ in settled rendering, so both are retained."
+  },
+  "export_contract": {
+    "clock": "offline fixed-step frame_index/60",
+    "duration_seconds": 6,
+    "frame_count": 360,
+    "frame_rate": 60,
+    "output_resolution": "1920x1080",
+    "container": "MP4",
+    "codec": "H.264 via libx264",
+    "pixel_format": "yuv420p",
+    "preset": "slow",
+    "crf": 10,
+    "encoder_threads": 1,
+    "audio": false,
+    "historical_isolation": "Each exact source commit was extracted with git archive into a temporary snapshot; the active target worktree was never switched to a historical revision.",
+    "early_proof_scaling": "The fixed 960x540 renderer from the first proof was retained and scaled by exact 2x nearest-neighbor sampling to the required 1920x1080 output."
+  },
+  "validation": [
+    {
+      "name": "governance-and-inventory",
+      "status": "PASS",
+      "evidence": "Read all applicable target/GACP AGENTS.md guidance, the complete GACP workflow, exact handoff, prior governed results, and target history. The inventory accounts for all five distinct runnable wordmark revisions and three pre-wordmark revisions."
+    },
+    {
+      "name": "historical-source-integrity",
+      "status": "PASS",
+      "evidence": "Exact Git objects and SHA-256 values were checked before export for the plaintext mask and all three distinct source-art assets. No source artwork was changed."
+    },
+    {
+      "name": "deterministic-repeatability",
+      "status": "PASS",
+      "evidence": "Every revision was rendered twice from a fresh scene using fixed frame-index time. Both complete raw RGBA sequences had identical SHA-256 values and both single-threaded libx264 encodes were byte-identical for each of five exports."
+    },
+    {
+      "name": "mp4-probe-and-decode",
+      "status": "PASS",
+      "evidence": "All five files passed ffprobe assertions for one H.264 video stream, 1920x1080, yuv420p, 60/1 fps, 360 frames, 6.0 seconds, no audio, and then decoded fully through FFmpeg without error."
+    },
+    {
+      "name": "visual-distinctness-and-motion",
+      "status": "PASS",
+      "evidence": "Original-resolution settled evidence and a 5x3 start/mid/settled motion audit were inspected. All five designs are distinct, animate through authentic historical assembly, remain centered/unclipped, and reach their revision-specific final appearance. Representative-frame hashes are unique."
+    },
+    {
+      "name": "clean-release-build-and-tests",
+      "status": "PASS",
+      "evidence": "The installed org.freedesktop.Sdk//25.08 release build compiled all 13 targets with GCC 15.2.0. CTest passed particle-core, wordmark-scene, and wordmark-export-inventory, 3 of 3. git diff --check and Bash syntax checks passed."
+    },
+    {
+      "name": "artifact-manifest-consistency",
+      "status": "PASS",
+      "evidence": "The tracked manifest matches all five local MP4 SHA-256 values and records source identity, mode, particle count, timing, encoding, file size, raw-repeat hash, probe/decode state, and representative evidence. Contact-sheet tracked/local copies are byte-identical at SHA-256 5928716593565b38d1e289ed0f28869908ae40515d12029df91cc4bd8f575251."
+    },
+    {
+      "name": "scope-and-main-state",
+      "status": "PASS",
+      "evidence": "Only the authorized target export branch and new GACP result branch were changed. Target main and origin/main remain 790798904db67391961644504cb98468d060782f. GACP main, historical branches, website repository, and source artwork were not modified; MP4s, raw frames, and build state remain ignored/uncommitted."
+    },
+    {
+      "name": "target-publication",
+      "status": "PASS",
+      "evidence": "Remote target branch gacp/blaine-av-studio-all-wordmark-mp4-exports-20260808 resolves to b3f8edad31e59c481d478534b73a29e776aa6d19."
+    }
+  ],
+  "changed_files": [
+    ".gitignore",
+    "README.md",
+    "docs/evidence/wordmark-history-mp4-contact-sheet.png",
+    "docs/wordmark-history-export-manifest.json",
+    "docs/wordmark-history-export.md",
+    "tests/CMakeLists.txt",
+    "tools/wordmark-export/export-wordmark-history.sh",
+    "tools/wordmark-export/export_edge_raw.cpp",
+    "tools/wordmark-export/export_image_raw.cpp",
+    "tools/wordmark-export/export_mask_raw.cpp",
+    "tools/wordmark-export/raw_export_common.hpp"
+  ],
+  "confirmed_exclusions": [
+    "no merge into target or GACP main",
+    "no modification or force-push of historical branches or commits",
+    "no modification of website repository or source brand artwork",
+    "no new creative particle behavior, sand, wind, smoke, audio, or architecture",
+    "no committed MP4, raw-frame, build-tree, temporary-worktree, .agents, or .codex content",
+    "no final visual acceptance on behalf of the owner"
+  ],
+  "exceptions": [],
+  "blockers": [],
+  "action_outcomes": {
+    "target_stage": "performed-and-verified",
+    "target_commit": "performed-and-verified",
+    "target_push": "performed-non-force-and-verified",
+    "target_main_merge": "not-authorized-and-not-performed",
+    "gacp_result_stage": "pending",
+    "gacp_result_commit": "pending",
+    "gacp_result_push": "pending"
+  },
+  "publication": {
+    "target_repository": "blainesmith33/blAIne_av_studio",
+    "target_branch": "gacp/blaine-av-studio-all-wordmark-mp4-exports-20260808",
+    "target_commit": "b3f8edad31e59c481d478534b73a29e776aa6d19",
+    "target_main_commit_unchanged": "790798904db67391961644504cb98468d060782f",
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_branch": "gacp/blaine-av-studio-all-wordmark-mp4-exports-result-20260808",
+    "gacp_base_commit": "0525f0a25ccbd7036d19a4dea622c3129f287163",
+    "result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_All_Wordmark_MP4_Export_Result_2026-08-08.json",
+    "receipt_publication": "commit-containing-this-receipt"
+  },
+  "ready_for_real_migration": false,
+  "next_gate": "Owner review of the five local videos and their visual/content correctness. No merge into main is authorized."
+}
