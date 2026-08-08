@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "artifact_type": "gacp_authoritative_handoff",
+  "title": "blAIne AV Studio — All Preserved Wordmark Revisions Offline MP4 Export",
+  "date": "2026-08-08",
+  "owner": "Blaine Smith",
+  "authorization": {
+    "status": "owner_authorized",
+    "source": "Owner request in ChatGPT: \"lets output all versions as mp4s\"",
+    "scope": "Create a deterministic offline-export pipeline and produce MP4 exports for every distinct, runnable governed blAIne wordmark animation revision preserved in Git/GACP through the approved edge-quality implementation.",
+    "substantive_acceptance": "Export correctness and playability may PASS technically; visual/content acceptance and any merge into main remain owner gates."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "required_bootstrap": [
+    "Verify target and GACP repository identities, remotes, branches, and applicable AGENTS.md files.",
+    "Read the current GACP workflow baseline and this handoff.",
+    "Retrieve and inspect the prior governed handoffs/results and target commits needed to build a complete revision inventory.",
+    "Do not rely on chat memory for the inventory when Git/GACP evidence is available."
+  ],
+  "authoritative_prior_state": {
+    "preferred_visual_implementation": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+    "preferred_visual_result": "a119ed5d339ea26ceda9149ffdb3b91339e91eaa",
+    "known_preserved_implementations": [
+      {
+        "commit": "6c6398ae69b0675cd322efda79a5f05619f29553",
+        "description": "reconciled earlier baseline; inspect evidence to determine exportable variant identity"
+      },
+      {
+        "commit": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+        "description": "HD image-derived wordmark particle revision"
+      },
+      {
+        "commit": "76071acbc96323079292111c12a26e88f2681938",
+        "description": "HD generated-font blAIne / Home Platform artwork revision"
+      },
+      {
+        "commit": "ca1c078f9bc77b91c2597ab261485256048cb377",
+        "description": "website-derived blAIne / Home Platform brand artwork revision"
+      },
+      {
+        "commit": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+        "description": "preferred edge-quality hybrid revision"
+      }
+    ],
+    "inventory_rule": "These commits are anchors, not permission to omit other distinct runnable wordmark revisions. Inspect branch history and GACP receipts, deduplicate identical visual outputs by evidence, and document every inclusion or exclusion."
+  },
+  "required_outputs": {
+    "implementation_branch": "gacp/blaine-av-studio-all-wordmark-mp4-exports-20260808",
+    "local_export_root": "runtime-repository-root/exports/wordmark-history/2026-08-08",
+    "video_defaults": {
+      "container": "MP4",
+      "video_codec": "H.264",
+      "pixel_format": "yuv420p",
+      "resolution": "1920x1080",
+      "frame_rate": 60,
+      "audio": "none unless a governed revision contains authorized audio",
+      "render_method": "deterministic offline frame rendering; do not screen-record the interactive preview",
+      "quality": "high-quality visually lossless or near-lossless source render encoded for broad offline playback"
+    },
+    "filenames": "Use stable numbered descriptive filenames ordered by revision chronology, e.g. 01-..., 02-.... Do not overwrite distinct variants.",
+    "manifest": "Create a machine-readable export manifest recording filename, visual label, exact source commit/ref, source artwork hash where applicable, render mode, resolution, fps, duration/frame count, codec settings, MP4 SHA-256, file size, export status, and inclusion/exclusion rationale.",
+    "human_readme": "Create a concise index explaining what each exported version represents and identifying the current preferred edge-cleaned version.",
+    "reusable_pipeline": "Add documented, repeatable export commands/scripts capable of regenerating the complete set without manually checking out and damaging the user's current working tree."
+  },
+  "functional_requirements": [
+    "Export every distinct runnable governed wordmark animation version, including early dot-matrix/proof variants if reconstructable, the image-derived revision, the generated-font Home Platform revision, the website-brand revision, and the edge-cleaned preferred revision.",
+    "Preserve each revision's authentic timing, artwork, particle behavior, mode, and final appearance. Do not silently normalize all exports to the newest renderer.",
+    "If a historical revision cannot be built or rendered reproducibly, do not substitute another version. Record the exact blocker and continue exporting the remaining versions.",
+    "Use isolated temporary worktrees/build directories or another safe mechanism so historical rendering does not rewrite, merge, or contaminate main or the user's current checkout.",
+    "Verify each MP4 with ffprobe or equivalent: decodable H.264 video, exact dimensions, expected frame rate/duration, yuv420p compatibility, no truncation, and nonzero frames.",
+    "Generate representative frame/contact-sheet evidence sufficient to confirm that files are visually distinct and correspond to the manifest.",
+    "Keep large MP4s, frame sequences, temporary worktrees, and build products out of Git. Commit only pipeline source, documentation, compact evidence/metadata, and checksums permitted by repository policy.",
+    "Leave the completed MP4 files in the target-relative local export root for immediate offline viewing on the owner's Steam Deck."
+  ],
+  "allowed_actions": [
+    "Read-only inspection of target/GACP history, branches, receipts, source, assets, and build instructions.",
+    "Create the named target implementation branch from the verified appropriate base, normally the preferred edge-quality implementation.",
+    "Add narrowly necessary offline renderer/export pipeline code, scripts, documentation, tests, manifests, and compact evidence.",
+    "Use the installed org.freedesktop.Sdk//25.08 and available FFmpeg tooling, or add project-local tooling only when policy-compliant and checksum-verified.",
+    "Build and render historical commits in isolated temporary worktrees.",
+    "Create local generated MP4s and supporting local frame sequences under ignored/export directories.",
+    "Run validation, commit scoped implementation artifacts, push the named target branch, and publish a durable GACP result on a new governed GACP branch."
+  ],
+  "prohibited_actions": [
+    "Do not merge into target or GACP main.",
+    "Do not modify or force-push existing historical implementation branches or commits.",
+    "Do not alter the website repository or source brand artwork.",
+    "Do not add sand, wind, smoke, audio, or other new creative behavior in this slice.",
+    "Do not commit large MP4s, raw frame sequences, build trees, or temporary worktrees to Git.",
+    "Do not delete branches, rewrite history, discard unrelated user changes, or use destructive checkout/reset operations.",
+    "Do not claim all versions were exported if any distinct governed runnable revision was omitted without an explicit manifest rationale."
+  ],
+  "validation_acceptance": [
+    "The inventory is derived from Git/GACP and accounts for every distinct governed wordmark revision through 149efd9e8.",
+    "Every exportable revision has a playable deterministic 1920x1080 H.264/yuv420p MP4 at 60 fps, unless a documented technical constraint requires a truthful exception.",
+    "The preferred edge-quality revision is clearly labeled and exported.",
+    "MP4 hashes and probe metadata match the manifest.",
+    "Representative evidence confirms the files are not accidental duplicates and preserve revision-specific visuals.",
+    "Automated pipeline tests/build checks pass.",
+    "Target main, GACP main, website repository, and existing historical branches remain unchanged."
+  ],
+  "stop_conditions": [
+    "Required repository identity, prior commits, assets, or governed receipts cannot be verified.",
+    "A request would require modifying historical branches, main, the website, or source artwork.",
+    "A sensitive/publication issue, destructive action, or material scope expansion is detected.",
+    "Tooling cannot create standards-compliant MP4s without new owner authority.",
+    "Stop after publishing the implementation branch and durable GACP result; await owner review of the actual videos and later merge decision."
+  ],
+  "durable_result_requirements": [
+    "Publish a GACP result JSON that records implementation commit/branch, complete inclusion/exclusion inventory, export manifest path, local export-root path, validation results, MP4 count, hashes, blockers/exceptions, main-state verification, and next owner gate.",
+    "Keep the conversational completion receipt compact and point to the durable result."
+  ]
+}
