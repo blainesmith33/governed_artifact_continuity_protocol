@@ -1,0 +1,122 @@
+{
+  "protocol": "GACP",
+  "schema_version": "1.0",
+  "handoff_id": "blaine-av-studio-hd-home-platform-source-artwork-revision-2026-08-08",
+  "created_at": "2026-08-08",
+  "source_environment": "ChatGPT owner-facing coordination",
+  "authorization": {
+    "status": "owner-authorized",
+    "basis": "The owner downloaded the approved two-line HD artwork and explicitly directed Codex to use it as the rendering source.",
+    "owner_source_asset_path": "/home/deck/Downloads/ChatGPT Image Aug 8, 2026, 02_21_28 PM.png",
+    "prior_hd_result_commit": "23c995349804ce80002cf6975010e1da527fb789",
+    "prior_hd_result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_HD_Image_Derived_Wordmark_Particle_Revision_Result_2026-08-08.json",
+    "prior_target_commit": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "objective": "Replace the prior 369x121 single-line source artwork with the owner's downloaded HD two-line artwork, then demonstrate that the existing image-derived particle proof faithfully assembles the complete 'blAIne' / 'Home Platform' composition at native Steam Deck and 1080p output sizes.",
+  "target": {
+    "repository": "blainesmith33/blAIne_av_studio",
+    "base_branch": "gacp/blaine-av-studio-hd-wordmark-particle-revision-20260808",
+    "required_base_commit": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+    "working_branch": "gacp/blaine-av-studio-hd-home-platform-artwork-revision-20260808",
+    "authoritative_main_baseline": "790798904db67391961644504cb98468d060782f",
+    "merge_to_main": false
+  },
+  "source_artwork": {
+    "local_path": "/home/deck/Downloads/ChatGPT Image Aug 8, 2026, 02_21_28 PM.png",
+    "expected_media_type": "image/png",
+    "expected_visible_content": {
+      "primary_line": "blAIne",
+      "secondary_line": "Home Platform",
+      "style": "dark charcoal background, pale outer letters, cyan/blue AI focal treatment and glow"
+    },
+    "precondition": "Before repository modification, resolve this exact path without guessing among similarly named downloads; verify that it is a valid PNG; record its byte count, dimensions, pixel format, SHA-256 digest, and a content inspection finding.",
+    "stop_condition": "Stop without target modification if the exact file is absent, unreadable, invalid, does not contain the expected two-line composition, or is not materially higher resolution than the prior 369x121 source."
+  },
+  "authorized_work": [
+    "Create the specified governed working branch from exact target commit 550b2e85f22eec935eafcd88411beff0c0cc616a after all repository and upstream checks pass.",
+    "Replace apps/wordmark-demo/assets/blaine-wordmark-source.png with a byte-identical tracked copy of the exact owner file and verify source/tracked SHA-256 identity.",
+    "Update narrowly coupled tests, documentation, constants, source-characteristic expectations, and image-derived extraction logic only as required for the new artwork.",
+    "Preserve the existing deterministic scatter, assembly, hold, restart, resize, capture, literal/adaptive modes, normalized placement, and batched rendering behavior.",
+    "Calibrate foreground/background extraction deterministically for the actual HD artwork so the full blAIne and Home Platform lettering is included while the dark background is not incorrectly emitted as a field of particles.",
+    "Preserve source-derived color and opacity, including pale lettering and cyan/blue AI treatment, without inventing substitute glyphs or a hand-authored mask.",
+    "Run the complete clean build and test suite plus focused deterministic image extraction, coordinate, density, color, motion, restart, and invalid-input tests.",
+    "Run the visible proof in the active Steam Deck graphical environment at native 1280x800 in the highest-fidelity practical mode and record particle count, batching, average frame interval, maximum observed frame interval, and any fallback required.",
+    "Produce deterministic assembled-state evidence at 1280x800 and 1920x1080 from the new artwork, recording dimensions and SHA-256 hashes.",
+    "Visually inspect the evidence for exact wording/capitalization, complete two-line composition, recognizable source typography, correct aspect ratio, no clipping, no missing letter regions, no obvious coarse-grid loss at normal viewing size, and appropriate cyan glow.",
+    "Commit and non-force push only the authorized target-branch changes, then publish a durable GACP result receipt with exact evidence and stop for owner visual review."
+  ],
+  "fidelity_requirements": {
+    "deck_preview": "1280x800 native drawable or deterministic 1280x800 capture using the complete two-line composition.",
+    "production_evidence": "1920x1080 deterministic capture using the same source-derived targets and aspect-preserving placement.",
+    "assembled_quality": "The held assembled frame must read clearly as blAIne above Home Platform and appear high-density/nearly continuous at normal viewing size; an HD-sized canvas containing a visibly coarse dot-matrix approximation is not sufficient.",
+    "density": "Use the new source's real foreground detail. Literal mode must remain source-pixel-derived. Adaptive mode may reduce density deterministically, but evidence must clearly identify which mode is shown.",
+    "performance": "Prefer real-time Deck preview, but do not sacrifice the required 1080p visual fidelity merely to meet real-time playback. If the highest-fidelity mode cannot run acceptably in real time, preserve it for deterministic offline capture and report the measured limitation.",
+    "acceptance": "Technical PASS and agent visual inspection are evidence only. Final visual acceptance belongs to the owner."
+  },
+  "allowed_paths": [
+    "README.md",
+    "apps/wordmark-demo/CMakeLists.txt",
+    "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+    "apps/wordmark-demo/include/blaine/demo/wordmark_scene.hpp",
+    "apps/wordmark-demo/src/main.cpp",
+    "apps/wordmark-demo/src/wordmark_scene.cpp",
+    "docs/evidence/",
+    "docs/wordmark-particle-proof.md",
+    "tests/CMakeLists.txt",
+    "tests/wordmark_scene_tests.cpp"
+  ],
+  "confirmed_exclusions": [
+    "no merge into main",
+    "no deletion or history rewrite of prior proof or revision branches",
+    "no general-purpose renderer or broad backend redesign",
+    "no GPU particle simulation, shader system, 3D system, or unrelated post-processing architecture",
+    "no editor, timeline, audio, audio reactivity, project I/O, AI authoring, export pipeline, deployment, or networking",
+    "no sand, smoke, wind, turbulence, dispersal, or other new particle-material behavior in this slice",
+    "no operating-system package installation, vendored dependency, force-push, amend, squash, rebase, branch deletion, or destructive Git action",
+    "no final visual acceptance or merge authorization on behalf of the owner"
+  ],
+  "validation_requirements": [
+    "Read target and GACP AGENTS.md completely, the complete governing workflow, this handoff, and the prior result before substantive work.",
+    "Verify repository identities, remotes, branches, upstreams, clean tracked state, required commits, and remote synchronization.",
+    "Verify the owner PNG and tracked copy byte-for-byte and by SHA-256.",
+    "Prove deterministic target extraction and repeated deterministic capture hashes.",
+    "Perform clean release build, complete CTest, repeated focused tests, studio/demo smoke checks, git diff --check, exact changed-file scope review, dependency/license review if linkage changes, and sensitive/publication safety scanning.",
+    "Capture and inspect both 1280x800 and 1920x1080 evidence from the new source.",
+    "Confirm target main remains exactly 790798904db67391961644504cb98468d060782f.",
+    "Confirm local, upstream, and remote working branch synchronization after publication."
+  ],
+  "stop_conditions": [
+    "Any mandatory GACP or target prerequisite cannot be verified.",
+    "The source path resolves ambiguously or the exact file is missing, invalid, unexpected, or not materially higher resolution than 369x121.",
+    "The target base branch is not at required commit 550b2e85f22eec935eafcd88411beff0c0cc616a or main differs from the declared baseline.",
+    "Unexpected tracked changes, scope expansion, sensitive/publication concern, unapproved dependency, or architecture decision is required.",
+    "The full two-line artwork cannot be extracted without treating a material portion of the dark background as particles.",
+    "Build, tests, deterministic checks, native runtime, evidence generation, scope validation, or publication verification fails.",
+    "Any merge into main, destructive action, or work outside the authorized paths would be required."
+  ],
+  "publication": {
+    "target_repository_branch": "gacp/blaine-av-studio-hd-home-platform-artwork-revision-20260808",
+    "target_commit_authorized": true,
+    "target_push_authorized": true,
+    "target_main_unchanged_required": true,
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_result_branch": "gacp/blaine-av-studio-hd-home-platform-artwork-revision-result-20260808",
+    "result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_HD_Home_Platform_Artwork_Revision_Result_2026-08-08.json",
+    "result_commit_and_non_force_push_authorized": true
+  },
+  "required_result": {
+    "status": "PASS, BLOCKED, or FAIL",
+    "include": [
+      "exact source byte count, dimensions, pixel format, SHA-256, and byte-identity result",
+      "target base, branch, implementation commit, changed files, and main-unchanged evidence",
+      "literal and adaptive extraction rules and particle counts",
+      "1280x800 and 1920x1080 evidence paths, dimensions, hashes, and visual inspection findings",
+      "Steam Deck runtime measurements and render batching",
+      "complete validation outcomes, exclusions, exceptions, blockers, and next owner gate"
+    ],
+    "next_gate": "Owner substantive visual review. No merge or subsequent particle-behavior slice is authorized by this handoff."
+  }
+}
