@@ -1,0 +1,112 @@
+{
+  "protocol": "GACP",
+  "schema_version": "1.0",
+  "handoff_id": "blaine-av-studio-website-derived-brand-artwork-revision-2026-08-08",
+  "created_at": "2026-08-08",
+  "source_environment": "ChatGPT owner-facing coordination",
+  "authorization": {
+    "status": "owner-authorized",
+    "basis": "The owner rejected the generated font treatment and explicitly directed Codex to use the original blAIne logo treatment from the local blaineai.me website as the rendering source.",
+    "website_source_root": "/run/media/deck/blAIne-476GB-SAM/blAIne/repositories/website/blaineai.me/",
+    "prior_result_commit": "8497b21e710102e9a10ec666037956b4ff11cdfd",
+    "prior_result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_HD_Home_Platform_Artwork_Revision_Result_2026-08-08.json",
+    "prior_target_commit": "76071acbc96323079292111c12a26e88f2681938",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "objective": "Use the local blaineai.me website's actual wordmark implementation and resolved typography as the authoritative visual source, generate a lossless high-resolution two-line master reading 'blAIne' above 'Home Platform', replace the rejected generated-font artwork on a new governed AV Studio revision branch, and validate the existing particle proof at native Steam Deck and 1080p sizes.",
+  "target": {
+    "repository": "blainesmith33/blAIne_av_studio",
+    "base_branch": "gacp/blaine-av-studio-hd-home-platform-artwork-revision-20260808",
+    "required_base_commit": "76071acbc96323079292111c12a26e88f2681938",
+    "working_branch": "gacp/blaine-av-studio-website-brand-artwork-revision-20260808",
+    "authoritative_main_baseline": "790798904db67391961644504cb98468d060782f",
+    "merge_to_main": false
+  },
+  "website_source": {
+    "local_root": "/run/media/deck/blAIne-476GB-SAM/blAIne/repositories/website/blaineai.me/",
+    "access": "read-only",
+    "requirement": "Inspect the applicable AGENTS.md files and the website source, then identify and record the exact markup, CSS declarations, font family, font files or system-font resolution, weights, letter spacing, colors, glow, and layout that produce the owner's original blAIne wordmark.",
+    "priority": "Prefer the real website SVG/image/font asset when one exists. Otherwise render the actual website component and resolved CSS using the same local font resources. Do not guess, substitute, or use image generation.",
+    "stop_condition": "Stop without target modification if the website root is absent, its governance forbids this read-only reuse, the original wordmark cannot be identified unambiguously, or the required font/asset cannot be reproduced faithfully."
+  },
+  "authorized_work": [
+    "Read the local website repository and applicable governance files without modifying any website file, branch, index, or working-tree state.",
+    "Record provenance for the exact website files, selectors/assets, resolved typography, source repository commit and dirty-state observation used to reproduce the logo.",
+    "Generate a lossless transparent or dark-background 3840x2160 PNG master using the actual website wordmark treatment, with exact text blAIne as the dominant first line and Home Platform centered beneath it in a restrained compatible treatment.",
+    "Preserve the website's original white/pale outer letters and cyan/blue AI emphasis and glow. Do not invent a replacement primary font or redraw the primary wordmark.",
+    "Add the generated master to the AV Studio governed branch and record its dimensions, pixel format, byte count, and SHA-256.",
+    "Replace only the current particle source artwork and make narrowly necessary extraction, test, documentation, title, placement, or evidence updates while preserving existing deterministic behavior and literal/adaptive modes.",
+    "Produce and visually inspect assembled-state evidence at 1280x800 and 1920x1080, using the highest-fidelity practical mode and the full two-line composition.",
+    "Run the complete scoped validation, commit and non-force push the new target branch, publish the durable GACP result, and stop for owner visual review."
+  ],
+  "fidelity_requirements": {
+    "primary_wordmark": "The blAIne first line must reproduce the original website typography, capitalization, spacing, proportions, colors, and cyan AI treatment rather than the rejected generated-font design.",
+    "subtitle": "Home Platform must be centered beneath the wordmark, clearly legible, visually subordinate, and compatible with the website brand. Its exact treatment may be derived from the website's secondary typography without changing the primary wordmark.",
+    "master": "3840x2160 lossless PNG, generated directly from vector/text/CSS or a browser render at target resolution; no upscaled screenshot and no generative reconstruction.",
+    "deck_preview": "Native 1280x800 assembled evidence with aspect-preserving placement and no clipping.",
+    "production_evidence": "Deterministic 1920x1080 assembled evidence from the same master.",
+    "assembled_quality": "High-density and nearly continuous at normal viewing size; no coarse dot-matrix appearance.",
+    "acceptance": "Technical PASS and agent inspection are evidence only. Final brand and visual acceptance belongs to the owner."
+  },
+  "allowed_target_paths": [
+    "README.md",
+    "apps/wordmark-demo/CMakeLists.txt",
+    "apps/wordmark-demo/assets/",
+    "apps/wordmark-demo/include/blaine/demo/wordmark_scene.hpp",
+    "apps/wordmark-demo/src/main.cpp",
+    "apps/wordmark-demo/src/wordmark_scene.cpp",
+    "docs/evidence/",
+    "docs/wordmark-particle-proof.md",
+    "tests/CMakeLists.txt",
+    "tests/wordmark_scene_tests.cpp"
+  ],
+  "confirmed_exclusions": [
+    "no modification, commit, stash, reset, cleanup, or publication in the website repository",
+    "no merge into AV Studio main",
+    "no deletion or history rewrite of prior branches",
+    "no guessed or generated replacement for the website wordmark font",
+    "no broad renderer redesign, new dependency unless strictly required and separately stopped for approval, GPU simulation, editor, timeline, audio, AI authoring, export pipeline, deployment, or networking",
+    "no sand, wind, smoke, turbulence, dispersal, or other new material behavior",
+    "no force-push, amend, squash, rebase, branch deletion, package installation, or destructive action",
+    "no final visual acceptance on behalf of the owner"
+  ],
+  "validation_requirements": [
+    "Read target, website, and GACP AGENTS.md files completely where present; read the governing workflow, this handoff, and the prior result.",
+    "Verify all repository identities, remotes, required commits, upstream synchronization, and tracked dirty state before substantive work; preserve any pre-existing website state untouched.",
+    "Prove the master was produced from actual website source/resolved resources, record provenance and SHA-256, and prove it is 3840x2160 rather than an upscaled raster.",
+    "Run clean release build, complete CTest, repeated deterministic focused tests, smoke tests, source extraction/count checks, repeated capture-hash checks, git diff --check, exact scope review, and sensitive/publication scanning.",
+    "Capture and inspect native 1280x800 and deterministic 1920x1080 evidence; report particle counts, batching, average and maximum observed frame intervals, and any fallback.",
+    "Confirm AV Studio main remains exactly 790798904db67391961644504cb98468d060782f and the website repository remains byte-for-byte untouched by the operation.",
+    "Confirm local, upstream, and remote working-branch synchronization after publication."
+  ],
+  "stop_conditions": [
+    "Any required repository, governance, source, font, asset, or baseline cannot be verified.",
+    "The website source is ambiguous or cannot reproduce the original wordmark faithfully without guessing.",
+    "A website modification, unapproved dependency, package installation, scope expansion, sensitive publication, architecture decision, destructive action, or main merge would be required.",
+    "Build, tests, deterministic evidence, runtime validation, visual inspection, scope checks, or publication verification fails."
+  ],
+  "publication": {
+    "target_repository_branch": "gacp/blaine-av-studio-website-brand-artwork-revision-20260808",
+    "target_commit_authorized": true,
+    "target_push_authorized": true,
+    "target_main_unchanged_required": true,
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_result_branch": "gacp/blaine-av-studio-website-brand-artwork-revision-result-20260808",
+    "result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_Website_Brand_Artwork_Revision_Result_2026-08-08.json",
+    "result_commit_and_non_force_push_authorized": true
+  },
+  "required_result": {
+    "status": "PASS, BLOCKED, or FAIL",
+    "include": [
+      "website source provenance, relevant files/selectors/assets, resolved font details, source commit, and untouched-state evidence",
+      "master path, generation method, dimensions, pixel format, byte count, and SHA-256",
+      "target base, branch, implementation commit, changed files, and main-unchanged evidence",
+      "literal/adaptive extraction rules and particle counts",
+      "1280x800 and 1920x1080 evidence paths, hashes, visual findings, runtime measurements, and batching",
+      "complete validation, exclusions, exceptions, blockers, and next owner gate"
+    ],
+    "next_gate": "Owner substantive visual review. No merge or sand/wind behavior is authorized."
+  }
+}
