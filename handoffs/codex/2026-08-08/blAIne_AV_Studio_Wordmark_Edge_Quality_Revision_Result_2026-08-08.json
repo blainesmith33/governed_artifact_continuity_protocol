@@ -1,0 +1,243 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-wordmark-edge-quality-revision-20260808",
+  "created_at": "2026-08-08T23:01:11Z",
+  "manifest_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_Wordmark_Edge_Quality_Revision_Authorization_2026-08-08.json",
+  "authorization": {
+    "handoff_commit": "074e223f9e690763f28c0b24f2a84501926d63f8",
+    "handoff_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_Wordmark_Edge_Quality_Revision_Authorization_2026-08-08.json",
+    "prior_result_commit": "11a064c2fecd2b5e5cdc1654fde502ce229a4f89",
+    "prior_result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_Website_Brand_Artwork_Revision_Result_2026-08-08.json",
+    "prior_target_commit": "ca1c078f9bc77b91c2597ab261485256048cb377",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "status": "PASS",
+  "status_summary": "The website-derived particle assembly now converges continuously into a clean reconstruction of the unchanged authoritative 4K source. Settled circular particle geometry and glow no longer roughen glyph contours; exact target positions hold without jitter. Native near-settled, native settled, and deterministic 1080p evidence passed. Main was not changed.",
+  "repository": {
+    "name": "blainesmith33/blAIne_av_studio",
+    "branch": "gacp/blaine-av-studio-wordmark-edge-quality-revision-20260808",
+    "base_commit": "ca1c078f9bc77b91c2597ab261485256048cb377",
+    "implementation_parent": "ca1c078f9bc77b91c2597ab261485256048cb377",
+    "implementation_commit": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+    "authoritative_main_baseline": "790798904db67391961644504cb98468d060782f"
+  },
+  "root_cause": {
+    "finding": "The settled target coordinates were deterministic, but adaptive centers were approximately 0.6 output pixels apart at native size while each circular sprite was clamped to a 2.2-pixel diameter. Opaque overlapping circles created scalloped curved and diagonal boundaries, and the separate particle glow softened the apparent AI geometry.",
+    "jitter_before": "No material random hold jitter existed, but the interpolation formula did not explicitly branch to target coordinates after assembly and retained a mathematically tiny sine residual.",
+    "source_or_typography_defect": false
+  },
+  "correction": {
+    "selected": "A final 0.85-second smoothstep convergence, starting at 3.15 seconds, progressively reduces particle opacity and radius while revealing a linearly filtered clean composite uploaded from the unchanged 4K source. At 4.0 seconds coordinates are explicitly set to exact targets, particle alpha is zero, and the clean source composite is the only settled draw submission.",
+    "motion_preserved": "Scatter, stable seed, edge starts, curved four-second assembly, replay, fullscreen/resize, literal/adaptive modes, source colors, layout, and controls remain intact. The clean layer is absent for the first 3.15 seconds, so the animation remains particle assembly rather than a logo-only crossfade.",
+    "transition": "Clean-composite and particle opacities are complementary smoothstep values and change continuously; particle radius also contracts by up to 35 percent during final convergence. There is no last-frame opacity or position pop.",
+    "settlement_and_jitter": "At elapsed time >= 4.0 seconds, particle positions are assigned directly to source-derived target positions. Tests prove their inverse-mapped coordinates are exact source-pixel centers and that draw data is identical between settlement and a later hold.",
+    "clean_reconstruction": "The same decoded 3840x2160 master is uploaded unchanged to an SDL RGBA texture and linearly scaled into the existing centered 90-percent aspect-fit placement.",
+    "glow_separation": "During motion, bounded cyan glow remains a distinct SDL_RenderGeometry pass capped at alpha 24. At settlement particle alpha is zero, so neither particle circles nor their glow can alter the clean source silhouette; the source's authored bounded cyan illumination remains visible.",
+    "capture_reproducibility": "The new --capture-time option resets and advances the deterministic scene to the exact requested time immediately before off-screen rendering, eliminating frame-threshold overshoot from evidence captures."
+  },
+  "source_integrity": {
+    "path": "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+    "dimensions": "3840x2160",
+    "byte_count": 240356,
+    "pixel_format": "8-bit RGB, non-interlaced",
+    "sha256_before_and_after": "d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048",
+    "changed": false,
+    "website_repository_untouched": true
+  },
+  "density_modes": {
+    "literal_particle_count": 981222,
+    "adaptive_particle_count": 247142,
+    "counts_changed": false,
+    "source_derived_colors_and_alpha": true
+  },
+  "rendering_layers": {
+    "moving_or_converging": "at most two particle submissions, one bounded cyan glow pass and one particle geometry pass, plus one clean-composite texture submission after 3.15 seconds",
+    "settled": "one clean-composite texture submission; transparent particle and glow entries are skipped",
+    "dependency_change": false,
+    "architecture_change": false
+  },
+  "changed_files": [
+    "README.md",
+    "apps/wordmark-demo/include/blaine/demo/wordmark_scene.hpp",
+    "apps/wordmark-demo/src/main.cpp",
+    "apps/wordmark-demo/src/wordmark_scene.cpp",
+    "docs/evidence/wordmark-edge-corrected-near-1280x800.png",
+    "docs/evidence/wordmark-edge-corrected-settled-1280x800.png",
+    "docs/evidence/wordmark-edge-corrected-settled-1920x1080.png",
+    "docs/wordmark-particle-proof.md",
+    "tests/wordmark_scene_tests.cpp"
+  ],
+  "evidence": {
+    "before_native": {
+      "path": "docs/evidence/wordmark-website-brand-adaptive-1280x800.png",
+      "dimensions": "1280x800",
+      "sha256": "c43c7773aac485221441c87c4d1c7b91e0e353a219fccac88acc8017d97305ca",
+      "finding": "The prior settled adaptive frame shows visibly scalloped, granular edges on curved and diagonal glyph regions and rough subtitle contours."
+    },
+    "near_settled_native": {
+      "path": "docs/evidence/wordmark-edge-corrected-near-1280x800.png",
+      "scene_time_seconds": 3.7,
+      "dimensions": "1280x800",
+      "sha256": "b84d50999b6b04cc1e3b1a27edfc7094194b7ec281fbbe8fab9920566a2cc574",
+      "repeat_bmp_sha256": "3455c6c291d763322a340efeaddce67637952250fb256bdfe6fbf95ed46badc5",
+      "finding": "Loose granular particles remain clearly visible while the b/e curves, A diagonals, stems, and subtitle visibly tighten; the transition is continuous and does not read as a simple logo crossfade."
+    },
+    "settled_native": {
+      "path": "docs/evidence/wordmark-edge-corrected-settled-1280x800.png",
+      "scene_time_seconds": 5.0,
+      "dimensions": "1280x800",
+      "sha256": "7509de2cffb60086993f49be4f1db263dc65493a51997e5c3378b75f53c2b841",
+      "repeat_bmp_sha256": "0d75c1a7c91f82bb4dbdb8b4f7d876023d9a4fdb1447a3a58136138f3bf091e3",
+      "finding": "The b bowl, e curve/aperture, A diagonals, n shoulder, stems, and subtitle are smooth and anti-aliased with no chewed, dotted, fuzzy, or scalloped boundary. Cyan glow is bounded outside a crisp AI silhouette."
+    },
+    "settled_1080p": {
+      "path": "docs/evidence/wordmark-edge-corrected-settled-1920x1080.png",
+      "scene_time_seconds": 5.0,
+      "dimensions": "1920x1080",
+      "sha256": "570673464364790ab088979e0248f2f5eebcb9bb6740aa2ac57e2e85002633ee",
+      "repeat_bmp_sha256": "6a61ac57874b4eb808699561a0c849fd040b2c10d0d06ca9118df18f7c6bf5e9",
+      "finding": "The full two-line composition remains centered, unclipped, smooth, and faithful to the authoritative source at original resolution."
+    }
+  },
+  "performance": {
+    "adaptive_particles": 247142,
+    "near_settled_native_runs": [
+      {
+        "frames": 80,
+        "average_frame_ms": 49.482,
+        "maximum_frame_ms": 111.638
+      },
+      {
+        "frames": 80,
+        "average_frame_ms": 49.658,
+        "maximum_frame_ms": 119.595
+      }
+    ],
+    "settled_native_runs": [
+      {
+        "frames": 179,
+        "average_frame_ms": 28.645,
+        "maximum_frame_ms": 87.051
+      },
+      {
+        "frames": 176,
+        "average_frame_ms": 29.138,
+        "maximum_frame_ms": 93.622
+      }
+    ],
+    "settled_1080p_runs": [
+      {
+        "frames": 178,
+        "average_frame_ms": 29.235,
+        "maximum_frame_ms": 113.028
+      },
+      {
+        "frames": 176,
+        "average_frame_ms": 29.532,
+        "maximum_frame_ms": 108.769
+      }
+    ],
+    "assessment": "The active particle phase remains approximately 49 ms per frame, consistent with the prior approximately 48 ms evidence. Full five-second runs improve to approximately 29 ms per frame because settled transparent particle batches are skipped; no material regression was observed."
+  },
+  "validation": [
+    {
+      "name": "governance-and-state-bootstrap",
+      "status": "PASS",
+      "evidence": "Read target and GACP AGENTS.md, complete workflow, exact handoff, and prior result. Verified repository identities/remotes, clean tracked state, synchronized exact base ca1c078f9bc77b91c2597ab261485256048cb377, remote branch absence, source SHA-256, and main 790798904db67391961644504cb98468d060782f before modification."
+    },
+    {
+      "name": "base-preflight",
+      "status": "PASS",
+      "evidence": "A clean installed-SDK release build at the required base compiled all 13 targets and CTest passed 2 of 2 before modification."
+    },
+    {
+      "name": "clean-release-build-and-tests",
+      "status": "PASS",
+      "evidence": "A final fresh Ninja release build compiled all 13 targets with GCC 15.2.0. Complete CTest passed particle-core and wordmark-scene, 2 of 2; the focused wordmark test then passed ten consecutive runs."
+    },
+    {
+      "name": "deterministic-edge-quality-tests",
+      "status": "PASS",
+      "evidence": "Tests cover zero composite opacity/full particle opacity at restart, delayed 3.15-second reveal, strictly progressive complementary opacities, full clean settlement, zero settled particle alpha, exact source-pixel-center convergence, identical settlement/hold draw data, source-derived RGB, bounded cyan classification, restart, prior deterministic motion, counts, aspect fit, and invalid inputs."
+    },
+    {
+      "name": "sanitizers",
+      "status": "PASS",
+      "evidence": "AddressSanitizer and UndefinedBehaviorSanitizer CTest passed 2 of 2; wordmark-scene completed in 37.66 seconds. Leak detection was disabled for SDK ptrace confinement."
+    },
+    {
+      "name": "smoke",
+      "status": "PASS",
+      "evidence": "Studio version 0.0.1 initialized successfully; demo help exposed preserved literal/adaptive modes and controls plus the bounded --capture-time evidence option."
+    },
+    {
+      "name": "steam-deck-graphical-validation",
+      "status": "PASS",
+      "evidence": "All five corrected adaptive executions opened in the active SteamOS graphical environment at actual 1280x800 drawable, reported 247142 particles and the bounded layer counts, produced requested near/settled/native/1080p captures, and exited cleanly."
+    },
+    {
+      "name": "capture-reproducibility",
+      "status": "PASS",
+      "evidence": "Separate near-settled native, settled native, and settled 1080p pairs were byte-identical at their recorded BMP SHA-256 values."
+    },
+    {
+      "name": "original-resolution-visual-inspection",
+      "status": "PASS",
+      "evidence": "Matched prior/native, corrected near-settled/native, corrected settled/native, and corrected settled/1080p evidence was inspected at original resolution with concrete review of curves, diagonals, subtitle, transition continuity, centering, typography, and AI glow separation. Final owner acceptance remains pending."
+    },
+    {
+      "name": "scope-source-safety-and-sensitive-scan",
+      "status": "PASS",
+      "evidence": "Exactly nine authorized paths changed. The authoritative asset retained SHA-256 d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048; website state/source hashes remained unchanged. git diff --check and sensitive-content scanning passed. No dependency, broader architecture, generated build output, or excluded feature changed."
+    },
+    {
+      "name": "post-publication-synchronization",
+      "status": "PASS",
+      "evidence": "Local HEAD, configured upstream, and remote working branch resolve to 149efd9e9e8b2c58a287a5506d1f83e87262e0c2; target main remains 790798904db67391961644504cb98468d060782f; target tracked worktree and index are clean."
+    }
+  ],
+  "confirmed_exclusions": [
+    "no change to the 3840x2160 source artwork or website repository",
+    "no font, wording, capitalization, spacing, color, glow authorship, or brand-layout redesign",
+    "no merge into AV Studio main",
+    "no deletion or history rewrite of prior branches",
+    "no broad renderer architecture rewrite or new dependency",
+    "no sand, wind, smoke, turbulence, dispersal, audio, timeline, editor, AI authoring, export, deployment, or networking",
+    "no force-push, amend, squash, rebase, branch deletion, package installation, or destructive action",
+    "no final visual acceptance on behalf of the owner"
+  ],
+  "exceptions": [
+    "LeakSanitizer could not run under SDK ptrace confinement; AddressSanitizer and UndefinedBehaviorSanitizer passed with leak detection disabled."
+  ],
+  "blockers": [],
+  "visual_review": {
+    "self_accepted": false,
+    "owner_review_required": true,
+    "assessment": "Technical and visual evidence shows the requested contour correction without changing the brand source or replacing particle assembly. Substantive visual acceptance remains the owner's gate."
+  },
+  "action_outcomes": {
+    "target_stage": "performed-and-verified",
+    "target_commit": "performed-and-verified",
+    "target_push": "performed-non-force-and-verified",
+    "target_main_merge": "not-authorized-and-not-performed",
+    "gacp_result_stage": "pending",
+    "gacp_result_commit": "pending",
+    "gacp_result_push": "pending"
+  },
+  "publication": {
+    "target_repository": "blainesmith33/blAIne_av_studio",
+    "target_branch": "gacp/blaine-av-studio-wordmark-edge-quality-revision-20260808",
+    "target_commit": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+    "target_main_commit_unchanged": "790798904db67391961644504cb98468d060782f",
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_branch": "gacp/blaine-av-studio-wordmark-edge-quality-revision-result-20260808",
+    "gacp_base_commit": "074e223f9e690763f28c0b24f2a84501926d63f8",
+    "result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_Wordmark_Edge_Quality_Revision_Result_2026-08-08.json",
+    "receipt_publication": "commit-containing-this-receipt"
+  },
+  "ready_for_real_migration": false,
+  "next_gate": "Owner substantive visual review. No merge or material-effect behavior is authorized."
+}
