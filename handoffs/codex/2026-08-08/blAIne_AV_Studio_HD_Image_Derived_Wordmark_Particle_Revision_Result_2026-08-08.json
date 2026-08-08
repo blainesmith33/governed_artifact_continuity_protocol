@@ -1,0 +1,236 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-hd-image-derived-wordmark-particle-revision-20260808",
+  "created_at": "2026-08-08T21:13:49Z",
+  "manifest_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_HD_Image_Derived_Wordmark_Particle_Revision_Authorization_2026-08-08.json",
+  "authorization": {
+    "handoff_commit": "d718a4c4060c6bab735162ec12fc15a5eec826cd",
+    "handoff_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_HD_Image_Derived_Wordmark_Particle_Revision_Authorization_2026-08-08.json",
+    "prior_visual_review_commit": "608323c11a21163d9cf1e165cfa4b6bb0577e404",
+    "prior_visual_review_path": "handoffs/chatgpt/2026-08-08/blAIne_AV_Studio_First_Visible_Wordmark_Proof_Visual_Review_and_HD_Revision_Request_2026-08-08.md",
+    "prior_proof_result_commit": "4040934e152351c45d5b2cf6bc1b53a310b22c5e",
+    "prior_proof_result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_First_Visible_Wordmark_Particle_Proof_Result_2026-08-08.json",
+    "owner_decision": "owner-authorized revision",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "status": "PASS",
+  "status_summary": "The prior coarse proof was revised on the specified governed branch into an HD, image-derived particle demonstration using the exact owner artwork, literal and adaptive density modes, native 1280x800 presentation, deterministic 1080p output, and batched rendering; main was not changed and owner visual acceptance remains pending.",
+  "repository": {
+    "name": "blainesmith33/blAIne_av_studio",
+    "branch": "gacp/blaine-av-studio-hd-wordmark-particle-revision-20260808",
+    "base_commit": "1c218588b17bdf41307b69f821f8a079d029e27f",
+    "implementation_parent": "1c218588b17bdf41307b69f821f8a079d029e27f",
+    "implementation_commit": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+    "authoritative_main_baseline": "790798904db67391961644504cb98468d060782f"
+  },
+  "source_artwork": {
+    "owner_path": "/home/deck/Pictures/Screenshots/blAIne.png",
+    "repository_path": "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+    "media_type": "image/png",
+    "byte_count": 24695,
+    "dimensions": "369x121",
+    "pixel_format": "8-bit RGBA",
+    "alpha_characteristic": "all 44649 decoded pixels have alpha 255",
+    "sha256": "f3bf3f482783e691ebda84f5311fa6636f810fd4a64b3831439f08fab3320330",
+    "byte_identity_verified": true,
+    "publication_basis": "The owner-provided source path and bounded repository publication were explicitly authorized by the governing handoff; no broader rights claim is made."
+  },
+  "density_modes": {
+    "meaningful_visible_pixel_rule": "alpha >= 16 and maximum RGB-channel distance > 16 from the rounded four-corner background average RGBA (16,20,25,255)",
+    "literal": {
+      "sampling": "one target at the exact center of every meaningful visible source pixel",
+      "particle_count": 12369,
+      "cyan_region_count": 6971,
+      "source_rgba_preserved": true
+    },
+    "adaptive": {
+      "sampling": "one target per occupied 2x2 source block, selecting the strongest-background-contrast actual source pixel with row-major tie breaking",
+      "particle_count": 3265,
+      "source_rgba_preserved": true
+    }
+  },
+  "rendering_integration": {
+    "placement": "Resolution-independent normalized source coordinates with centered 90-percent aspect-fit placement against the actual framebuffer or capture target",
+    "native_default": "Fullscreen-desktop 1280x800 on Steam Deck; F11 exposes a resizable window and output size is queried every frame",
+    "production_capture": "Deterministic off-screen SDL render target validated at 1920x1080",
+    "particle_primitive": "Generated antialiased 32x32 circle texture",
+    "batching": "One SDL_RenderGeometry submission for bounded cyan glow plus one for all particles per frame",
+    "dependencies": [
+      "SteamOS sdl2-compat 2.32.56-2, Zlib license",
+      "libpng 1.6.58, libpng-2.0 license",
+      "zlib 1.3.1, existing libpng dependency"
+    ],
+    "vendored": false,
+    "operating_system_mutated": false,
+    "general_renderer_introduced": false
+  },
+  "implemented": [
+    "copied the exact owner PNG into the tracked reference-asset path with byte identity preserved",
+    "replaced the provisional plaintext mask on the revision branch with deterministic libpng RGBA decoding",
+    "implemented documented opaque-background exclusion and literal per-meaningful-visible-pixel targets",
+    "implemented deterministic adaptive 2x2 source-pixel selection for lower-density preview",
+    "preserved source coordinates, colors, opacity, stylized contours, proportions, spacing, and capitalization",
+    "converted targets, starts, and arcs to resolution-independent normalized coordinates",
+    "defaulted the Deck presentation to the native 1280x800 fullscreen drawable and added F11 window resizing",
+    "added deterministic aspect-preserving off-screen capture through 1920x1080",
+    "replaced per-particle line drawing with smooth textured geometry batches using two particle submissions per frame",
+    "preserved fixed-seed scatter, four-second assembly, hold, restart, and clean exit",
+    "added focused PNG, extraction, density, source-RGBA, coordinate scaling, deterministic motion, restart, draw-data, alpha-rule, and invalid-input tests",
+    "added native literal/adaptive and 1080p literal review evidence plus scoped provenance, usage, dependency, and performance documentation"
+  ],
+  "changed_files": [
+    "README.md",
+    "apps/wordmark-demo/CMakeLists.txt",
+    "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+    "apps/wordmark-demo/assets/blaine-wordmark.mask (deleted on revision branch; preserved on prior proof branch)",
+    "apps/wordmark-demo/include/blaine/demo/wordmark_scene.hpp",
+    "apps/wordmark-demo/src/main.cpp",
+    "apps/wordmark-demo/src/wordmark_scene.cpp",
+    "docs/evidence/wordmark-hd-adaptive-1280x800.png",
+    "docs/evidence/wordmark-hd-literal-1280x800.png",
+    "docs/evidence/wordmark-hd-literal-1920x1080.png",
+    "docs/wordmark-particle-proof.md",
+    "tests/CMakeLists.txt",
+    "tests/wordmark_scene_tests.cpp"
+  ],
+  "evidence": [
+    {
+      "path": "docs/evidence/wordmark-hd-adaptive-1280x800.png",
+      "mode": "adaptive",
+      "dimensions": "1280x800",
+      "sha256": "f1fbd565fa555517e156f82d1bd44533761f4c825a952c1f551b353f541ea0b5"
+    },
+    {
+      "path": "docs/evidence/wordmark-hd-literal-1280x800.png",
+      "mode": "literal",
+      "dimensions": "1280x800",
+      "sha256": "d10d48795cd429d8cce79cb85d91bf0c5c5c974a03475fb4899311bdf5224ee5"
+    },
+    {
+      "path": "docs/evidence/wordmark-hd-literal-1920x1080.png",
+      "mode": "literal",
+      "dimensions": "1920x1080",
+      "sha256": "cca70c9a3dc1833f130beea0b6a18bd058d4d5ffd58a4c7f2a9ee5a9ba7dbb43"
+    }
+  ],
+  "validation": [
+    {
+      "name": "bootstrap-and-governed-state",
+      "status": "PASS",
+      "evidence": "Read target and GACP AGENTS files, the complete workflow, exact handoff, prior visual review, and prior result; verified target/GACP identities and remotes, clean tracked state, main at 790798904db67391961644504cb98468d060782f, and prior proof branch at 1c218588b17bdf41307b69f821f8a079d029e27f."
+    },
+    {
+      "name": "source-artwork-integrity",
+      "status": "PASS",
+      "evidence": "The owner file was readable as a 24,695-byte 369x121 RGBA PNG depicting the intended stylized blAIne artwork. Source and tracked copy were byte-identical by cmp and SHA-256 f3bf3f482783e691ebda84f5311fa6636f810fd4a64b3831439f08fab3320330."
+    },
+    {
+      "name": "prior-proof-preflight",
+      "status": "PASS",
+      "evidence": "Before implementation, a fresh release configure/build passed both prior CTests and the existing studio smoke check."
+    },
+    {
+      "name": "clean-release-build-and-ctest",
+      "status": "PASS",
+      "evidence": "A final fresh disposable Ninja release build compiled all 13 targets with GCC 15.2.0 and no warnings; CTest passed particle-core and wordmark-scene, 2 of 2."
+    },
+    {
+      "name": "image-density-coordinate-and-conversion-tests",
+      "status": "PASS",
+      "evidence": "Focused tests verified PNG dimensions/pixels/alpha, four-corner background sampling, 12,369 literal targets, 3,265 adaptive targets, actual source-pixel RGBA retention, 6,971 literal cyan targets, native/1080p aspect fit and bounds, deterministic target/motion/draw data, restart, alpha threshold, missing PNG, and invalid dimensions."
+    },
+    {
+      "name": "deterministic-repeat",
+      "status": "PASS",
+      "evidence": "The complete HD image-derived test executable passed ten consecutive runs. Two separately rendered literal 1920x1080 BMP frames were byte-identical at SHA-256 0d10fa3e0f4dc0c3d1fea9c5bdda2a49224bb4853b9763074f66a5d19e1ab504."
+    },
+    {
+      "name": "address-and-undefined-behavior-sanitizers",
+      "status": "PASS",
+      "evidence": "Particle-core and image-derived wordmark tests passed under AddressSanitizer and UndefinedBehaviorSanitizer with leak detection disabled because LeakSanitizer cannot operate under the SDK sandbox's ptrace confinement."
+    },
+    {
+      "name": "studio-and-cli-smoke",
+      "status": "PASS",
+      "evidence": "The existing studio reported version 0.0.1 and successful engine initialization; demo help reported both density modes, capture sizing, restart, resize, and exit controls; invalid 0x800 capture dimensions were rejected cleanly."
+    },
+    {
+      "name": "steam-deck-adaptive-native-runtime",
+      "status": "PASS",
+      "evidence": "Adaptive mode opened in the active SteamOS Wayland graphical session with actual drawable 1280x800, rendered 3,265 particles in two submissions, captured after the assembled hold, and exited cleanly: 455 frames, 11.043 ms average, 14.230 ms maximum observed frame interval."
+    },
+    {
+      "name": "steam-deck-literal-native-runtime",
+      "status": "PASS",
+      "evidence": "Literal mode opened in the active SteamOS Wayland graphical session with actual drawable 1280x800, rendered 12,369 particles in two submissions, captured after the assembled hold, and exited cleanly: 448 frames, 11.235 ms average, 22.816 ms maximum observed frame interval."
+    },
+    {
+      "name": "restart-and-exit-runtime",
+      "status": "PASS",
+      "evidence": "An interactive adaptive run logged two replay restarts and clean exit; nonvisual tests independently verified exact restart state."
+    },
+    {
+      "name": "native-and-1080p-evidence-review",
+      "status": "PASS",
+      "evidence": "All three PNG captures were dimension-checked and visually inspected. Literal and adaptive native frames showed the complete stylized blAIne artwork, source-derived pale/cyan coloring, bounded AI glow, and no clipping; the 1920x1080 frame preserved identical artwork proportions. This is execution evidence, not owner acceptance."
+    },
+    {
+      "name": "dependency-license-and-linkage",
+      "status": "PASS",
+      "evidence": "Installed package metadata and final linkage confirmed sdl2-compat 2.32.56-2 (Zlib), libpng 1.6.58 (libpng-2.0), and zlib 1.3.1. Nothing was vendored or installed and the operating system was not changed."
+    },
+    {
+      "name": "scope-public-safety-and-exclusions",
+      "status": "PASS",
+      "evidence": "The exact 13-file staged scope passed git diff --check and sensitive-content scanning. No generated build output, machine-local agent state, raw conversation, credential, private key, general renderer, GPU simulation, shader system, 3D, editor, audio, timeline, project I/O, AI, export, deployment, networking, broad refactor, destructive Git action, or main merge was introduced. Pre-existing ignored build and agent-local directories remained untracked."
+    },
+    {
+      "name": "post-publication-synchronization",
+      "status": "PASS",
+      "evidence": "Local HEAD, configured upstream, and remote revision branch resolved to 550b2e85f22eec935eafcd88411beff0c0cc616a; target main remained at 790798904db67391961644504cb98468d060782f; prior proof remained at 1c218588b17bdf41307b69f821f8a079d029e27f; tracked worktree and index were clean."
+    }
+  ],
+  "confirmed_exclusions": [
+    "no merge into target main",
+    "no deletion or history rewrite of the earlier dot-matrix proof branch",
+    "no general-purpose renderer or broad backend redesign",
+    "no GPU particle simulation, shaders, 3D, camera, or post-processing system",
+    "no editor, timeline, audio, audio reactivity, asset-library architecture, project I/O, AI, export, deployment, or networking",
+    "no claim of 4K real-time performance",
+    "no package installation, vendored dependency, force-push, amend, squash, rebase, branch deletion, or history rewrite",
+    "no final visual acceptance on behalf of the owner"
+  ],
+  "visual_review": {
+    "self_accepted": false,
+    "owner_review_required": true,
+    "assessment": "The inspected captures are immediately recognizable as the supplied artwork and materially improve fidelity over the coarse proof, but brand fidelity, density preference, glow treatment, and substantive acceptance remain owner judgments."
+  },
+  "blockers": [],
+  "action_outcomes": {
+    "target_stage": "performed-and-verified",
+    "target_commit": "performed-and-verified",
+    "target_push": "performed-non-force-and-verified",
+    "target_main_merge": "not-authorized-and-not-performed",
+    "gacp_result_stage": "pending",
+    "gacp_result_commit": "pending",
+    "gacp_result_push": "pending"
+  },
+  "publication": {
+    "target_repository": "blainesmith33/blAIne_av_studio",
+    "target_branch": "gacp/blaine-av-studio-hd-wordmark-particle-revision-20260808",
+    "target_commit": "550b2e85f22eec935eafcd88411beff0c0cc616a",
+    "target_main_commit_unchanged": "790798904db67391961644504cb98468d060782f",
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_branch": "gacp/blaine-av-studio-hd-wordmark-particle-revision-result-20260808",
+    "gacp_base_commit": "d718a4c4060c6bab735162ec12fc15a5eec826cd",
+    "receipt_publication": "commit-containing-this-receipt"
+  },
+  "exceptions": [
+    "LeakSanitizer could not run under SDK ptrace confinement; AddressSanitizer and UndefinedBehaviorSanitizer passed with leak detection disabled."
+  ],
+  "ready_for_real_migration": false,
+  "next_gate": "Owner substantive visual review of the native literal/adaptive and 1080p evidence. The owner may accept a density mode, request revision, or reject the result; only a later explicit GACP handoff may merge the revision into main or begin another product slice."
+}
