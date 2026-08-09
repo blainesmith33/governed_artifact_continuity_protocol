@@ -306,7 +306,9 @@
     "base_commit": "2d0c2aeaabfff4c079af9c10cf0c96102d155faa",
     "result_commit": "commit-containing-this-result",
     "result_path": "handoffs/codex/2026-08-09/ACMP_GACP_New_Day_Status_Check_Result_2026-08-09.json",
-    "push": "normal non-force push to the named branch; verified by the containing commit"
+    "publication_method": "The configured Git CLI credential was invalid, so an authenticated GitHub connector created the named branch from the exact authorized base and committed the exact validated JSON through GitHub's Git-backed Contents API. A fresh Git fetch verified the resulting commit parent, tree, file scope, and byte content.",
+    "normal_cli_push": "BLOCKED_BY_INVALID_EXISTING_GH_TOKEN",
+    "force_update": false
   },
   "scope_confirmation": {
     "target_project_content_changed": false,
@@ -318,5 +320,11 @@
     "pending_av_export_executed": false,
     "sensitive_or_raw_private_material_published": false
   },
-  "exceptions": []
+  "exceptions": [
+    {
+      "type": "technical-publication-transport",
+      "governance_impact": "none",
+      "detail": "The existing gh credential helper reported invalid tokens and the normal Git push could not authenticate. No credential was repurposed or configuration altered. Durable publication was completed on the exact authorized branch and base through the connected GitHub app, then independently verified with Git fetch."
+    }
+  ]
 }
