@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0",
+  "artifact_type": "gacp_status_assessment_result",
+  "title": "ACMP and GACP New-Day Repository Status Check Result",
+  "created_at": "2026-08-09T20:22:10Z",
+  "status": "PASS",
+  "status_summary": "Fresh Git evidence confirms that GACP origin/main advanced by exactly the authorized status-check handoff, ACMP origin/main remains at the accepted ACMP-KGI boundary commit, the GACP workflow and operational kit are tracked and technically accepted, the AV Studio MP4 export has a durable PASS result, and the prior ACMP schema-readiness assessment remains a durable unmerged PASS result. ACMP has no tracked, staged, or unstaged changes, but its checkout contains ten pre-existing untracked movie_library_inventory files that were not inspected or altered.",
+  "source_handoff": {
+    "path": "handoffs/codex/2026-08-09/ACMP_GACP_New_Day_Status_Check_Handoff_2026-08-09.json",
+    "commit": "2d0c2aeaabfff4c079af9c10cf0c96102d155faa",
+    "authoring_checkpoint_parent": "0525f0a25ccbd7036d19a4dea622c3129f287163",
+    "authorization_status": "owner_authorized"
+  },
+  "repository_evidence": {
+    "gacp": {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "identity_verified": true,
+      "remote_url": "https://github.com/blainesmith33/governed_artifact_continuity_protocol.git",
+      "remote_url_matches_handoff": true,
+      "fetch": "PASS; origin refreshed with prune and no integration",
+      "initial_checkout": {
+        "branch": "gacp/new-chat-handoff-automation-framework-20260803",
+        "head": "f41f387fc7bfad45d9605279e0b74ea0fe325404",
+        "upstream": "origin/gacp/new-chat-handoff-automation-framework-20260803",
+        "upstream_tip": "f41f387fc7bfad45d9605279e0b74ea0fe325404",
+        "ahead": 0,
+        "behind": 0,
+        "staged": [],
+        "unstaged": [],
+        "untracked": []
+      },
+      "fresh_remote_main": {
+        "commit": "2d0c2aeaabfff4c079af9c10cf0c96102d155faa",
+        "subject": "Authorize ACMP and GACP new-day status check",
+        "authoring_checkpoint_commit": "0525f0a25ccbd7036d19a4dea622c3129f287163",
+        "authoring_checkpoint_subject": "Authorize AV Studio all-version MP4 exports",
+        "advancement_since_authoring_checkpoint": 1
+      },
+      "local_main": {
+        "commit": "cb8b32504ecc80f05ca75e0227bd4ea517c534e4",
+        "upstream": "origin/main",
+        "ahead": 0,
+        "behind": 27,
+        "modified": false,
+        "note": "The stale local main ref was not checked out, reset, fast-forwarded, or otherwise changed. The result branch was created directly from fresh origin/main."
+      },
+      "result_checkout_before_result_write": {
+        "branch": "gacp/acmp-gacp-new-day-status-check-20260809",
+        "head": "2d0c2aeaabfff4c079af9c10cf0c96102d155faa",
+        "upstream": "origin/main",
+        "upstream_tip": "2d0c2aeaabfff4c079af9c10cf0c96102d155faa",
+        "ahead": 0,
+        "behind": 0,
+        "staged": [],
+        "unstaged": [],
+        "untracked": []
+      }
+    },
+    "acmp": {
+      "repository": "blainesmith33/ai_chat_migration_protocol",
+      "identity_verified": true,
+      "remote_url": "https://github.com/blainesmith33/ai_chat_migration_protocol.git",
+      "remote_url_matches_handoff": true,
+      "fetch": "PASS; origin refreshed with prune and no integration",
+      "checkout": {
+        "branch": "main",
+        "head": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032",
+        "head_subject": "Clarify ACMP-KGI responsibility boundary",
+        "upstream": "origin/main",
+        "upstream_tip": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032",
+        "fresh_remote_main": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032",
+        "authoring_checkpoint_commit": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032",
+        "advanced_since_authoring_checkpoint": false,
+        "ahead": 0,
+        "behind": 0,
+        "staged": [],
+        "unstaged": [],
+        "untracked": [
+          "movie_library_inventory/duplicate_candidates.csv",
+          "movie_library_inventory/exact_duplicate_scan.py",
+          "movie_library_inventory/hash_cache.jsonl",
+          "movie_library_inventory/hash_scan_state.json",
+          "movie_library_inventory/inventory_scan.py",
+          "movie_library_inventory/manual_review.csv",
+          "movie_library_inventory/movie_inventory.csv",
+          "movie_library_inventory/movie_inventory.json",
+          "movie_library_inventory/scan_errors.log",
+          "movie_library_inventory/scan_state.json"
+        ],
+        "tracked_worktree_clean": true,
+        "overall_worktree_clean": false,
+        "local_state_note": "The ten untracked paths are local-only and were not inspected, staged, modified, cleaned, or published. Their relationship to ACMP is not established by Git evidence."
+      }
+    }
+  },
+  "gacp_workflow_and_operational_kit": {
+    "status": "PRESENT_ACCEPTED_AND_CURRENTLY_TESTED",
+    "tracked_on_origin_main": [
+      "AGENTS.md",
+      "GACP_File_First_Governed_Handoff_Workflow.md",
+      "bin/gacp",
+      "bin/gacp-codex-profile",
+      "docs/GACP_Codex_Execution_Adapter.md",
+      "templates/gacp_codex_result_receipt.template.json",
+      "templates/gacp_operation_manifest.template.json",
+      "tests/run_codex_execution_acceptance.py",
+      "tests/test_gacp.py",
+      "tests/test_gacp_codex_profile.py",
+      "tests/test_gacp_git_actions.py"
+    ],
+    "governance_evidence": {
+      "minimum_kit_merge_authorization": "8e0080164b3c92f1892c0145228fa30c46b254d6",
+      "corrective_technical_acceptance": "10bd981c079b0d7eb2a0d4631d76441209a96bb2",
+      "accepted_implementation": "f9cd537e8fcd253a38cb6e43549efed6d4e6cca7",
+      "accepted_ready_for_real_migration": true
+    },
+    "current_validation": {
+      "deterministic_unit_tests": "PASS",
+      "passed": 21,
+      "failed": 0,
+      "fresh_session_acceptance_rerun": "NOT_PERFORMED; this read-only status operation did not create the required disposable-session evidence input",
+      "existing_cross_session_acceptance_result": "PASS at handoffs/codex/2026-08-08/GACP_Cross_Session_Git_State_Convergence_Correction_Result_2026-08-08.json"
+    },
+    "known_limitations": [
+      "Complete Codex session archive coverage remains unverified and is not claimed.",
+      "A trusted controller remains required for protected Git metadata mutation.",
+      "Permission-profile behavior requires revalidation after material Codex permission-model changes."
+    ]
+  },
+  "relevant_branch_and_artifact_inventory": {
+    "acmp_branches": {
+      "local": [
+        {
+          "branch": "main",
+          "commit": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032",
+          "upstream": "origin/main"
+        }
+      ],
+      "remote": [
+        {
+          "branch": "origin/main",
+          "commit": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032"
+        }
+      ],
+      "unresolved_acmp_feature_branches": []
+    },
+    "acmp_authoritative_knowledge_schema_material": [
+      "README.md",
+      "docs/README.md",
+      "docs/architecture/ACMP_System_Architecture.md",
+      "docs/architecture/ACMP_Technical_Architecture.md",
+      "docs/architecture/decisions/ADR-0004-verification-and-knowledge-semantics.md",
+      "docs/architecture/decisions/ADR-0007-schema-readiness-gate.md",
+      "docs/architecture/decisions/ADR-0008-acmp-kgi-responsibility-boundary.md",
+      "docs/specifications/01_protocol.md",
+      "docs/specifications/02_ingestion.md",
+      "docs/specifications/03_extraction.md",
+      "docs/specifications/04_verification.md",
+      "docs/specifications/05_knowledge_model.md",
+      "docs/specifications/07_reference.md",
+      "docs/specifications/packaging.md"
+    ],
+    "gacp_schema_readiness_branch": {
+      "branch": "origin/gacp/acmp-schema-readiness-assessment-20260807",
+      "tip": "b877af00bb0e4a30aa6875b87d1bcc51ee77f61a",
+      "handoff_commit": "d29630651dc4772072f665dbd57ba613b5962269",
+      "base_commit": "8d2006271092b7edc82fe5e1b7049eb5ff1279d4",
+      "ahead_of_current_origin_main_by_unique_commits": 2,
+      "behind_current_origin_main_by_unique_commits": 25,
+      "merged_into_gacp_main": false,
+      "handoff_path": "handoffs/chatgpt/2026-08-07/ACMP_Knowledge_Model_Data_Schema_Readiness_Handoff_2026-08-07.md",
+      "assessment_path": "handoffs/codex/2026-08-07/ACMP_Knowledge_Model_Data_Schema_Readiness_Assessment_2026-08-07.md",
+      "result_path": "handoffs/codex/2026-08-07/ACMP_Knowledge_Model_Data_Schema_Readiness_Result_2026-08-07.json"
+    },
+    "gacp_current_status_handoff": {
+      "branch": "origin/main",
+      "commit": "2d0c2aeaabfff4c079af9c10cf0c96102d155faa",
+      "path": "handoffs/codex/2026-08-09/ACMP_GACP_New_Day_Status_Check_Handoff_2026-08-09.json"
+    },
+    "repository_backed_result_summary": "No ACMP repository handoff/result files or feature branches exist. The applicable governed handoff and result artifacts are durable on the named GACP remote branches."
+  },
+  "av_studio_mp4_export_status": {
+    "durable_result_present": true,
+    "status": "PASS",
+    "gacp_branch": "origin/gacp/blaine-av-studio-all-wordmark-mp4-exports-result-20260808",
+    "gacp_result_commit": "5655fa93d800fb4e409d01bee3d5bc886a16d6f0",
+    "gacp_base_commit": "0525f0a25ccbd7036d19a4dea622c3129f287163",
+    "result_path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_All_Wordmark_MP4_Export_Result_2026-08-08.json",
+    "reported_target_branch": "gacp/blaine-av-studio-all-wordmark-mp4-exports-20260808",
+    "reported_target_commit": "b3f8edad31e59c481d478534b73a29e776aa6d19",
+    "reported_mp4_count": 5,
+    "merged_into_gacp_main": false,
+    "assessment_boundary": "The durable GACP result and its lineage were verified. The target repository, local MP4 files, and local export root were not inspected by this status operation, so local file continued availability is not independently verified.",
+    "next_gate": "Owner review of the five videos and their visual/content correctness; no merge is authorized by the export handoff."
+  },
+  "schema_readiness_findings": {
+    "result_present": true,
+    "result_commit": "b877af00bb0e4a30aa6875b87d1bcc51ee77f61a",
+    "status": "PASS for bounded specification work; NOT READY for normative serialized schemas or schema-dependent implementation",
+    "verified_acmp_commit": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032",
+    "contradictions_found": false,
+    "ready_for_bounded_specification_work": true,
+    "ready_for_normative_serialized_schemas": false,
+    "ready_for_schema_dependent_implementation": false,
+    "authoritative_baseline": "ACMP has an accepted conceptual contract baseline covering subsystem boundaries, shared record concepts, source immutability, evidence-bounded provenance, human authority, Reference ownership, history-preserving lifecycle behavior, compatibility expectations, Consumer Package independence, and ACMP/KGI separation.",
+    "unresolved_before_normative_schema": [
+      "serialized object registry and common envelope versus subsystem payload boundary",
+      "identifier, namespace, uniqueness, stability, citation, reference, and version semantics",
+      "lifecycle, history edge, provenance event, actor, authority, uncertainty, conflict, and limitation representations",
+      "Verification Record and human-decision eligibility semantics",
+      "Knowledge Object granularity, identity, update, version, correction, and supersession semantics",
+      "serialization format and dialect, schema identifiers, compatibility, extension, unknown-field, validation, and error rules",
+      "Packaging manifest/reference and Automation execution contracts at their separate subsystem boundaries"
+    ],
+    "assessment_acceptance_state": "Durable Codex assessment exists on an isolated GACP branch, but no Git evidence shows owner substantive acceptance, merge into GACP main, or authorization to modify ACMP."
+  },
+  "continuity_assessment": {
+    "completed": [
+      "The ACMP architecture decision baseline and ACMP-KGI responsibility boundary are accepted on ACMP main at 884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032.",
+      "The GACP file-first workflow and operational kit are tracked on GACP main and have accepted technical-readiness evidence.",
+      "The AV Studio all-version MP4 export operation has a durable GACP PASS result on its isolated result branch.",
+      "The ACMP Knowledge Model and Data Schema readiness assessment has a durable GACP PASS result on its isolated assessment branch."
+    ],
+    "assessed_or_pending": [
+      "The schema-readiness assessment is advisory and unmerged; its substantive recommendations have not been accepted as ACMP authority.",
+      "ACMP normative serialized schemas and schema-dependent implementation remain unapproved and unstarted.",
+      "The AV Studio videos still require owner visual/content review, and no target or GACP merge is authorized by that result.",
+      "GACP session-archive completeness remains deferred and unverified."
+    ],
+    "blocked": [],
+    "dirty_or_diverged_state": [
+      "ACMP tracked content and index are clean and synchronized, but ten untracked movie_library_inventory files make the overall ACMP worktree non-clean.",
+      "GACP local main is 27 commits behind origin/main but was not used or altered; the new result branch began cleanly at fresh origin/main.",
+      "The readiness branch is two unique commits ahead and 25 unique commits behind current GACP origin/main; it remains an unresolved isolated result branch.",
+      "The AV Studio MP4 result branch is one unique commit ahead and one unique commit behind current GACP origin/main; it remains unmerged."
+    ],
+    "verified_git_evidence": [
+      "Both configured origin URLs, fresh remote tips, local HEADs, branches, upstreams, ahead/behind counts, and Git status states.",
+      "The exact GACP source handoff at 2d0c2aeaabfff4c079af9c10cf0c96102d155faa.",
+      "The exact readiness handoff/result lineage ending at b877af00bb0e4a30aa6875b87d1bcc51ee77f61a.",
+      "The exact AV Studio export result lineage ending at 5655fa93d800fb4e409d01bee3d5bc886a16d6f0.",
+      "The ACMP managed-document inventory of 21 paths at 884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032."
+    ],
+    "inferences": [
+      "The untracked ACMP movie_library_inventory paths appear unrelated to the tracked ACMP protocol tree by pathname, but their purpose and ownership were not inferred beyond that observation."
+    ],
+    "unavailable_or_unverified_local_only_state": [
+      "The contents and intended disposition of ACMP's ten untracked movie_library_inventory files.",
+      "The continued local presence and playability of the five AV Studio MP4 files; only the durable Git result was assessed."
+    ]
+  },
+  "recommended_next_governed_action": {
+    "single_action": "Have ChatGPT independently review the durable schema-readiness assessment at b877af00bb0e4a30aa6875b87d1bcc51ee77f61a and present an owner-facing decision package. If the owner accepts or amends it, authorize one bounded, non-normative shared data-contract foundation proposal covering D01-D09 and D13-D15 before any ACMP schema files or runtime implementation are created.",
+    "owner_gate": "Owner acceptance or amendment of the readiness assessment and explicit authorization of the bounded shared data-contract foundation proposal.",
+    "exclusions": [
+      "no ACMP file modification",
+      "no docs/schemas population",
+      "no schema-dependent implementation",
+      "no GACP or ACMP merge",
+      "no cleanup or disposition of the untracked ACMP files"
+    ]
+  },
+  "validation_performed": [
+    {
+      "name": "fresh-fetch-and-identity",
+      "status": "PASS",
+      "evidence": "Fetched both configured origins with prune and no integration; verified repository identities and exact remote URLs."
+    },
+    {
+      "name": "repository-state",
+      "status": "PASS",
+      "evidence": "Recorded exact local HEAD, checked-out branch, upstream, fresh remote main, ahead/behind, staged, unstaged, and untracked state for both repositories."
+    },
+    {
+      "name": "gacp-bootstrap-and-controlling-workflow",
+      "status": "PASS",
+      "evidence": "Read GACP AGENTS.md, the tracked file-first workflow, the controlling operationalization assessment, and the source handoff from Git."
+    },
+    {
+      "name": "gacp-current-unit-tests",
+      "status": "PASS",
+      "evidence": "python3 -m unittest discover -s tests -v passed 21 of 21 tests with bytecode writes disabled."
+    },
+    {
+      "name": "acmp-guidance-and-document-inventory",
+      "status": "PASS",
+      "evidence": "No ACMP AGENTS.md exists at origin/main; README.md was read and scripts/bootstrap_acmp_docs.py --list reported 21 managed documents without changing tracked state."
+    },
+    {
+      "name": "prior-result-lineage",
+      "status": "PASS",
+      "evidence": "Verified the readiness and AV Studio result commits, parents, branch tips, changed paths, and durable result contents from Git."
+    },
+    {
+      "name": "target-project-read-only",
+      "status": "PASS",
+      "evidence": "ACMP HEAD, branch, index, tracked worktree, untracked files, and remote refs are unchanged from the post-fetch baseline."
+    }
+  ],
+  "changed_files": [
+    "handoffs/codex/2026-08-09/ACMP_GACP_New_Day_Status_Check_Result_2026-08-09.json"
+  ],
+  "publication": {
+    "repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "branch": "gacp/acmp-gacp-new-day-status-check-20260809",
+    "base_commit": "2d0c2aeaabfff4c079af9c10cf0c96102d155faa",
+    "result_commit": "commit-containing-this-result",
+    "result_path": "handoffs/codex/2026-08-09/ACMP_GACP_New_Day_Status_Check_Result_2026-08-09.json",
+    "push": "normal non-force push to the named branch; verified by the containing commit"
+  },
+  "scope_confirmation": {
+    "target_project_content_changed": false,
+    "acmp_files_changed": false,
+    "acmp_git_state_changed_except_fetching_remote_refs": false,
+    "gacp_files_changed_except_result": false,
+    "other_repositories_inspected_or_changed": false,
+    "branches_merged_deleted_rebased_reset_or_cleaned": false,
+    "pending_av_export_executed": false,
+    "sensitive_or_raw_private_material_published": false
+  },
+  "exceptions": []
+}
