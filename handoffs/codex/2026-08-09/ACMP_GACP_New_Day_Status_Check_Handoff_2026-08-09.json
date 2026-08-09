@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "artifact_type": "gacp_authoritative_handoff",
+  "title": "ACMP and GACP New-Day Repository Status Check",
+  "date": "2026-08-09",
+  "owner": "Blaine Smith",
+  "authorization": {
+    "status": "owner_authorized",
+    "source": "Owner request in ChatGPT on 2026-08-09: \"this is a new day, I want to check the status, having you and codex use the git repo backend according to GACP\"",
+    "scope": "Perform a repository-backed, read-only status and continuity assessment of ACMP and GACP, then publish one durable GACP result on the named result branch.",
+    "owner_gate": "No additional owner approval is required for the listed read-only checks or the scoped GACP result commit and branch push. Any target-repository modification, merge, cleanup, exception acceptance, or expansion requires a new owner decision."
+  },
+  "repositories": {
+    "gacp": {
+      "github": "blainesmith33/governed_artifact_continuity_protocol",
+      "expected_remote": "https://github.com/blainesmith33/governed_artifact_continuity_protocol.git",
+      "expected_local_path": "/media/kimberly/320GB/governed_artifact_continuity_protocol"
+    },
+    "acmp": {
+      "github": "blainesmith33/ai_chat_migration_protocol",
+      "expected_remote": "https://github.com/blainesmith33/ai_chat_migration_protocol.git",
+      "expected_local_path": "/media/kimberly/320GB/ai_chat_migration_protocol"
+    }
+  },
+  "authoritative_server_checkpoint_at_authoring": {
+    "gacp_main": "0525f0a25ccbd7036d19a4dea622c3129f287163",
+    "gacp_main_subject": "Authorize AV Studio all-version MP4 exports",
+    "acmp_main": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032",
+    "acmp_main_subject": "Clarify ACMP-KGI responsibility boundary",
+    "note": "These are authoring-time GitHub observations, not assumptions. Fetch and report any advancement before assessing status."
+  },
+  "required_bootstrap": [
+    "Start from the ACMP repository with the GACP Codex profile if available.",
+    "Verify both repository identities, configured remotes, current branches, worktree/index state, and fresh upstream state.",
+    "Read the GACP AGENTS.md and tracked file-first workflow completely.",
+    "Read this handoff from Git. Retrieve referenced or discovered prior results from Git rather than asking the owner to paste them.",
+    "Read any applicable ACMP repository guidance before assessing ACMP."
+  ],
+  "required_assessment": [
+    "Fetch both repositories without merging, rebasing, resetting, cleaning, or switching target-repository branches.",
+    "Record exact local HEAD, checked-out branch, upstream ref, fresh remote tip, ahead/behind counts, staged/unstaged/untracked state, and remote URL for both repositories.",
+    "Determine whether GACP main contains the approved tracked file-first workflow and operational kit, and report their present status without redesigning or retesting the completed communication proof.",
+    "Determine whether the 2026-08-08 AV Studio all-version MP4 export handoff has a durable result or remains pending. Do not execute or alter that operation.",
+    "Determine whether ACMP main remains at the approved ACMP-KGI boundary commit or has advanced.",
+    "Inventory ACMP local and remote branches and repository-backed handoffs/results relevant to the next ACMP Knowledge Model and Data Schema phase.",
+    "Locate and assess the known ACMP Knowledge Model and Data Schema readiness result associated with branch gacp/acmp-schema-readiness-assessment-20260807 and commit b877af00bb0e4a30aa6875b87d1bcc51ee77f61a, if present.",
+    "State what ACMP work is complete, what is merely assessed or pending, any dirty/diverged state or unresolved branch, and the single recommended next governed action.",
+    "Distinguish verified Git evidence from inference and from any unavailable local-only state."
+  ],
+  "allowed_actions": [
+    "Read repository files, Git history, refs, branches, manifests, handoffs, results, and receipts in GACP and ACMP.",
+    "Run read-only Git status, log, show, diff, hash, validation-listing, and repository-specific check commands that do not write managed files.",
+    "Fetch configured remotes without integrating changes.",
+    "Create the named GACP result branch from the freshly verified GACP origin/main.",
+    "Write exactly one durable result JSON at the required path, validate it, commit it on the named branch, and push that branch normally."
+  ],
+  "prohibited_actions": [
+    "Do not modify, stage, commit, push, merge, rebase, reset, clean, stash, checkout, or switch branches in ACMP.",
+    "Do not merge into GACP main or alter existing GACP handoffs, results, branches, or workflow files.",
+    "Do not execute the pending AV Studio export operation.",
+    "Do not modify KGI, BGF, Kimbers Kreations, blAIne AV Studio, or any other repository.",
+    "Do not repeat the completed ChatGPT-Git-Codex communication proof.",
+    "Do not claim local cleanliness, synchronization, or branch completeness from GitHub-only evidence."
+  ],
+  "durable_result": {
+    "branch": "gacp/acmp-gacp-new-day-status-check-20260809",
+    "path": "handoffs/codex/2026-08-09/ACMP_GACP_New_Day_Status_Check_Result_2026-08-09.json",
+    "required_fields": [
+      "assessment status and timestamp",
+      "source handoff path and commit",
+      "GACP local and remote evidence",
+      "ACMP local and remote evidence",
+      "relevant branch and handoff/result inventory",
+      "readiness-assessment findings",
+      "completed, pending, blocked, and inferred items",
+      "recommended next governed action",
+      "validation performed",
+      "changed-file list",
+      "result commit and pushed branch",
+      "explicit confirmation that no target project content was changed"
+    ]
+  },
+  "stop_conditions": [
+    "Repository identity or remote cannot be verified.",
+    "Publishing the result would overwrite or mix with unrelated local changes.",
+    "The named result branch already exists with materially different content.",
+    "A required assessment would need a target-repository write, destructive action, credential repurposing, or scope expansion.",
+    "Sensitive content would be published.",
+    "If blocked from durable publication, do not substitute a long conversational report; return only the exact blocker and the Git evidence available."
+  ],
+  "conversational_return": "Return only the result branch, result commit, result path, PASS/BLOCKED status, and any genuine owner gate. ChatGPT will retrieve and review the substantive result from Git."
+}
