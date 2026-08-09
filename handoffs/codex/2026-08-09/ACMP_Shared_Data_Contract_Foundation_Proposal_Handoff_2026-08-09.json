@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "artifact_type": "gacp_authoritative_handoff",
+  "title": "ACMP Shared Data-Contract Foundation Proposal",
+  "date": "2026-08-09",
+  "owner": "Blaine Smith",
+  "authorization": {
+    "status": "owner_authorized",
+    "source": [
+      "On 2026-08-09, the owner accepted the ACMP Knowledge Model and Data Schema readiness assessment as the planning baseline with the sequencing amendment recorded here.",
+      "The owner authorized preparation, but not adoption, of one bounded non-normative shared data-contract foundation proposal covering D01-D09 and provisional D13-D15.",
+      "On 2026-08-09, the owner explicitly approved publication of this sanitized handoff to the public GACP main branch at the path containing this artifact."
+    ],
+    "sequencing_amendment": "D13-D15 may be evaluated and recommended in the proposal, but every D13-D15 recommendation remains provisional because the readiness assessment records dependencies on unresolved Verification and Knowledge semantics in D10-D12. D13-D15 cannot become final through this operation.",
+    "scope": "Read the pinned ACMP and GACP evidence, prepare one reviewable non-normative proposal for D01-D09 and provisional D13-D15, and publish only the proposal and its governed result on the named isolated GACP branch.",
+    "publication_authority": "The listed read-only work, creation of the named result branch from the verified handoff commit, creation of the two authorized result artifacts, scoped commits, and normal branch publication are authorized without another governance approval.",
+    "owner_gate": "The owner must later accept, amend, or reject each proposed foundation decision. No proposal recommendation is authoritative merely because it is drafted or published."
+  },
+  "accepted_planning_baseline": {
+    "assessment_commit": "b877af00bb0e4a30aa6875b87d1bcc51ee77f61a",
+    "assessment_path": "handoffs/codex/2026-08-07/ACMP_Knowledge_Model_Data_Schema_Readiness_Assessment_2026-08-07.md",
+    "assessment_result_path": "handoffs/codex/2026-08-07/ACMP_Knowledge_Model_Data_Schema_Readiness_Result_2026-08-07.json",
+    "assessment_branch": "gacp/acmp-schema-readiness-assessment-20260807",
+    "status": "Accepted as a planning baseline with the D13-D15 sequencing amendment in this handoff.",
+    "authority_limit": "Acceptance of the assessment does not merge its branch, modify ACMP, adopt a decision, approve a schema, or authorize implementation."
+  },
+  "continuity_evidence": {
+    "status_result_commit": "4b5877d7157ec61e859794fa41b0aed99e559af9",
+    "status_result_branch": "gacp/acmp-gacp-new-day-status-check-20260809",
+    "status_result_path": "handoffs/codex/2026-08-09/ACMP_GACP_New_Day_Status_Check_Result_2026-08-09.json",
+    "verified_acmp_commit": "884fa19c0ee5dec0ee9cb876d2e1fb3ec3d6f032",
+    "verified_acmp_subject": "Clarify ACMP-KGI responsibility boundary",
+    "authoring_gacp_main": "2d0c2aeaabfff4c079af9c10cf0c96102d155faa",
+    "note": "All checkpoints must be freshly verified at execution. These values are evidence references, not permission to ignore newer state."
+  },
+  "repositories": {
+    "gacp": {
+      "github": "blainesmith33/governed_artifact_continuity_protocol",
+      "expected_remote": "https://github.com/blainesmith33/governed_artifact_continuity_protocol.git",
+      "repository_root_binding": "runtime-repository-root"
+    },
+    "acmp": {
+      "github": "blainesmith33/ai_chat_migration_protocol",
+      "expected_remote": "https://github.com/blainesmith33/ai_chat_migration_protocol.git",
+      "repository_root_binding": "runtime-repository-root"
+    }
+  },
+  "required_bootstrap": [
+    "Retrieve this handoff from the exact authoritative commit supplied in the invocation.",
+    "Read GACP AGENTS.md and GACP_File_First_Governed_Handoff_Workflow.md completely.",
+    "Read the accepted readiness assessment and the new-day status result from their exact commits and branches.",
+    "Verify GACP and ACMP repository identities, configured remotes, fresh remote state, current branches, and worktree/index state before substantive work.",
+    "Read the applicable ACMP authority files at the pinned ACMP commit, including the architecture decisions and subsystem specifications cited by the readiness assessment.",
+    "Use Git artifacts as the substantive input and output channel; do not ask the owner to relay documents already available in Git."
+  ],
+  "proposal_decisions": [
+    {
+      "id": "D01",
+      "subject": "Serialized object registry, object kind names, profiles or subtypes, required and conditional concepts, and treatment of supporting structures."
+    },
+    {
+      "id": "D02",
+      "subject": "Common envelope and subsystem payload ownership, including explicit absent, unavailable, inapplicable, redacted, unknown, and prohibited information semantics."
+    },
+    {
+      "id": "D03",
+      "subject": "Durable identity, namespace, issuer, uniqueness, stability, logical and version identity, external-ID mapping, and minting responsibility."
+    },
+    {
+      "id": "D04",
+      "subject": "Resolvable citations and references, source-region selectors, resolution outcomes, integrity binding, and version binding."
+    },
+    {
+      "id": "D05",
+      "subject": "Time, actor, authority-basis, source-authorization evidence, decision-scope, and unavailable or expired authority context primitives."
+    },
+    {
+      "id": "D06",
+      "subject": "Common lifecycle and event semantics while subsystem status machines remain subsystem-owned."
+    },
+    {
+      "id": "D07",
+      "subject": "Correction, replacement, version, supersession, rejection, exclusion, reprocessing, and policy-bounded deletion relationships."
+    },
+    {
+      "id": "D08",
+      "subject": "Provenance and transformation events, including operation identity and version, inputs and outputs, ordering, granularity, partial results, and explicit unknowns."
+    },
+    {
+      "id": "D09",
+      "subject": "Lineage and reference edge registry, direction, cardinality, edge provenance, and unavailable or deleted targets."
+    },
+    {
+      "id": "D13",
+      "subject": "Serialized format or dialect, media types, canonical schema identifiers, schema resolution, and representation-level integrity.",
+      "status": "provisional_pending_D10_D12"
+    },
+    {
+      "id": "D14",
+      "subject": "Protocol, schema, classification, and profile versions; compatibility, negotiation, deprecation, migration, extensions, and unknown-field behavior.",
+      "status": "provisional_pending_D10_D12"
+    },
+    {
+      "id": "D15",
+      "subject": "Structural, semantic, and referential validation; error codes and paths; warnings; profiles; and conformance evidence.",
+      "status": "provisional_pending_D10_D12"
+    }
+  ],
+  "proposal_requirements": [
+    "Create one coherent owner-review proposal, not twelve disconnected artifacts.",
+    "Mark the proposal prominently as non-normative, not adopted, and not an ACMP specification or schema.",
+    "Provide a compact executive summary understandable without interpreting raw schema or Git evidence.",
+    "For every D01-D09 and D13-D15 decision, state the problem, controlling ACMP constraints, at least two viable options when materially distinct options exist, a recommended option, rationale, tradeoffs, dependencies, risks, and precise proposed owner-acceptance wording.",
+    "Treat each D13-D15 recommendation as provisional, identify its dependencies on D10-D12, and state exactly what must be revisited after Verification and Knowledge semantics are decided.",
+    "Preserve the accepted ownership line: Protocol defines common invariants; Reference owns durable identity, resolvable links, and historical relationships; each originating subsystem owns its fields, states, transitions, validation, processing, and provenance meaning.",
+    "Do not create a persistent Verified Knowledge object, organizational truth claim, implicit human approval, implicit downstream acceptance, or implicit ACMP-KGI identity equivalence.",
+    "Keep schema validity, automation success, migration eligibility, human approval, and downstream acceptance explicitly distinct.",
+    "Include a dependency map showing D01-D09 ordering and how provisional D13-D15 depend on D10-D12.",
+    "Include a decision matrix listing every decision ID, recommendation, status, owner choice, and later review dependency.",
+    "Cite repository paths and relevant headings or ADR decisions for each material constraint. Distinguish repository evidence from inference and recommendation.",
+    "Include explicit non-decisions and exclusions so the proposal cannot be mistaken for authority to create schemas or implementation.",
+    "Use technology-neutral reasoning except where D13 requires comparing serialization choices. A provisional representation recommendation must not select persistence, database, runtime language, deployment architecture, or provider-specific integration."
+  ],
+  "allowed_actions": [
+    "Read GACP and ACMP repository files, history, branches, handoffs, results, receipts, and referenced evidence.",
+    "Fetch configured remotes without merging, rebasing, resetting, cleaning, or changing ACMP branches.",
+    "Run read-only Git, hashing, documentation-listing, and validation commands that do not generate or rewrite ACMP managed files.",
+    "Create the named GACP result branch from the exact commit containing this handoff after fresh verification.",
+    "Write the proposal Markdown and result JSON at the two authorized GACP paths.",
+    "Validate, stage exactly the two authorized files, create scoped commits, and push the named isolated branch normally.",
+    "If normal Git publication is blocked solely by an invalid pre-existing CLI credential, use an already-authorized GitHub connector to create the exact named branch and exact authorized files from the exact handoff commit, then independently verify commit lineage, tree scope, and byte content through a fresh fetch."
+  ],
+  "prohibited_actions": [
+    "Do not modify, stage, commit, push, merge, rebase, reset, clean, stash, checkout, or switch branches in ACMP.",
+    "Do not create or modify ACMP specifications, ADRs, schemas, generator sources, code, tests, fixtures, indexes, or implementation.",
+    "Do not adopt any D01-D09 or D13-D15 recommendation or describe it as authoritative.",
+    "Do not resolve D10-D12, Verification semantics, Knowledge Object semantics, Packaging D16, retention D17, or Automation D18 beyond documenting dependencies and exclusions.",
+    "Do not merge any GACP branch into main, alter the accepted readiness branch, alter the new-day status branch, or modify existing GACP artifacts.",
+    "Do not inspect, stage, clean, move, delete, publish, or infer the ownership of the unrelated untracked ACMP movie_library_inventory files.",
+    "Do not inspect or modify KGI, BGF, Kimbers Kreations, blAIne AV Studio, or any other repository.",
+    "Do not publish machine-local paths, credentials, secrets, raw transcripts, hidden instructions, or unrelated private information.",
+    "Do not create a pull request, delete a branch, force-push, or perform any destructive operation."
+  ],
+  "durable_outputs": {
+    "branch": "gacp/acmp-shared-data-contract-foundation-proposal-20260809",
+    "base": "exact-commit-containing-this-handoff",
+    "proposal": {
+      "path": "handoffs/codex/2026-08-09/ACMP_Shared_Data_Contract_Foundation_Proposal_2026-08-09.md",
+      "status": "non-normative-owner-review-proposal"
+    },
+    "result": {
+      "path": "handoffs/codex/2026-08-09/ACMP_Shared_Data_Contract_Foundation_Proposal_Result_2026-08-09.json",
+      "required_fields": [
+        "status and timestamp",
+        "source handoff path and exact commit",
+        "repository and synchronization evidence",
+        "evidence and authority files reviewed",
+        "proposal path and commit",
+        "decision coverage for D01-D09 and provisional D13-D15",
+        "sequencing-amendment compliance",
+        "validation performed",
+        "exact changed-file list",
+        "result commit and pushed branch",
+        "scope and exclusion confirmations",
+        "exceptions or blockers",
+        "next owner gate"
+      ]
+    },
+    "conversational_receipt": [
+      "branch",
+      "final result commit",
+      "proposal path",
+      "result path",
+      "status",
+      "owner gate"
+    ]
+  },
+  "validation": [
+    "Confirm ACMP origin/main and the inspected ACMP checkout remain at the authorized tracked baseline or stop and report advancement without drafting.",
+    "Confirm the GACP result branch is based on the exact commit containing this handoff.",
+    "Verify the proposal covers every required decision exactly once in its decision matrix and clearly marks D13-D15 provisional.",
+    "Verify citations resolve to the pinned evidence and do not transfer subsystem authority.",
+    "Validate Markdown headings, tables, links, and internal decision references.",
+    "Validate the result as parseable JSON.",
+    "Confirm both outputs are UTF-8, LF-only, and end with exactly one final newline.",
+    "Run git diff --check and applicable GACP scope or safety checks.",
+    "Confirm the complete branch diff contains only the two authorized output paths.",
+    "Scan public outputs for machine-local paths, credentials, secrets, raw transcripts, and unrelated private material.",
+    "After publication, verify the remote branch tip, commit parentage, exact file list, and byte content."
+  ],
+  "stop_conditions": [
+    "A required repository, remote, handoff, result, assessment, authority file, or pinned commit cannot be verified.",
+    "ACMP origin/main advanced beyond the accepted tracked baseline or the relevant ACMP evidence changed.",
+    "The GACP branch cannot be created from the exact commit containing this handoff.",
+    "The worktree or index contains changes that would be overwritten, mixed, staged, or published.",
+    "Either authorized output path already exists unexpectedly.",
+    "A sound recommendation requires deciding D10-D12 or expanding beyond the authorized decision set.",
+    "The proposal cannot preserve the Protocol, Reference, subsystem, human-authority, or ACMP-KGI boundaries.",
+    "A validation, scope, public-safety, or publication-lineage check fails.",
+    "Publication would require a force update, merge, pull request, branch deletion, destructive action, or new authority."
+  ],
+  "next_owner_gate": "Retrieve and independently review the durable proposal and result from Git. The owner then accepts, amends, or rejects each foundation decision, with D13-D15 remaining provisional until D10-D12 are resolved. Any later ACMP edit, schema creation, implementation, merge, or unrelated-file disposition requires a separate governed authorization."
+}
