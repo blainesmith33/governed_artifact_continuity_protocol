@@ -1,0 +1,182 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed integration instruction",
+  "operation_id": "blaine-av-studio-wordmark-luminance-continuity-revision-20260813",
+  "created_at": "2026-08-13T20:00:00Z",
+  "owner_authorization": {
+    "source": "Owner request in ChatGPT on 2026-08-13 to use Codex to fix the last blAIne particle generation after reviewing the actual preferred MP4.",
+    "interpretation": "A bounded correction of the already-preferred edge-cleaned wordmark animation and its offline export. Publication to new governed branches is authorized; merge into main is not.",
+    "substantive_summary": "Remove renderer-authored one-frame brightness flashes while preserving the approved blAIne / Home Platform brand, particle formation, and clean final logo; add a three-second final hold and smooth fade; export and validate a replacement MP4."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "required_bootstrap": [
+    "Verify repository identity, remotes, current branch, upstream, cleanliness, and fetched remote state.",
+    "Read the complete target and GACP AGENTS.md files.",
+    "Read the complete GACP_File_First_Governed_Handoff_Workflow.md.",
+    "Read this authorization and every prior result named below.",
+    "Stop before editing if any required Git object, source asset, local export, or repository state cannot be verified."
+  ],
+  "authoritative_inputs": {
+    "target_base_commit": "b3f8edad31e59c481d478534b73a29e776aa6d19",
+    "target_base_role": "All-wordmark deterministic export pipeline, based on the preferred edge-quality implementation.",
+    "preferred_visual_implementation_commit": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+    "preferred_visual_result": {
+      "commit": "a119ed5d339ea26ceda9149ffdb3b91339e91eaa",
+      "path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_Wordmark_Edge_Quality_Revision_Result_2026-08-08.json"
+    },
+    "export_pipeline_result": {
+      "commit": "5655fa93d800fb4e409d01bee3d5bc886a16d6f0",
+      "path": "handoffs/codex/2026-08-08/blAIne_AV_Studio_All_Wordmark_MP4_Export_Result_2026-08-08.json"
+    },
+    "authoritative_source_artwork_sha256": "d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048",
+    "reviewed_mp4": {
+      "local_expected_path": "exports/wordmark-history/2026-08-08/05-edge-cleaned-preferred-wordmark.mp4",
+      "sha256": "c5cc6563c2b4ed8bce1e3da79cfe1b25518cd9c4f819f1e601b56faf4dc6d5fa",
+      "bytes_from_prior_manifest": 94973196,
+      "stream": "H.264, 1920x1080, yuv420p, 60 fps, 360 frames, 6.0 seconds, no audio"
+    }
+  },
+  "owner_visual_decisions_to_preserve": [
+    "The edge-cleaned final blAIne / Home Platform appearance is the current preferred result.",
+    "Use the website-derived typography, exact capitalization, wording, layout, colors, and authored cyan AI glow.",
+    "Preserve recognizable particle-driven formation; do not replace it with a logo-only crossfade.",
+    "The hybrid clean reconstruction is acceptable because the finished result is better, but it must not create visible brightness pops.",
+    "The completed logo must remain visible for three seconds before fading.",
+    "The replacement MP4, not the flawed historical MP4, is the future Fire TV or other splash-screen master candidate."
+  ],
+  "diagnosed_defect": {
+    "classification": "Renderer/timeline layer discontinuities baked into source frames; not H.264 keyframe or compression flicker.",
+    "evidence_method": "Decoded the owner-supplied MP4 and measured per-frame FFmpeg signalstats YAVG; visually inspected adjacent original frames.",
+    "discontinuities": [
+      {
+        "time_seconds": 1.93333,
+        "frame": 116,
+        "behavior": "Forming particle field brightens abruptly.",
+        "whole_frame_yavg_delta": 2.0604
+      },
+      {
+        "time_seconds": 2.78333,
+        "frame": 167,
+        "behavior": "White particle layer switches on in one frame; largest visible flash.",
+        "previous_yavg": 38.7946,
+        "current_yavg": 54.2931,
+        "whole_frame_yavg_delta": 15.4985
+      },
+      {
+        "time_seconds": 3.4,
+        "frame": 204,
+        "behavior": "Brightness drops abruptly as the clean reconstruction replaces the bright particle state.",
+        "previous_yavg": 42.2348,
+        "current_yavg": 33.9823,
+        "whole_frame_yavg_delta": -8.2525
+      }
+    ],
+    "encoder_exclusion": "The 2.78333-second discontinuity occurs on a B-frame and the 3.4-second discontinuity on a non-key P-frame; neither aligns with an I-frame/keyframe. Correct authored render states and transitions rather than applying a whole-video brightness filter."
+  },
+  "authorized_target": {
+    "branch": "gacp/blaine-av-studio-wordmark-luminance-continuity-revision-20260813",
+    "base_commit": "b3f8edad31e59c481d478534b73a29e776aa6d19",
+    "purpose": "Implement continuous particle/glow/reconstruction opacity and luminance transitions; extend deterministic export timing; create a new validated preferred MP4.",
+    "allowed_changes": [
+      "Wordmark scene/timeline code and focused tests needed to remove discontinuities.",
+      "Edge-wordmark raw exporter and export pipeline code needed for the corrected preferred export.",
+      "Focused luminance-continuity audit tooling/tests without adding a third-party dependency.",
+      "Tracked documentation and manifest entries for the new corrected preferred export.",
+      "Gitignore adjustments only if narrowly required to keep generated media untracked."
+    ]
+  },
+  "implementation_requirements": [
+    "Identify the exact state/layer changes responsible for all three measured discontinuities and record the root cause in the durable result.",
+    "Replace every instantaneous particle, glow, or clean-reconstruction visibility/brightness switch with deterministic continuous interpolation. Use smooth easing over a visually adequate interval, nominally 0.25 to 0.5 seconds, while preserving the four-second formation direction.",
+    "Coordinate complementary particle, glow, and clean-composite contributions so overlapping layers do not create a luminance overshoot. Do not solve this by globally darkening the entire video or suppressing the approved final logo.",
+    "Keep the clean reconstruction completely consistent with the unchanged authoritative 3840x2160 source artwork and preferred final layout.",
+    "Keep particle formation visually primary before final convergence. No static complete logo may become clearly visible underneath before the particle assembly warrants it.",
+    "At final settlement, preserve the sharp edge-cleaned result, exact target placement, and stable authored cyan glow.",
+    "Preserve replay, fullscreen/resize, literal/adaptive modes, deterministic seed, source colors, and existing controls unless a focused change is strictly necessary and documented."
+  ],
+  "replacement_export_contract": {
+    "output_root": "exports/wordmark-preferred/2026-08-13",
+    "filename": "06-edge-cleaned-luminance-corrected-preferred-wordmark.mp4",
+    "source_mode": "adaptive",
+    "resolution": "1920x1080",
+    "frame_rate": 60,
+    "frame_count": 450,
+    "duration_seconds": 7.5,
+    "pixel_format": "yuv420p",
+    "container": "MP4",
+    "codec": "H.264 via libx264",
+    "encoder": {
+      "preset": "slow",
+      "crf": 10,
+      "threads": 1
+    },
+    "audio": false,
+    "timing": {
+      "formation_and_clean_convergence": "Frames 0-239; fully settled by frame 240 / 4.0 seconds.",
+      "completed_logo_hold": "Frames 240-419 inclusive: exactly 180 frames / 3.0 seconds of stable final logo.",
+      "fade_to_black": "Frames 420-449 inclusive: 30 frames / 0.5 seconds, with frame 449 explicitly black."
+    },
+    "preservation": "Do not overwrite, rename, delete, or regenerate the five historical 2026-08-08 MP4s. The new file is an additional preferred correction."
+  },
+  "validation_requirements": [
+    "Fresh release build and complete CTest from the installed org.freedesktop.Sdk//25.08 environment; focused tests must cover every changed transition.",
+    "Render the corrected preferred export twice from fresh scene state. Raw frame streams must match byte-for-byte and the final single-thread libx264 MP4s must be byte-identical.",
+    "ffprobe must prove one H.264 video stream, 1920x1080, yuv420p, 60/1 fps, exactly 450 frames and 7.5 seconds, with no audio; full FFmpeg decode must pass.",
+    "Run a deterministic per-frame whole-frame luminance audit using signalstats or an equivalent documented calculation. Outside the deliberate fade-to-black, no adjacent-frame absolute YAVG step may exceed 1.0 luma unit. During fade, luminance must be monotonically non-increasing and no adjacent-frame absolute YAVG step may exceed 1.5 luma units.",
+    "Prove no instantaneous authored layer opacity switch: each affected particle, glow, or reconstruction transition must progress continuously across at least 15 frames unless it remains constant.",
+    "Prove frames 240-419 have identical final scene draw state and no motion/jitter or layer-opacity drift. Encoding noise may differ between frames; source render state must be identical.",
+    "Prove frame 449 is black and that the fade begins only after the full three-second hold.",
+    "Produce and inspect original-resolution evidence at minimum for frames around 110-120, 160-172, 198-210, final settlement, mid-hold, fade start, and final black.",
+    "Create a compact contact sheet plus a machine-readable luminance CSV/report recording maximum positive and negative adjacent-frame YAVG steps and their frame numbers.",
+    "Verify the authoritative source artwork SHA-256 remains unchanged, review the full diff, run git diff --check, scan changed tracked files for sensitive content, and confirm only authorized paths changed.",
+    "Verify target local HEAD, upstream, and remote branch synchronize to the published implementation commit and target main remains unchanged."
+  ],
+  "pass_conditions": [
+    "No visible one-frame brightness flash remains at or near the three diagnosed transitions.",
+    "Automated luminance and layer-continuity thresholds pass.",
+    "The preferred final logo remains visually equivalent to the approved edge-cleaned result.",
+    "The corrected MP4 satisfies the exact hold/fade/export contract and deterministic repeatability.",
+    "All repository and safety validations pass."
+  ],
+  "stop_conditions": [
+    "Required commits, source artwork hash, reviewed MP4 hash, repository identity, or clean baseline cannot be verified.",
+    "Meeting the luminance threshold would require a brand/artwork redesign, a broad renderer rewrite, or a new external dependency.",
+    "The correction makes particle formation visually secondary to an early static-logo reveal.",
+    "Any validation fails or the output contains a different visible defect.",
+    "Sensitive material, unrelated changes, destructive actions, force-push, history rewrite, or main-branch mutation would be required."
+  ],
+  "publication_authorization": {
+    "target_branch_create_commit_and_normal_push": true,
+    "target_main_merge": false,
+    "gacp_result_branch_create_commit_and_normal_push": true,
+    "force_push_rebase_amend_squash_or_branch_delete": false,
+    "generated_mp4_commit_to_git": false
+  },
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-wordmark-luminance-continuity-revision-result-20260813",
+    "path": "handoffs/codex/2026-08-13/blAIne_AV_Studio_Wordmark_Luminance_Continuity_Revision_Result_2026-08-13.json",
+    "required_contents": [
+      "Exact verified input state and hashes.",
+      "Root cause for each discontinuity.",
+      "Files changed and implementation summary.",
+      "Exact output path, SHA-256, byte size, stream metadata, and timing.",
+      "Per-transition opacity behavior and luminance-audit extrema.",
+      "All build, test, determinism, decode, visual, scope, safety, and synchronization evidence.",
+      "Implementation commit and target/GACP branch publication state.",
+      "Blockers, exceptions, and next owner visual-review gate."
+    ]
+  },
+  "exclusions": [
+    "No change to website repository or authoritative source artwork.",
+    "No font, wording, capitalization, spacing, brand layout, or color redesign.",
+    "No sand, wind, smoke, turbulence, dispersal, audio, editor, networking, Fire TV packaging, Steam Deck startup packaging, or other new effect.",
+    "No modification, deletion, or rewriting of historical implementations, branches, MP4s, or manifests except an additive reference to the corrected preferred export.",
+    "No merge into target or GACP main as part of Codex execution.",
+    "No final visual acceptance on behalf of the owner."
+  ],
+  "next_gate": "Owner substantive visual review of the corrected MP4. Fire TV or Steam Deck packaging remains a later separately governed milestone."
+}
