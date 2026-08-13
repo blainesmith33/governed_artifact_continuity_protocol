@@ -1,0 +1,186 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed integration instruction",
+  "operation_id": "blaine-av-studio-hierarchical-particle-split-revision-20260813",
+  "created_at": "2026-08-13T21:45:00Z",
+  "supersession": {
+    "supersedes_handoff_commit": "f771193b54e2e6fbf0d0ba7480dec6621853d43c",
+    "supersedes_path": "handoffs/chatgpt/2026-08-13/blAIne_AV_Studio_Sparse_Particle_Clean_Finish_Revision_Authorization_2026-08-13.json",
+    "instruction": "Do not execute the superseded sparse-only handoff. This hierarchical split authorization is the sole current authority for the next wordmark revision.",
+    "reason": "The owner refined the requested behavior: 774 large particles must visibly split into the full 247,142-point field before the clean final logo."
+  },
+  "owner_authorization": {
+    "source": "Owner refinement in ChatGPT on 2026-08-13 after review of the 774-particle provisional proof and the 247,142-point corrected preferred master.",
+    "owner_direction": "Start with bigger dots; as formation begins, have them split into the 247,142 points that form the correct blAIne / Home Platform image.",
+    "bounded_interpretation": "Implement one deterministic hierarchical particle-splitting candidate, export and validate it, and publish only to new governed branches. No merge into main."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "required_bootstrap": [
+    "Verify target and GACP repository identities, remotes, current branches, upstreams, cleanliness, and fetched remote state.",
+    "Read the complete target and GACP AGENTS.md files and GACP_File_First_Governed_Handoff_Workflow.md.",
+    "Read this handoff and every prior result and implementation named below.",
+    "Stop before editing if any required Git object, source-artwork hash, reference-MP4 hash, or repository state cannot be verified."
+  ],
+  "authoritative_inputs": {
+    "target_base_commit": "a1a0455d389943980886d1cce745a32f935331e0",
+    "target_base_role": "Validated luminance-corrected preferred implementation and export pipeline.",
+    "corrected_preferred_result": {
+      "commit": "52e4c55de26b9d4eba825c0adf00e28045b000a0",
+      "path": "handoffs/codex/2026-08-13/blAIne_AV_Studio_Wordmark_Luminance_Continuity_Revision_Result_2026-08-13.json"
+    },
+    "corrected_preferred_mp4": {
+      "expected_local_path": "exports/wordmark-preferred/2026-08-13/06-edge-cleaned-luminance-corrected-preferred-wordmark.mp4",
+      "sha256": "0f1ea58e067a2256d71b6166205a3b2928b270317b4ff1e2c94997cd703920dd",
+      "bytes": 101752424,
+      "dense_particle_count": 247142,
+      "role": "Authority for the dense child target field, final brand appearance, hold, fade, luminance continuity, and encoding."
+    },
+    "provisional_particle_reference": {
+      "implementation_commit": "1c218588b17bdf41307b69f821f8a079d029e27f",
+      "expected_local_path": "exports/wordmark-history/2026-08-08/01-provisional-mask-proof.mp4",
+      "sha256": "b8123fb8751a3c9b4a665556802b6ce272a747b88f718f2ecc3ca309a64ba6e3",
+      "bytes": 2798181,
+      "parent_particle_count": 774,
+      "historical_internal_resolution": "960x540 scaled by exact 2x nearest-neighbor to 1920x1080",
+      "historical_radius": "Scene radius 1.2 through 2.1 at 960x540, appearing approximately 2.4 through 4.2 output pixels after 2x scaling.",
+      "role": "Visual authority for the opening parent count, readable large-dot scale, open negative space, and particle-led inward motion only. Its block mask, typography, missing subtitle, and old renderer are excluded."
+    },
+    "source_artwork_sha256": "d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048"
+  },
+  "owner_visual_decisions": [
+    "Opening formation should resemble the provisional proof's sparse, individually readable large dots.",
+    "Those large dots must visibly split or fragment into the complete 247,142-point source-derived field; a crossfade between unrelated particle populations is not acceptable.",
+    "The dense child particles must visibly form the real website-derived blAIne / Home Platform artwork before the clean-edge reconstruction completes it.",
+    "The final typography, cyan AI, Home Platform subtitle, clean edges, three-second hold, fade, and brightness continuity must match the corrected preferred master."
+  ],
+  "authorized_target": {
+    "branch": "gacp/blaine-av-studio-hierarchical-particle-split-revision-20260813",
+    "base_commit": "a1a0455d389943980886d1cce745a32f935331e0",
+    "purpose": "Implement deterministic 774-parent to 247142-child particle fragmentation, detailed source-derived assembly, unchanged clean settlement, and one new validated MP4 candidate.",
+    "allowed_changes": [
+      "Hierarchical target clustering, parent/child motion, timeline, scene, and render code with focused tests.",
+      "Preferred export pipeline and luminance audit integration for this candidate.",
+      "Additive documentation, manifests, and evidence for the new candidate.",
+      "Gitignore changes only if narrowly required to keep generated media untracked."
+    ]
+  },
+  "hierarchy_contract": {
+    "parent_population": {
+      "visible_count_at_opening": 774,
+      "source": "Deterministically cluster the exact 247,142 corrected-master child targets into exactly 774 nonempty parent groups.",
+      "radius": "At 1920x1080, each parent uses a constant-in-time visible radius from 3.6 through 4.2 output pixels. Deterministic static per-parent variation in that interval is allowed; time-varying parent radius is forbidden.",
+      "color": "Each parent color/glow must be deterministically derived from its cluster, preserving visibly cyan parents for AI-region clusters and pale parents elsewhere.",
+      "start_and_motion": "Use stable-seed edge-origin distribution and curved inward motion visually consistent with the provisional proof and corrected implementation."
+    },
+    "child_population": {
+      "final_count": 247142,
+      "targets": "Use the exact unchanged corrected-master source-derived adaptive targets, colors, placement, and dense child point geometry.",
+      "ownership": "Every child target belongs to exactly one of the 774 nonempty parent clusters; no child is omitted or duplicated.",
+      "birth_position": "At a child's first nonzero-visible state, its position must originate at or within the visible radius of its actual parent position for that frame.",
+      "motion": "After birth, each child follows a deterministic curved divergence from its parent toward its exact final source target."
+    },
+    "fragmentation": {
+      "visual_requirement": "A viewer must be able to perceive large dots breaking into smaller particles. Parents must not merely fade while a spatially unrelated dense cloud appears.",
+      "staggering": "Fragmentation must be deterministically staggered across parents and children; never activate the entire dense field on one frame.",
+      "energy_continuity": "As child coverage/opacity grows, the owning parent's coverage/opacity must recede continuously so splitting does not create a brightness burst.",
+      "glow": "Glow remains restrained, continuous, and tied to visible particle alpha. Do not enlarge glow to conceal sparse-to-dense gaps."
+    }
+  },
+  "timeline_contract": {
+    "total": "450 frames / 7.5 seconds at 60 fps.",
+    "parent_only_opening": "Frames 0-47 / 0.0 through 0.8 seconds: 774 large parents are the only visible particle population, with continuous intro opacity.",
+    "fragmentation": "Frames 48-149 / 0.8 through 2.5 seconds: deterministically staggered parent-to-child splitting. Parent contribution recedes cluster-by-cluster while children emerge from parent positions.",
+    "dense_assembly": "Frames 150-209 / 2.5 through 3.5 seconds: all 247,142 children are present, all parents have zero contribution, and children visibly converge to exact detailed blAIne / Home Platform targets.",
+    "clean_convergence": "Frames 210-239 / 3.5 through 4.0 seconds: the fully formed dense particle image converges continuously into the unchanged clean source reconstruction. The clean composite is absent before frame 210.",
+    "settled_hold": "Frames 240-419 inclusive: exact clean final logo holds for 180 frames / 3.0 seconds.",
+    "fade": "Frames 420-449 inclusive: continuous 30-frame / 0.5-second fade to black, with frame 449 explicitly black."
+  },
+  "clean_finish_contract": [
+    "Use the unchanged 3840x2160 website-derived source reconstruction and exact corrected-master aspect-fit placement.",
+    "At frame 209, all parents must be invisible and all 247,142 children must be at their exact target positions with the clean composite still absent, providing an evidence frame of the detailed image formed only from points.",
+    "Frames 210-239 must use complementary continuous child-particle and clean-composite easing without luminance overshoot.",
+    "At frame 240, raw 1920x1080 settled RGBA bytes must match a freshly rendered corrected-master settled raw frame exactly.",
+    "Frames 240-419 must preserve one identical settled raw-frame state; frames 420-449 must preserve the corrected fade behavior."
+  ],
+  "output_contract": {
+    "output_root": "exports/wordmark-preferred/2026-08-13",
+    "filename": "07-hierarchical-particle-split-clean-finish-wordmark.mp4",
+    "resolution": "1920x1080",
+    "frame_rate": 60,
+    "frame_count": 450,
+    "duration_seconds": 7.5,
+    "pixel_format": "yuv420p",
+    "container": "MP4",
+    "codec": "H.264 via libx264",
+    "encoder": {
+      "preset": "slow",
+      "crf": 10,
+      "threads": 1
+    },
+    "audio": false,
+    "preservation": "Do not overwrite, rename, delete, or regenerate outputs 01 through 06. This is an additive candidate."
+  },
+  "validation_requirements": [
+    "Fresh org.freedesktop.Sdk//25.08 Release build and complete CTest; focused tests must cover deterministic clustering, exact counts, complete child ownership, parent/child positions, radii, opacity, timeline boundaries, exact targets, and restart.",
+    "Prove exactly 774 parent clusters, every cluster nonempty, and exactly 247,142 uniquely owned child targets with no omission or duplication.",
+    "Prove frames 0-47 have 774 visible parents and zero visible children; frame 150 and later have all 247,142 children available; frame 150 and later have zero parent contribution.",
+    "Prove each child's first visible position originates within its owning parent's radius and activation is staggered across more than one frame.",
+    "Prove parent radius is constant in scene time and in the governed output-size interval; prove dense child geometry matches the corrected master.",
+    "Prove clean-composite opacity is zero through frame 209, frame 209 contains the exact target-position dense particle image, and raw frame 240 matches a freshly rendered corrected-master settled frame byte-for-byte.",
+    "Prove frames 240-419 share one identical raw-frame hash and frame 449 is black.",
+    "Render the complete candidate twice from fresh scene state; raw streams and single-thread libx264 MP4s must be byte-identical.",
+    "ffprobe must prove one H.264 1920x1080 yuv420p 60/1-fps video stream, exactly 450 frames and 7.5 seconds, with no audio; full decode must pass.",
+    "Run the existing luminance audit. Outside fade, adjacent-frame absolute whole-frame YAVG delta must not exceed 1.0; fade must be monotonically non-increasing with absolute delta at most 1.5.",
+    "Produce original-resolution evidence around opening, fragmentation start, multiple mid-split stages, split completion, dense exact assembly at frame 209, clean convergence, settlement, hold, fade start, and black completion.",
+    "Produce a compact side-by-side contact sheet comparing the provisional proof, corrected master, and hierarchical candidate.",
+    "Visually inspect for readable large opening dots, unmistakable fragmentation from parent locations, gradual density increase, source-correct cyan/pale distribution, detailed particle-only blAIne / Home Platform formation, no unrelated cloud crossfade, no early clean-logo reveal, no flash, exact clean finish, stable hold, and smooth fade.",
+    "Verify source-artwork and reference-MP4 hashes and confirm outputs 01 through 06 remain unchanged.",
+    "Review the complete diff, run git diff --check, perform targeted sensitive-content/path scanning, verify only authorized paths changed, and confirm local HEAD/upstream/remote branch synchronization while target main remains unchanged."
+  ],
+  "pass_conditions": [
+    "The opening visibly uses 774 large particles matching the preferred sparse character of the provisional proof.",
+    "Those parents visibly fragment into exactly 247,142 source-derived children rather than crossfading to an unrelated dense field.",
+    "The child points alone form the correct detailed blAIne / Home Platform image before clean convergence.",
+    "The final settled image is raw-frame-identical to the corrected preferred master.",
+    "No brightness flash, density pop, premature clean-logo reveal, missing subtitle, dense-fog concealment, or new visible defect is introduced.",
+    "All timing, deterministic export, luminance, build, test, scope, safety, and publication checks pass."
+  ],
+  "stop_conditions": [
+    "Any authoritative commit, source hash, MP4 hash, repository identity, clean baseline, or prior result cannot be verified.",
+    "A real parent-to-child split cannot be implemented within the bounded renderer without an unrelated architecture rewrite or new dependency.",
+    "Maintaining the luminance limits would require globally darkening the video, hiding the split with excessive glow, revealing the clean source early, or changing the brand artwork.",
+    "Any required exact count, ownership, origin, raw-frame equivalence, timing, luminance, or visual validation fails.",
+    "Unrelated, sensitive, destructive, force-pushed, history-rewritten, or main-branch changes would be required."
+  ],
+  "publication_authorization": {
+    "target_branch_create_commit_and_normal_push": true,
+    "target_main_merge": false,
+    "gacp_result_branch_create_commit_and_normal_push": true,
+    "force_push_rebase_amend_squash_history_rewrite_or_branch_delete": false,
+    "generated_mp4_commit_to_git": false
+  },
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-hierarchical-particle-split-revision-result-20260813",
+    "path": "handoffs/codex/2026-08-13/blAIne_AV_Studio_Hierarchical_Particle_Split_Revision_Result_2026-08-13.json",
+    "required_contents": [
+      "Verified inputs, hashes, baseline state, and superseded-handoff acknowledgment.",
+      "Clustering/ownership method, exact populations, split timing, parent/child geometry, opacity/energy behavior, clean convergence, and changed files.",
+      "Complete build/test/determinism/stream/decode/luminance/raw-equivalence/visual/scope/safety/publication evidence.",
+      "New MP4 path, SHA-256, byte size, stream metadata, evidence paths, implementation commit, blockers, exceptions, and next gate."
+    ]
+  },
+  "exclusions": [
+    "No execution of the superseded sparse-only handoff at f771193b54e2e6fbf0d0ba7480dec6621853d43c.",
+    "No change to website repository, source artwork, font, wording, capitalization, spacing, colors, brand layout, or clean final appearance.",
+    "No provisional block-mask typography in the new candidate.",
+    "No sand, wind, smoke, turbulence, dispersal, audio, editor, Fire TV packaging, Steam Deck packaging, networking, or other new effect.",
+    "No modification, deletion, renaming, or regeneration of outputs 01 through 06 or their historical implementations.",
+    "No generated MP4/raw/build/.agents/.codex content committed to Git.",
+    "No merge into target or GACP main and no final visual acceptance on behalf of the owner."
+  ],
+  "next_gate": "Owner visual comparison of the hierarchical candidate against both the provisional proof and corrected preferred master. Merge and device packaging remain separately governed."
+}
