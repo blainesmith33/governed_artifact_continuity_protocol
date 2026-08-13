@@ -1,0 +1,232 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-wordmark-luminance-continuity-revision-20260813",
+  "created_at": "2026-08-13T21:51:24Z",
+  "manifest_path": "handoffs/chatgpt/2026-08-13/blAIne_AV_Studio_Wordmark_Luminance_Continuity_Revision_Authorization_2026-08-13.json",
+  "authorization": {
+    "handoff_commit": "30f44dc2fb34bc7fc6b141b51c2bef73bd46003c",
+    "handoff_sha256": "0d170ea6dbe0bd79239accf3183521693d346fc3833b2381538ef3eb3e68fd99",
+    "target_main_merge_authorized": false,
+    "implementation_branch_publication_authorized": true,
+    "gacp_result_publication_authorized": true
+  },
+  "status": "PASS",
+  "status_summary": "The shared particle-radius animation that synchronized SDL pixel-coverage changes across 247,142 sprites was removed. Particle/glow and unchanged clean-reconstruction contributions now remain continuous, the corrected preferred MP4 holds the exact settled logo for three seconds and fades to black, and all build, repeatability, stream, decode, luminance, visual, scope, safety, and publication checks passed. Neither target nor GACP main was modified by this operation.",
+  "verified_inputs": {
+    "target_base_commit": "b3f8edad31e59c481d478534b73a29e776aa6d19",
+    "preferred_visual_implementation_commit": "149efd9e9e8b2c58a287a5506d1f83e87262e0c2",
+    "preferred_visual_result_commit": "a119ed5d339ea26ceda9149ffdb3b91339e91eaa",
+    "export_pipeline_result_commit": "5655fa93d800fb4e409d01bee3d5bc886a16d6f0",
+    "source_artwork": {
+      "path": "apps/wordmark-demo/assets/blaine-wordmark-source.png",
+      "sha256_before_and_after": "d7938109c90f7c8f5fb74b9b5f6637068f03c39e3889b1ad76c3293211f49048",
+      "bytes": 240356,
+      "changed": false
+    },
+    "reviewed_mp4": {
+      "path": "exports/wordmark-history/2026-08-08/05-edge-cleaned-preferred-wordmark.mp4",
+      "sha256": "c5cc6563c2b4ed8bce1e3da79cfe1b25518cd9c4f819f1e601b56faf4dc6d5fa",
+      "bytes": 94973196,
+      "stream": "H.264, 1920x1080, yuv420p, 60/1 fps, 360 frames, 6.0 seconds, no audio"
+    }
+  },
+  "repository": {
+    "name": "blainesmith33/blAIne_av_studio",
+    "branch": "gacp/blaine-av-studio-wordmark-luminance-continuity-revision-20260813",
+    "base_commit": "b3f8edad31e59c481d478534b73a29e776aa6d19",
+    "implementation_parent": "b3f8edad31e59c481d478534b73a29e776aa6d19",
+    "implementation_commit": "a1a0455d389943980886d1cce745a32f935331e0",
+    "main_at_preflight": "790798904db67391961644504cb98468d060782f",
+    "main_at_publication_check": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+    "main_modified_by_operation": false,
+    "concurrent_main_state": "During final pre-publication fetch, origin/main independently advanced by one commit adding only docs/fire-tv-sloane-complete-offline-flash.md. That commit neither contains nor modifies the authorized b3f8eda wordmark baseline, so it did not invalidate the exact-base isolated branch. No merge, rebase, or main mutation was performed."
+  },
+  "root_cause": {
+    "classification": "Synchronized renderer quantization of a scene-authored shared particle radius; not codec or keyframe behavior.",
+    "mechanism": "Every adaptive target used the same radius value. SDL converted the continuously changing floating-point quads into pixel coverage, so all 247,142 sprites crossed coverage thresholds together. The whole particle layer therefore changed luminance on one decoded frame even though the C++ radius formula itself was continuous.",
+    "discontinuities": [
+      {
+        "frame": 116,
+        "time_seconds": 1.93333,
+        "prior_behavior": "The common expanding radius crossed an SDL coverage threshold, synchronously brightening the forming field.",
+        "prior_yavg_delta": 2.0604,
+        "correction": "Particle radius is constant through the formation; opacity and randomized motion remain continuous."
+      },
+      {
+        "frame": 167,
+        "time_seconds": 2.78333,
+        "prior_behavior": "The common radius crossed the next coverage threshold and exposed the largest white-particle brightness step.",
+        "prior_yavg_delta": 15.4985,
+        "correction": "The shared time-varying radius was removed, eliminating the synchronized layer-wide raster transition."
+      },
+      {
+        "frame": 204,
+        "time_seconds": 3.4,
+        "prior_behavior": "Clean-composite convergence contracted the same shared radius back across a coverage threshold while layer contributions changed.",
+        "prior_yavg_delta": -8.2525,
+        "correction": "Radius remains constant while particle opacity recedes and the unchanged clean composite rises on complementary 51-frame easing curves."
+      }
+    ]
+  },
+  "implementation": {
+    "particle_motion": "The stable seed, edge starts, curved four-second assembly, exact settlement coordinates, modes, replay, fullscreen/resize, source colors, and controls are preserved.",
+    "particle_and_glow": "The viewport-derived radius remains constant in scene time. Particle intro opacity eases from 0.15 to 1.0 over 0.65 seconds; the glow remains derived continuously from particle alpha and never gains an independent switch.",
+    "clean_convergence": "From 3.15 through 4.0 seconds, clean-composite opacity rises by smoothstep while particle opacity is its exact complement. The transition spans 51 fixed-rate frames; the source composite is absent beforehand and is the only settled submission afterward.",
+    "hold_and_fade": "Frames 240-419 preserve an identical settled source draw state. Frames 420-449 apply a continuous linear black overlay, with frame 449 explicitly black.",
+    "audit": "A dependency-free shell/awk audit records per-frame FFmpeg signalstats YAVG to CSV and enforces the governed non-fade and fade thresholds.",
+    "dependency_change": false,
+    "architecture_change": false
+  },
+  "changed_files": [
+    "README.md",
+    "apps/wordmark-demo/src/wordmark_scene.cpp",
+    "docs/evidence/wordmark-luminance-continuity-contact-sheet.png",
+    "docs/wordmark-history-export-manifest.json",
+    "docs/wordmark-history-export.md",
+    "docs/wordmark-preferred-export-manifest.json",
+    "docs/wordmark-preferred-export.md",
+    "tests/CMakeLists.txt",
+    "tests/wordmark_scene_tests.cpp",
+    "tools/wordmark-export/audit-wordmark-luminance.sh",
+    "tools/wordmark-export/export-wordmark-preferred.sh",
+    "tools/wordmark-export/export_edge_raw.cpp"
+  ],
+  "output": {
+    "path": "exports/wordmark-preferred/2026-08-13/06-edge-cleaned-luminance-corrected-preferred-wordmark.mp4",
+    "sha256": "0f1ea58e067a2256d71b6166205a3b2928b270317b4ff1e2c94997cd703920dd",
+    "bytes": 101752424,
+    "stream": {
+      "codec": "h264",
+      "resolution": "1920x1080",
+      "pixel_format": "yuv420p",
+      "frame_rate": "60/1",
+      "frame_count": 450,
+      "duration_seconds": 7.5,
+      "audio": false
+    },
+    "encoding": {
+      "encoder": "libx264",
+      "preset": "slow",
+      "crf": 10,
+      "threads": 1
+    },
+    "tracked_in_git": false
+  },
+  "transition_evidence": {
+    "intro_opacity_frames": 39,
+    "convergence_opacity_frames": 51,
+    "particle_radius_behavior": "constant in scene time",
+    "glow_behavior": "continuous function of particle alpha",
+    "stable_hold_frames": [240, 419],
+    "fade_frames": [420, 449],
+    "final_frame_black": true,
+    "raw_hold_frames_byte_identical": true
+  },
+  "luminance_audit": {
+    "status": "PASS",
+    "csv_path": "exports/wordmark-preferred/2026-08-13/luminance.csv",
+    "report_path": "exports/wordmark-preferred/2026-08-13/luminance-report.json",
+    "maximum_positive_delta": {"value": 0.9018, "frame": 34},
+    "maximum_negative_delta": {"value": -1.3865, "frame": 446},
+    "outside_fade_maximum_absolute_delta": {"value": 0.9018, "frame": 34, "limit": 1.0},
+    "fade_maximum_absolute_delta": {"value": 1.3865, "frame": 446, "limit": 1.5},
+    "fade_monotonically_non_increasing": true,
+    "final_yavg": 16.0
+  },
+  "evidence": {
+    "tracked_contact_sheet": {
+      "path": "docs/evidence/wordmark-luminance-continuity-contact-sheet.png",
+      "sha256": "839d793405f130e35cbdc7733b8dceb93f4af68036a1ad7c2e339bf422c44e29",
+      "bytes": 845941
+    },
+    "local_original_resolution_frames": [110, 115, 120, 160, 166, 172, 198, 204, 210, 240, 330, 419, 420, 435, 449],
+    "visual_finding": "Original-resolution review found continuous particle-led formation across all three former discontinuity windows, no early logo-only reveal, a crisp centered unchanged final logo with authored cyan glow, an exact stable hold, a smooth fade start, and black completion. Final owner acceptance remains pending."
+  },
+  "validation": [
+    {
+      "name": "governance-and-state-bootstrap",
+      "status": "PASS",
+      "evidence": "Verified target and GACP identities, remotes, branches, upstreams, clean state, exact handoff/base/prior objects, remote branch absence, source and reviewed-MP4 hashes, and complete governing instructions before modification."
+    },
+    {
+      "name": "base-release-build-and-tests",
+      "status": "PASS",
+      "evidence": "Fresh org.freedesktop.Sdk//25.08 Release build compiled 13 targets; baseline CTest passed 3 of 3."
+    },
+    {
+      "name": "final-release-build-and-tests",
+      "status": "PASS",
+      "evidence": "Final fresh org.freedesktop.Sdk//25.08 Release build compiled 13 targets with GCC 15.2.0; complete CTest passed particle-core, wordmark-scene, wordmark-export-inventory, and wordmark-preferred-export, 4 of 4."
+    },
+    {
+      "name": "focused-layer-continuity-tests",
+      "status": "PASS",
+      "evidence": "Tests step the 39-frame intro and 51-frame convergence at 60 fps, enforce small monotonic opacity increments, complementary settlement opacities, time-constant radius, exact target settlement, restart, and stable held draw data."
+    },
+    {
+      "name": "deterministic-repeatability",
+      "status": "PASS",
+      "evidence": "Two fresh 450-frame raw RGBA renders matched at SHA-256 abf59ad806125913f6f3d8b0fb7f8cad0b6517ec45ab77df7854e7f970036e13. Both single-threaded libx264 MP4s were byte-identical at SHA-256 0f1ea58e067a2256d71b6166205a3b2928b270317b4ff1e2c94997cd703920dd."
+    },
+    {
+      "name": "stream-decode-hold-fade-and-luminance",
+      "status": "PASS",
+      "evidence": "ffprobe proved the exact 450-frame 7.5-second H.264/yuv420p/60-fps/no-audio contract; full decode passed; raw frames 240-419 had one frame hash; final raw RGB was black; luminance thresholds and monotonic fade passed."
+    },
+    {
+      "name": "original-resolution-visual-review",
+      "status": "PASS",
+      "evidence": "Inspected the contact sheet and original-resolution frames around 110-120, 160-172, 198-210, settlement, mid-hold, fade start, mid-fade, and final black. No one-frame flash or replacement visible defect was found."
+    },
+    {
+      "name": "source-history-scope-and-safety",
+      "status": "PASS",
+      "evidence": "The source artwork hash and all five historical MP4 hashes remained unchanged. Exactly 12 authorized tracked paths changed; generated MP4/raw/build state remained ignored. JSON parsing, Bash syntax, git diff --check, and targeted sensitive-content/path scanning passed."
+    },
+    {
+      "name": "target-publication-synchronization",
+      "status": "PASS",
+      "evidence": "Local HEAD, configured upstream, and remote implementation branch resolve to a1a0455d389943980886d1cce745a32f935331e0; target tracked worktree and index are clean. Target main was not changed by this operation."
+    }
+  ],
+  "confirmed_exclusions": [
+    "no change to website repository or authoritative source artwork",
+    "no font, wording, capitalization, spacing, brand layout, color, or authored-glow redesign",
+    "no replacement of particle formation with a logo-only crossfade",
+    "no modification, deletion, renaming, or regeneration of the five historical MP4s",
+    "no committed generated MP4, raw frame, build tree, .agents, or .codex content",
+    "no new dependency, package manager, broad renderer rewrite, or excluded new effect",
+    "no force-push, rebase, amend, squash, history rewrite, branch deletion, or destructive action",
+    "no merge into target or GACP main",
+    "no final visual acceptance on behalf of the owner"
+  ],
+  "exceptions": [],
+  "blockers": [],
+  "action_outcomes": {
+    "target_stage": "performed-and-verified",
+    "target_commit": "performed-and-verified",
+    "target_push": "performed-non-force-and-verified",
+    "target_main_merge": "not-authorized-and-not-performed",
+    "gacp_result_stage": "performed-for-commit-containing-this-receipt",
+    "gacp_result_commit": "commit-containing-this-receipt",
+    "gacp_result_push": "authorized named branch publication",
+    "gacp_main_merge": "not-authorized-and-not-performed"
+  },
+  "publication": {
+    "target_repository": "blainesmith33/blAIne_av_studio",
+    "target_branch": "gacp/blaine-av-studio-wordmark-luminance-continuity-revision-20260813",
+    "target_commit": "a1a0455d389943980886d1cce745a32f935331e0",
+    "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "gacp_branch": "gacp/blaine-av-studio-wordmark-luminance-continuity-revision-result-20260813",
+    "gacp_base_commit": "30f44dc2fb34bc7fc6b141b51c2bef73bd46003c",
+    "result_path": "handoffs/codex/2026-08-13/blAIne_AV_Studio_Wordmark_Luminance_Continuity_Revision_Result_2026-08-13.json",
+    "result_commit": "commit-containing-this-receipt"
+  },
+  "visual_review": {
+    "self_accepted": false,
+    "owner_review_required": true,
+    "assessment": "All objective and agent visual checks pass, and the corrected file is the validated preferred splash-screen master candidate. Substantive visual acceptance remains exclusively with the owner."
+  },
+  "next_gate": "Owner substantive visual review of the local corrected MP4. Fire TV or Steam Deck packaging and all merges remain separately governed."
+}
