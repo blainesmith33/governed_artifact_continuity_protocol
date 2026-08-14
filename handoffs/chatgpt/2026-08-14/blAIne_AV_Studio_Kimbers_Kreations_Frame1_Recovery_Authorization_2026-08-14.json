@@ -1,0 +1,93 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed integration instruction",
+  "operation_id": "blaine-av-studio-kimbers-kreations-frame1-recovery-20260814",
+  "created_at": "2026-08-14T23:15:00Z",
+  "owner_authorization": {
+    "source": "Blaine explicitly approved the bounded authoritative-image recovery and Frame 1 preparation in ChatGPT on 2026-08-14 after receiving the independent validation-failure summary.",
+    "approved_scope": [
+      "Restore the valid original Option 02 and Option 05 PNG bytes to their concept and approved-copy paths.",
+      "Correct the corresponding SHA-256 references.",
+      "Record that the final thin ice-blue lettering must appear supercharged through tiny crawling electrical micro-arcs that are subtle at normal viewing distance and apparent on closer inspection.",
+      "Publish only to a new target working branch; do not merge to main.",
+      "Create and present exactly one Storyboard Frame 1 candidate; do not advance to Frame 2."
+    ]
+  },
+  "prior_evidence": {
+    "target_main": "4a54142d5762f75df22a31f00682007f101321ad",
+    "corrected_integration_result_repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "corrected_integration_result_commit": "f0013ba984d8926258f3b71b1f0a788a72fc7a0c",
+    "independent_assessment": "REF_INTEGRATION_PASS_ASSET_DECODABILITY_FAIL",
+    "failure": {
+      "summary": "The four approved/source Git PNG paths for Options 02 and 05 contain non-decodable truncated/corrupted bytes. Each matches its valid generated original for the first 393216 bytes and then diverges.",
+      "lightning_git": {
+        "sha256": "8d6083443a9b1ab48aaaa5d7088096130ed2d403ea5b872b05ad9c7e405c21a1",
+        "bytes": 786445,
+        "decode": "FAIL"
+      },
+      "white_cloud_git": {
+        "sha256": "93af84943b502bd3e84334bb006b9b928c5cca81cae8bcc8dedcb9f403d53444",
+        "bytes": 786444,
+        "decode": "FAIL"
+      },
+      "validation_errors": [
+        "libpng bad adaptive filter",
+        "FFmpeg zlib inflate error -3"
+      ]
+    },
+    "valid_originals": {
+      "lightning": {
+        "sha256": "8571c3a3f44ea040fb284d719a168a8fcb3169f201ad9d188446754e0c047c3a",
+        "bytes": 2164478,
+        "dimensions": "1672x941",
+        "decode": "PASS"
+      },
+      "white_cloud": {
+        "sha256": "3bf6d3a4e3c902c8e01ff0c436ce0208b1dada1d8306281fce393bd0a0b47a25",
+        "bytes": 1892827,
+        "dimensions": "1672x941",
+        "decode": "PASS"
+      }
+    }
+  },
+  "target": {
+    "repository": "blainesmith33/blAIne_av_studio",
+    "required_main": "4a54142d5762f75df22a31f00682007f101321ad",
+    "branch": "agent/kimbers-kreations-storyboard-frame-1-20260814",
+    "authorized_paths": [
+      "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+      "design/kimbers-kreations/approved/white-cloud-version.png",
+      "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+      "design/kimbers-kreations/approved/lightning-version.png",
+      "design/kimbers-kreations/concept-manifest.json",
+      "design/kimbers-kreations/README.md",
+      "design/kimbers-kreations/DECISIONS.md",
+      "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md"
+    ]
+  },
+  "frame_1_constraints": [
+    "One 16:9 candidate only.",
+    "No lettering.",
+    "No primary writing lightning.",
+    "Opening cloud field must differ materially from the final approved cloud arrangement and have a plausible directional morph path into it.",
+    "Establish dimensional cloud depth, central future-wordmark corridor, and motion relationships that support the later storyboard.",
+    "Protect a conservative Sony-TV overscan-safe region.",
+    "Do not create Frame 2 or animation implementation."
+  ],
+  "publication": {
+    "target_branch_push": true,
+    "target_main_merge": false,
+    "force_push": false,
+    "history_rewrite": false,
+    "branch_delete": false,
+    "raw_transcript_publication": false
+  },
+  "stop_conditions": [
+    "Target main differs from the required commit.",
+    "Recovered source bytes, dimensions, hashes, or decoding fail.",
+    "Any unauthorized target path would change.",
+    "Frame 1 would contain lettering or primary writing lightning.",
+    "Any merge to main or move into Frame 2 is requested without a later owner gate."
+  ]
+}
