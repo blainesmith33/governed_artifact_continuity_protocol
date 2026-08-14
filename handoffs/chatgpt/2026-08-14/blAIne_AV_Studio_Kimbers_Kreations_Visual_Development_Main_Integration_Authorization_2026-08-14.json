@@ -1,0 +1,127 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed integration instruction",
+  "operation_id": "blaine-av-studio-kimbers-kreations-visual-development-main-integration-20260814",
+  "created_at": "2026-08-14T21:48:48.830Z",
+  "owner_authorization": {
+    "source": "Blaine's explicit direction in ChatGPT on 2026-08-14.",
+    "owner_direction": "Push a handoff to Codex so all completed Kimbers Kreations visual-development Git commits are caught up to main.",
+    "bounded_interpretation": "Validate and fast-forward the completed Kimbers Kreations visual-development source branch into target main, publish main normally, and return a durable GACP result. No product implementation or visual changes are authorized."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "required_bootstrap": [
+    "Verify target and GACP repository identities, remotes, current branches, upstreams, cleanliness, and freshly fetched remote state.",
+    "Read the complete AGENTS.md files in both repositories.",
+    "Read GACP_File_First_Governed_Handoff_Workflow.md completely.",
+    "Read this handoff completely.",
+    "Read target design/kimbers-kreations/NEXT-CHAT-HANDOFF.md, README.md, DECISIONS.md, STORYBOARD.md, and concept-manifest.json at the authorized source head.",
+    "Stop before any merge or push if repository state, ancestry, changed-file scope, asset integrity, or authorization cannot be verified."
+  ],
+  "authoritative_target_state": {
+    "main_ref": "refs/remotes/origin/main",
+    "expected_main_commit": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+    "source_ref": "refs/remotes/origin/agent/kimbers-kreations-visual-development",
+    "expected_source_commit": "fbb8e98e0282281a76b57f42baf65f439425cde0",
+    "expected_relationship": {
+      "status": "ahead",
+      "ahead_by": 5,
+      "behind_by": 0,
+      "merge_base": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+      "required_merge_mode": "fast-forward-only"
+    },
+    "authorized_path_prefix": "design/kimbers-kreations/",
+    "expected_changed_file_count": 13,
+    "expected_changed_files": [
+      "design/kimbers-kreations/DECISIONS.md",
+      "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md",
+      "design/kimbers-kreations/README.md",
+      "design/kimbers-kreations/STORYBOARD.md",
+      "design/kimbers-kreations/approved/lightning-version.png",
+      "design/kimbers-kreations/approved/white-cloud-version.png",
+      "design/kimbers-kreations/concept-manifest.json",
+      "design/kimbers-kreations/concepts/01-bright-clouds-black-thick.png",
+      "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+      "design/kimbers-kreations/concepts/03-bright-clouds-blue-fill-purple-outline.png",
+      "design/kimbers-kreations/concepts/04-bright-clouds-purple-fill-blue-outline.png",
+      "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+      "design/kimbers-kreations/concepts/06-lightning-thick-ice-blue.png"
+    ]
+  },
+  "local_state_exception": {
+    "allowed_untracked_path": "design/kimbers-kreations/archive/visual-development-chat-2026-08-14.md",
+    "known_observation": "The locally recovered browser transcript fragment measured 4,850 bytes, 670 words, and 148 lines when reported by the owner.",
+    "treatment": [
+      "Preserve the file byte-for-byte in the local working tree.",
+      "Do not stage, commit, move, rename, delete, rewrite, or publish it.",
+      "Do not describe it as a complete transcript.",
+      "It may remain untracked during the governed fast-forward if no other unexpected tracked or untracked changes exist and it does not collide with an incoming tracked path."
+    ]
+  },
+  "validation_requirements": [
+    "Fetch target origin and verify origin/main and the source branch exactly match the authorized commits before changing refs.",
+    "Prove the source commit is a descendant of expected main and the integration is a five-commit fast-forward with zero source commits behind.",
+    "Verify the complete changed-file set is exactly the 13 authorized paths and no executable code, build output, hidden agent state, raw transcript, credential, or unrelated project file is included.",
+    "Run git diff --check across expected main..expected source.",
+    "Parse concept-manifest.json successfully as JSON.",
+    "Recompute SHA-256 and image dimensions for all six concept PNGs and both approved PNGs; compare concept assets against the manifest and prove each approved image is byte-identical to its named approved source concept.",
+    "Inspect NEXT-CHAT-HANDOFF.md, README.md, DECISIONS.md, and STORYBOARD.md for consistency with the manifest: White Cloud Version and Lightning Version approved; thick-letter and color-outline versions exploratory; animation implementation not started; Frame 1 is next.",
+    "Perform targeted secret/sensitive-path scanning without publishing the private image bytes or the incomplete transcript.",
+    "Confirm the local untracked transcript fragment is preserved and excluded.",
+    "After fast-forward and push, verify local main, origin/main, and the authorized source head all resolve to fbb8e98e0282281a76b57f42baf65f439425cde0 and that no unauthorized tracked changes remain."
+  ],
+  "authorized_execution": [
+    "Read-only repository and artifact inspection.",
+    "Normal fetch of both repositories.",
+    "Fast-forward-only movement of local target main from c2ed613d380c049af53b6baaac98dfa2a9daad90 to fbb8e98e0282281a76b57f42baf65f439425cde0 after every validation passes.",
+    "Normal push of target main to origin/main.",
+    "Creation and normal push of the durable GACP result branch and result artifact."
+  ],
+  "publication_authorization": {
+    "target_main_fast_forward_and_normal_push": true,
+    "target_source_branch_preserve": true,
+    "gacp_result_branch_create_commit_and_normal_push": true,
+    "force_push": false,
+    "rebase": false,
+    "squash": false,
+    "amend": false,
+    "history_rewrite": false,
+    "branch_delete": false,
+    "raw_transcript_publication": false,
+    "visual_or_code_modification": false
+  },
+  "stop_conditions": [
+    "origin/main is not exactly c2ed613d380c049af53b6baaac98dfa2a9daad90 after fetch.",
+    "The source branch is not exactly fbb8e98e0282281a76b57f42baf65f439425cde0 after fetch.",
+    "The relationship is not an exact five-commit fast-forward with zero commits behind.",
+    "Any changed path falls outside the 13 authorized files.",
+    "Any manifest hash, PNG dimension, approved/source identity, JSON parse, documentation consistency, scope, or safety validation fails.",
+    "Any unexpected tracked modification, staged change, or untracked file other than the explicitly allowed transcript fragment exists.",
+    "The untracked transcript would be overwritten, staged, modified, deleted, or otherwise endangered.",
+    "Normal fast-forward or normal push cannot complete without rebase, force, conflict resolution, scope expansion, or another history-changing operation."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-kimbers-kreations-main-integration-result-20260814",
+    "path": "handoffs/codex/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Visual_Development_Main_Integration_Result_2026-08-14.json",
+    "required_contents": [
+      "Verified repository identities, remotes, fetched refs, initial HEADs, upstreams, and cleanliness.",
+      "Exact ancestry and five-commit fast-forward evidence.",
+      "Exact changed-file list and manifest/image/document validation outcomes.",
+      "Treatment and preservation status of the allowed untracked partial transcript without including its contents.",
+      "Target main fast-forward and push outcome, final local/remote/source commit identities, and worktree state.",
+      "Implementation/integration commit identity fbb8e98e0282281a76b57f42baf65f439425cde0, blockers, exceptions, and next gate."
+    ]
+  },
+  "exclusions": [
+    "No new Kimberly image, keyframe, font file, code, renderer change, MP4, wallpaper, or implementation work.",
+    "No modification to any approved or exploratory image or design document.",
+    "No publication of the incomplete raw transcript or private chat content.",
+    "No generated build, media, .agents, .codex, credential, or machine-local content committed.",
+    "No change to any repository other than the authorized target main fast-forward and the GACP result branch.",
+    "No final artistic acceptance or new product decision on behalf of Blaine or Kimberly."
+  ],
+  "next_gate": "ChatGPT retrieves and independently reviews the durable GACP result, then Blaine receives a concise integration status. After verified success, the next chat may begin Storyboard Frame 1 on a new governed branch from synchronized main."
+}
