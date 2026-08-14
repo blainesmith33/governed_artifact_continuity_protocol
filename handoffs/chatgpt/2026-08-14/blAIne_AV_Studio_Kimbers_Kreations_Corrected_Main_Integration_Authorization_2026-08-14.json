@@ -1,0 +1,201 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed integration instruction",
+  "operation_id": "blaine-av-studio-kimbers-kreations-corrected-main-integration-20260814",
+  "created_at": "2026-08-14T22:06:51.658Z",
+  "supersession": {
+    "prior_operation_id": "blaine-av-studio-kimbers-kreations-visual-development-main-integration-20260814",
+    "prior_handoff_commit": "574e107e77570b51173ff46381698999b5f1ab56",
+    "prior_result_commit": "1245a954cadf465ac93aa3eb136ee200fceb5a54",
+    "prior_result_path": "handoffs/codex/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Visual_Development_Main_Integration_Result_2026-08-14.json",
+    "prior_status": "BLOCKED",
+    "instruction": "The prior attempt correctly stopped and must not be resumed under its old source-head authorization. This corrected authorization is the sole authority for the next integration attempt."
+  },
+  "owner_authorization": {
+    "source": "Blaine explicitly authorized the bounded metadata/whitespace correction and renewed GACP main-integration handoff in ChatGPT on 2026-08-14 after receiving an evidence-based blocker summary.",
+    "authorized_correction": [
+      "Replace the six incorrect concept-manifest SHA-256 values with hashes independently recomputed from the committed PNG bytes.",
+      "Replace the two approved-image hash references in NEXT-CHAT-HANDOFF.md.",
+      "Remove the four trailing-space violations from lines 3 through 6 of NEXT-CHAT-HANDOFF.md.",
+      "Do not modify, replace, or re-encode any PNG."
+    ],
+    "integration_direction": "After validating the corrected exact source head, fast-forward all seven Kimbers Kreations visual-development commits into target main and publish a durable GACP result."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "required_bootstrap": [
+    "Verify target and GACP repository identities, remotes, current branches, upstreams, cleanliness, and freshly fetched remote state.",
+    "Read both repositories' complete AGENTS.md files and GACP_File_First_Governed_Handoff_Workflow.md.",
+    "Read this handoff, the prior BLOCKED result at commit 1245a954cadf465ac93aa3eb136ee200fceb5a54, and the target continuity documents completely.",
+    "Stop before changing refs if the exact corrected source head, main baseline, correction scope, assets, or local preservation state cannot be verified."
+  ],
+  "authoritative_target_state": {
+    "expected_main_commit": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+    "source_branch": "agent/kimbers-kreations-visual-development",
+    "expected_source_commit": "4a54142d5762f75df22a31f00682007f101321ad",
+    "relationship": {
+      "required_status": "ahead",
+      "ahead_by": 7,
+      "behind_by": 0,
+      "merge_base": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+      "merge_mode": "fast-forward-only"
+    },
+    "original_pre_correction_source": "fbb8e98e0282281a76b57f42baf65f439425cde0",
+    "correction_commits": [
+      {
+        "sha": "3df400553c9b65dff21d4d9e6c2720ae972ed167",
+        "subject": "Correct Kimbers Kreations asset hashes"
+      },
+      {
+        "sha": "4a54142d5762f75df22a31f00682007f101321ad",
+        "subject": "Correct Kimbers Kreations handoff integrity metadata"
+      }
+    ],
+    "correction_range_scope": [
+      "design/kimbers-kreations/concept-manifest.json",
+      "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md"
+    ],
+    "complete_integration_changed_file_count": 13,
+    "complete_integration_path_prefix": "design/kimbers-kreations/"
+  },
+  "corrected_asset_evidence": {
+    "dimensions": "1672x941 for every concept and approved PNG",
+    "concept_assets": [
+      {
+        "path": "design/kimbers-kreations/concepts/01-bright-clouds-black-thick.png",
+        "bytes": 786445,
+        "sha256": "e2559e61443920393c39e1058eff86e00a245fc6fe1b49add0a08bfd6d4b8997",
+        "git_blob": "9aa05cfcdc3ca93c6e84178077a4482032487bc5"
+      },
+      {
+        "path": "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+        "bytes": 786444,
+        "sha256": "93af84943b502bd3e84334bb006b9b928c5cca81cae8bcc8dedcb9f403d53444",
+        "git_blob": "ed97042a80274bca282d75469716b1b0995627c5"
+      },
+      {
+        "path": "design/kimbers-kreations/concepts/03-bright-clouds-blue-fill-purple-outline.png",
+        "bytes": 786445,
+        "sha256": "b085e4197140e1fd47edafbc7910408f8e735aeca6debf07969197d828065d5c",
+        "git_blob": "404d32eb9cab0707ec4a6dc143b4be0a1ea5f465"
+      },
+      {
+        "path": "design/kimbers-kreations/concepts/04-bright-clouds-purple-fill-blue-outline.png",
+        "bytes": 786444,
+        "sha256": "83fbb2e1a7b895593389cdda2f9c4649d69194db435954b80fd6296f672587db",
+        "git_blob": "96d5481a5b5c9ca32241d23a671c1ba6b3cf3e32"
+      },
+      {
+        "path": "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+        "bytes": 786445,
+        "sha256": "8d6083443a9b1ab48aaaa5d7088096130ed2d403ea5b872b05ad9c7e405c21a1",
+        "git_blob": "7b153392b249e8d8467fed37e166b81e1350655a"
+      },
+      {
+        "path": "design/kimbers-kreations/concepts/06-lightning-thick-ice-blue.png",
+        "bytes": 786444,
+        "sha256": "ae02117d308afeff20ef9467ae560b142d3534111ec8a2c0df09db2ccc6201cb",
+        "git_blob": "2362f4102172fc105bc492ada526980bfb782cb8"
+      }
+    ],
+    "approved_identity": [
+      {
+        "approved_path": "design/kimbers-kreations/approved/white-cloud-version.png",
+        "source_path": "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+        "git_blob": "ed97042a80274bca282d75469716b1b0995627c5",
+        "sha256": "93af84943b502bd3e84334bb006b9b928c5cca81cae8bcc8dedcb9f403d53444",
+        "required_byte_identical": true
+      },
+      {
+        "approved_path": "design/kimbers-kreations/approved/lightning-version.png",
+        "source_path": "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+        "git_blob": "7b153392b249e8d8467fed37e166b81e1350655a",
+        "sha256": "8d6083443a9b1ab48aaaa5d7088096130ed2d403ea5b872b05ad9c7e405c21a1",
+        "required_byte_identical": true
+      }
+    ],
+    "png_change_between_pre_correction_and_corrected_head": "forbidden; expected none"
+  },
+  "local_state_exception": {
+    "allowed_untracked_path": "design/kimbers-kreations/archive/visual-development-chat-2026-08-14.md",
+    "expected_baseline": {
+      "bytes": 4850,
+      "words": 670,
+      "lines": 148,
+      "sha256": "fa86707423cca2c05cbf067c9427cdfad43f49baedb7c53a32c471b80c7f60d3"
+    },
+    "treatment": [
+      "Preserve byte-for-byte and keep untracked.",
+      "Do not inspect contents, stage, commit, publish, move, rename, rewrite, or delete.",
+      "Verify no incoming tracked path collision.",
+      "Do not let this explicitly allowed untracked fragment block an otherwise valid fast-forward."
+    ]
+  },
+  "validation_requirements": [
+    "Fetch both repositories and verify origin/main remains exactly c2ed613d380c049af53b6baaac98dfa2a9daad90 and origin/agent/kimbers-kreations-visual-development is exactly 4a54142d5762f75df22a31f00682007f101321ad.",
+    "Prove the corrected source is an exact seven-commit fast-forward from expected main with zero commits behind.",
+    "Prove the correction range fbb8e98e0282281a76b57f42baf65f439425cde0..4a54142d5762f75df22a31f00682007f101321ad changes only the two authorized text files and no PNG blob.",
+    "Run git diff --check for expected main..corrected source and require PASS.",
+    "Parse concept-manifest.json and verify all six recorded hashes against independently recomputed PNG SHA-256 values and all dimensions as 1672x941.",
+    "Prove both approved images are byte-identical to their named approved source concepts.",
+    "Verify NEXT-CHAT-HANDOFF.md contains the corrected White Cloud and Lightning hashes and no trailing whitespace.",
+    "Verify the complete integration range contains exactly the same 13 authorized Kimbers Kreations paths recorded by the prior result, with no code, raw transcript, hidden agent state, build output, or unrelated path.",
+    "Repeat the prior documentation-consistency and targeted secret/sensitive-path checks.",
+    "Verify the allowed untracked partial transcript still matches its baseline and remains protected.",
+    "After publication, verify local source branch, local main, origin/source, and origin/main all resolve to 4a54142d5762f75df22a31f00682007f101321ad; the partial transcript remains untracked and unchanged; no unauthorized tracked state remains."
+  ],
+  "authorized_execution": [
+    "Read-only inspection, hashing, parsing, comparison, and validation.",
+    "Normal fetch of target and GACP repositories.",
+    "Fast-forward-only update of the local source branch to the authorized remote source head when required.",
+    "Fast-forward-only update of local target main from c2ed613d380c049af53b6baaac98dfa2a9daad90 to 4a54142d5762f75df22a31f00682007f101321ad after all validation passes.",
+    "Normal push of target main to origin/main.",
+    "Creation and normal push of the named durable GACP result branch and result artifact."
+  ],
+  "publication_authorization": {
+    "target_local_source_fast_forward": true,
+    "target_main_fast_forward_and_normal_push": true,
+    "preserve_target_source_branch": true,
+    "gacp_result_branch_create_commit_and_normal_push": true,
+    "force_push": false,
+    "rebase": false,
+    "squash": false,
+    "amend": false,
+    "history_rewrite": false,
+    "branch_delete": false,
+    "png_modification": false,
+    "raw_transcript_publication": false,
+    "implementation_or_visual_change": false
+  },
+  "stop_conditions": [
+    "Either fetched target ref differs from its exact authorized commit.",
+    "The relationship is not an exact seven-commit fast-forward with zero commits behind.",
+    "The correction range changes anything beyond the two authorized text files or modifies any PNG blob.",
+    "Any SHA-256, dimension, approved/source identity, JSON parse, diff-check, documentation consistency, path-scope, or safety validation fails.",
+    "The transcript fragment differs from its recorded baseline or would be endangered.",
+    "Any unexpected tracked/staged state or untracked path other than the explicitly allowed transcript exists.",
+    "Integration or publication requires conflict resolution, rebase, force, history rewriting, deletion, visual changes, code changes, or scope expansion."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-kimbers-kreations-corrected-main-integration-result-20260814",
+    "path": "handoffs/codex/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Corrected_Main_Integration_Result_2026-08-14.json",
+    "required_contents": [
+      "Prior BLOCKED result acknowledgment and verification of the authorized correction commits.",
+      "Exact repository refs, ancestry, changed-file scope, diff-check, manifest, image, approved-identity, documentation, safety, and transcript-preservation evidence.",
+      "Local source/main fast-forward outcomes, target main push outcome, final local/remote commit identities, and worktree state.",
+      "Blockers, exceptions, and next gate."
+    ]
+  },
+  "exclusions": [
+    "No new image, font, keyframe, animation, code, renderer, MP4, wallpaper, or product work.",
+    "No image modification, replacement, re-encoding, deletion, or renaming.",
+    "No substantive rewriting of approvals, storyboard, or visual direction.",
+    "No publication of private chat or the incomplete transcript.",
+    "No generated media, build output, .agents, .codex, credentials, or machine-local state committed.",
+    "No branch deletion, force push, rebase, squash, amend, or history rewrite."
+  ],
+  "next_gate": "ChatGPT retrieves and independently reviews the corrected durable result. On PASS, Blaine receives a concise confirmation that main is synchronized and the next chat may begin Storyboard Frame 1 from a new governed branch."
+}
