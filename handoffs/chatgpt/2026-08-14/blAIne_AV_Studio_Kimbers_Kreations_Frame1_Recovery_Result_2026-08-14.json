@@ -1,0 +1,82 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-kimbers-kreations-frame1-recovery-20260814",
+  "created_at": "2026-08-14T23:30:00Z",
+  "status": "PASS_PENDING_FRAME1_OWNER_REVIEW",
+  "governing_handoff": {
+    "repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "commit": "4ccb75ff73b202f838aafd6c8263d7489d189110",
+    "path": "handoffs/chatgpt/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Frame1_Recovery_Authorization_2026-08-14.json"
+  },
+  "target": {
+    "repository": "blainesmith33/blAIne_av_studio",
+    "branch": "agent/kimbers-kreations-storyboard-frame-1-20260814",
+    "baseline_main": "4a54142d5762f75df22a31f00682007f101321ad",
+    "recovery_commit": "4edd45718f6e6d0e0397c86d0c841aadd1378b0f",
+    "main_unchanged": true,
+    "force_push": false,
+    "merge_to_main": false
+  },
+  "recovered_assets": [
+    {
+      "paths": [
+        "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+        "design/kimbers-kreations/approved/white-cloud-version.png"
+      ],
+      "sha256": "3bf6d3a4e3c902c8e01ff0c436ce0208b1dada1d8306281fce393bd0a0b47a25",
+      "git_blob": "5ebde2d4e165c329dd86a99c6c85693c5511b25b",
+      "bytes": 1892827,
+      "dimensions": "1672x941",
+      "decode": "PASS",
+      "byte_identical_copies": true
+    },
+    {
+      "paths": [
+        "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+        "design/kimbers-kreations/approved/lightning-version.png"
+      ],
+      "sha256": "8571c3a3f44ea040fb284d719a168a8fcb3169f201ad9d188446754e0c047c3a",
+      "git_blob": "e1669ac59e1adb8d7492f661af87b2cf377da765",
+      "bytes": 2164478,
+      "dimensions": "1672x941",
+      "decode": "PASS",
+      "byte_identical_copies": true
+    }
+  ],
+  "changed_files": [
+    "design/kimbers-kreations/DECISIONS.md",
+    "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md",
+    "design/kimbers-kreations/README.md",
+    "design/kimbers-kreations/approved/lightning-version.png",
+    "design/kimbers-kreations/approved/white-cloud-version.png",
+    "design/kimbers-kreations/concept-manifest.json",
+    "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+    "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png"
+  ],
+  "decision_recorded": "Final thin ice-blue lettering must feel supercharged through tiny crawling electrical micro-arcs that remain subtle at normal viewing distance and become apparent on closer inspection.",
+  "frame_1_candidate": {
+    "sha256": "228077d9d7044ae9abce8839a76c34e7aecbc2377faf3f77c2df107a47b6bb17",
+    "dimensions": "1672x941",
+    "format": "PNG",
+    "status": "candidate-awaiting-owner-review",
+    "repository_committed": false,
+    "composition": "Four separated asymmetrical perimeter cloud banks, broad central future-wordmark corridor, early opposing rotational drift, no lettering, no lightning.",
+    "motion_intent": "Slow inward drift and internal billowing; early clockwise tendency on the left and counter-clockwise tendency on the right; later frames tighten these banks into the approved final curls."
+  },
+  "validation": {
+    "target_main_unchanged": "PASS",
+    "target_branch_from_authoritative_main": "PASS",
+    "changed_path_scope": "PASS",
+    "recovered_sha256": "PASS",
+    "recovered_git_blob_identity": "PASS",
+    "recovered_dimensions": "PASS",
+    "recovered_decode": "PASS",
+    "manifest_json_parse": "PASS",
+    "approved_source_copy_identity": "PASS",
+    "no_frame_2": "PASS",
+    "no_animation_implementation": "PASS"
+  },
+  "blockers": [],
+  "next_gate": "Blaine and Kimberly review Storyboard Frame 1. If approved, commit the candidate with stable storyboard naming and candidate/approved metadata; do not advance to Frame 2 without explicit instruction."
+}
