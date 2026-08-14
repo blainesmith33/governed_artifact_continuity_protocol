@@ -1,0 +1,133 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-kimbers-kreations-storyboard-frame-01-approval-20260814",
+  "created_at": "2026-08-14T16:22:49-07:00",
+  "status": "PASS",
+  "governing_handoff": {
+    "repository": "blainesmith33/blAIne_av_studio",
+    "commit": "4a54142d5762f75df22a31f00682007f101321ad",
+    "path": "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md",
+    "authorized_scope": "Create and seek approval for only Storyboard Frame 1 on a new governed branch; do not begin Frame 2 or animation implementation."
+  },
+  "prior_gacp_result": {
+    "repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "commit": "f0013ba984d8926258f3b71b1f0a788a72fc7a0c",
+    "path": "handoffs/codex/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Corrected_Main_Integration_Result_2026-08-14.json",
+    "status": "PASS",
+    "independently_retrieved_and_read": true
+  },
+  "owner_decisions": [
+    {
+      "date": "2026-08-14",
+      "decision": "Approve the presented opening cloud field as Storyboard Frame 1."
+    },
+    {
+      "date": "2026-08-14",
+      "decision": "Preserve both presented files; the second, full-frame image is the approved version and the first remains a preserved alternate."
+    },
+    {
+      "date": "2026-08-14",
+      "decision": "Approved storyboard frames are visual baselines for Codex to build the complete procedural particle generator, not pixel-exact frame requirements."
+    }
+  ],
+  "repositories": {
+    "target": {
+      "name": "blainesmith33/blAIne_av_studio",
+      "authoritative_main_commit": "4a54142d5762f75df22a31f00682007f101321ad",
+      "working_branch": "agent/kimbers-kreations-storyboard-frame-1-20260814",
+      "recovery_commit": "4edd45718f6e6d0e0397c86d0c841aadd1378b0f",
+      "approval_commit": "ee3f94d2c3062edc0a9c184a284c018bff623dce",
+      "clarification_commit": "231fed9b580a8a67d0141b750c5afd1933c80292",
+      "final_branch_head": "231fed9b580a8a67d0141b750c5afd1933c80292",
+      "main_modified": false,
+      "branch_merged": false
+    },
+    "gacp": {
+      "name": "blainesmith33/governed_artifact_continuity_protocol",
+      "base_commit": "7011700af02d52b30193d9b73dc57bb4b755be0d",
+      "result_branch": "gacp/blaine-av-studio-kimbers-kreations-frame-01-approval-result-20260814",
+      "result_path": "handoffs/codex/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Storyboard_Frame_01_Approval_Result_2026-08-14.json"
+    }
+  },
+  "assets": {
+    "approved": {
+      "path": "design/kimbers-kreations/storyboard/01-opening-cloud-field-approved.png",
+      "source_selection": "second image",
+      "status": "approved-visual-baseline",
+      "approval_scope": "Visual intent, composition role, continuity, and safety constraints for the procedural generator; not exact frozen pixels.",
+      "dimensions": "1672x941",
+      "color_type": "RGB",
+      "bytes": 1900813,
+      "sha256": "228077d9d7044ae9abce8839a76c34e7aecbc2377faf3f77c2df107a47b6bb17",
+      "git_blob": "e18bf85e4d54cefb558f5b8e96d906e020779733",
+      "decode_validation": "PASS"
+    },
+    "preserved_alternate": {
+      "path": "design/kimbers-kreations/storyboard/01-opening-cloud-field-alternate.png",
+      "source_selection": "first image",
+      "status": "preserved-alternate-not-approved",
+      "dimensions": "720x405",
+      "color_type": "RGBA",
+      "bytes": 284800,
+      "sha256": "aa8b52210edb8519150bf3191a9ed64bdecb1d9995b85261d960ede04138fa4b",
+      "git_blob": "852be8f44879a2fab06f8da6fbbb57bf60413b48",
+      "decode_validation": "PASS"
+    }
+  },
+  "implemented": [
+    "Recovered and decode-validated the pre-existing approved White Cloud and Lightning image paths on the governed working branch.",
+    "Recorded the supercharged micro-arc requirement for the final electrical lettering.",
+    "Preserved both presented Frame 1 files without regenerating or visually altering them.",
+    "Marked only the second, full-frame image as the approved Frame 1 visual baseline.",
+    "Recorded that storyboard approval does not require pixel-exact reproduction by the complete procedural particle generator.",
+    "Advanced only the governed Frame 1 working branch; main was not changed and Frame 2 was not started."
+  ],
+  "changed_files": [
+    "design/kimbers-kreations/DECISIONS.md",
+    "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md",
+    "design/kimbers-kreations/README.md",
+    "design/kimbers-kreations/STORYBOARD.md",
+    "design/kimbers-kreations/approved/lightning-version.png",
+    "design/kimbers-kreations/approved/white-cloud-version.png",
+    "design/kimbers-kreations/concept-manifest.json",
+    "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+    "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+    "design/kimbers-kreations/storyboard/01-opening-cloud-field-approved.png",
+    "design/kimbers-kreations/storyboard/01-opening-cloud-field-alternate.png"
+  ],
+  "validation": {
+    "required_authoritative_materials_read": "PASS",
+    "approved_end_state_images_inspected_at_native_resolution": "PASS",
+    "prior_gacp_pass_retrieved_and_reviewed": "PASS",
+    "frame_01_files_decode": "PASS",
+    "exact_local_sha256": "PASS",
+    "exact_local_to_remote_git_blob_identity": "PASS",
+    "remote_blob_sizes": "PASS",
+    "manifest_json_parse": "PASS",
+    "approved_second_image_only": "PASS",
+    "baseline_not_pixel_exact_scope_recorded": "PASS",
+    "sony_tv_overscan_constraint_recorded": "PASS",
+    "no_frame_02_asset_or_implementation": "PASS",
+    "no_animation_implementation": "PASS",
+    "target_main_unchanged": "PASS",
+    "no_force_push": "PASS"
+  },
+  "exclusions": [
+    "No merge into blAIne_av_studio main.",
+    "No Storyboard Frame 2 generation or approval.",
+    "No animation, renderer, particle-system, or MP4 implementation.",
+    "No pixel-exact requirement for the completed generator's Frame 1 state.",
+    "No raw or incomplete transcript publication."
+  ],
+  "publication": {
+    "target_working_branch_published": true,
+    "target_branch_head": "231fed9b580a8a67d0141b750c5afd1933c80292",
+    "gacp_result_branch": "gacp/blaine-av-studio-kimbers-kreations-frame-01-approval-result-20260814",
+    "gacp_result_path": "handoffs/codex/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Storyboard_Frame_01_Approval_Result_2026-08-14.json",
+    "receipt_publication": "commit-containing-this-receipt"
+  },
+  "blockers": [],
+  "exceptions": [],
+  "next_gate": "Frame 1 is approved as a procedural visual baseline. Do not create Frame 2 until Blaine explicitly authorizes the next storyboard gate; any later merge into main remains separately governed."
+}
