@@ -1,0 +1,254 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "blaine-av-studio-kimbers-kreations-visual-development-main-integration-20260814",
+  "created_at": "2026-08-14T14:55:53-07:00",
+  "status": "BLOCKED",
+  "governing_handoff": {
+    "repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "commit": "574e107e77570b51173ff46381698999b5f1ab56",
+    "path": "handoffs/chatgpt/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Visual_Development_Main_Integration_Authorization_2026-08-14.json",
+    "operation_id_matched": true,
+    "read_from_pinned_commit": true
+  },
+  "repositories": {
+    "target": {
+      "name": "blainesmith33/blAIne_av_studio",
+      "remote": "https://github.com/blainesmith33/blAIne_av_studio.git",
+      "initial_checked_out_branch": "agent/kimbers-kreations-visual-development",
+      "initial_head": "10b448b45beaa4b5b9a44b51dcf0684839504064",
+      "initial_upstream": "origin/agent/kimbers-kreations-visual-development",
+      "initial_upstream_ahead": 0,
+      "initial_upstream_behind_after_fetch": 1,
+      "local_main_before": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+      "origin_main_after_fetch": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+      "origin_source_after_fetch": "fbb8e98e0282281a76b57f42baf65f439425cde0",
+      "tracked_modifications_before": [],
+      "staged_changes_before": [],
+      "unexpected_untracked_paths_before": [],
+      "fresh_fetch": "PASS"
+    },
+    "gacp": {
+      "name": "blainesmith33/governed_artifact_continuity_protocol",
+      "remote": "https://github.com/blainesmith33/governed_artifact_continuity_protocol.git",
+      "initial_checked_out_branch": "gacp/acmp-schema-foundation-reconciliation-handoff-20260810",
+      "initial_head": "cbcd000d09c0ababe984af7cc2ba7c89bbef433d",
+      "initial_upstream": "origin/gacp/acmp-schema-foundation-reconciliation-handoff-20260810",
+      "initial_upstream_ahead": 0,
+      "initial_upstream_behind_after_fetch": 1,
+      "origin_main_after_fetch": "574e107e77570b51173ff46381698999b5f1ab56",
+      "result_branch_base": "574e107e77570b51173ff46381698999b5f1ab56",
+      "result_branch": "gacp/blaine-av-studio-kimbers-kreations-main-integration-result-20260814",
+      "fresh_fetch": "PASS"
+    }
+  },
+  "authorized_source": {
+    "main_commit": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+    "implementation_commit": "fbb8e98e0282281a76b57f42baf65f439425cde0",
+    "merge_base": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+    "main_unique_commits": 0,
+    "source_unique_commits": 5,
+    "source_is_descendant_of_main": true,
+    "required_merge_mode": "fast-forward-only",
+    "relationship_validation": "PASS",
+    "commits": [
+      "681a6bc91ea43b76b80e187c26ae6ce1a1b21f7d",
+      "bad1d921bf26a5ef9d648bf22ff4beab15d00df0",
+      "88b1544d12939128e9fe6e4b743f51e37ae2da2f",
+      "10b448b45beaa4b5b9a44b51dcf0684839504064",
+      "fbb8e98e0282281a76b57f42baf65f439425cde0"
+    ]
+  },
+  "changed_file_scope": {
+    "expected_count": 13,
+    "actual_count": 13,
+    "authorized_prefix_only": true,
+    "all_modes": "100644",
+    "executable_files": [],
+    "changed_files": [
+      "design/kimbers-kreations/DECISIONS.md",
+      "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md",
+      "design/kimbers-kreations/README.md",
+      "design/kimbers-kreations/STORYBOARD.md",
+      "design/kimbers-kreations/approved/lightning-version.png",
+      "design/kimbers-kreations/approved/white-cloud-version.png",
+      "design/kimbers-kreations/concept-manifest.json",
+      "design/kimbers-kreations/concepts/01-bright-clouds-black-thick.png",
+      "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+      "design/kimbers-kreations/concepts/03-bright-clouds-blue-fill-purple-outline.png",
+      "design/kimbers-kreations/concepts/04-bright-clouds-purple-fill-blue-outline.png",
+      "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+      "design/kimbers-kreations/concepts/06-lightning-thick-ice-blue.png"
+    ],
+    "validation": "PASS"
+  },
+  "validation": {
+    "repository_guidance_and_workflow_read_completely": "PASS",
+    "handoff_read_from_authoritative_commit": "PASS",
+    "required_source_documents_read_completely": "PASS",
+    "concept_manifest_json_parse": "PASS",
+    "documentation_consistency": {
+      "white_cloud_version_approved": "PASS",
+      "lightning_version_approved": "PASS",
+      "thick_letter_versions_exploratory": "PASS",
+      "color_outline_versions_exploratory": "PASS",
+      "animation_implementation_not_started": "PASS",
+      "frame_1_is_next": "PASS",
+      "status": "PASS"
+    },
+    "asset_dimensions_and_hashes": {
+      "status": "FAIL",
+      "dimensions_status": "PASS",
+      "manifest_hash_status": "FAIL",
+      "assets": [
+        {
+          "path": "design/kimbers-kreations/concepts/01-bright-clouds-black-thick.png",
+          "dimensions_expected": "1672x941",
+          "dimensions_actual": "1672x941",
+          "sha256_expected": "fdfa7018acde855a46d48050de9fb736b5613dab74c143191d45b2db7ac51637",
+          "sha256_actual": "e2559e61443920393c39e1058eff86e00a245fc6fe1b49add0a08bfd6d4b8997",
+          "status": "FAIL"
+        },
+        {
+          "path": "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+          "dimensions_expected": "1672x941",
+          "dimensions_actual": "1672x941",
+          "sha256_expected": "3bf6d3a4e3c902c8e01ff0c436ce0208b1dada1d8306281fce393bd0a0b47a25",
+          "sha256_actual": "93af84943b502bd3e84334bb006b9b928c5cca81cae8bcc8dedcb9f403d53444",
+          "status": "FAIL"
+        },
+        {
+          "path": "design/kimbers-kreations/concepts/03-bright-clouds-blue-fill-purple-outline.png",
+          "dimensions_expected": "1672x941",
+          "dimensions_actual": "1672x941",
+          "sha256_expected": "4c8dba8d24e3c93b15678403166e3f5b5062e14a7400774be911ef756ffb629f",
+          "sha256_actual": "b085e4197140e1fd47edafbc7910408f8e735aeca6debf07969197d828065d5c",
+          "status": "FAIL"
+        },
+        {
+          "path": "design/kimbers-kreations/concepts/04-bright-clouds-purple-fill-blue-outline.png",
+          "dimensions_expected": "1672x941",
+          "dimensions_actual": "1672x941",
+          "sha256_expected": "35b7c422cc8ea2e1ee12e7a83e5e286e67c59124ba288cf07f959ff698f6aa4b",
+          "sha256_actual": "83fbb2e1a7b895593389cdda2f9c4649d69194db435954b80fd6296f672587db",
+          "status": "FAIL"
+        },
+        {
+          "path": "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+          "dimensions_expected": "1672x941",
+          "dimensions_actual": "1672x941",
+          "sha256_expected": "8571c3a3f44ea040fb284d719a168a8fcb3169f201ad9d188446754e0c047c3a",
+          "sha256_actual": "8d6083443a9b1ab48aaaa5d7088096130ed2d403ea5b872b05ad9c7e405c21a1",
+          "status": "FAIL"
+        },
+        {
+          "path": "design/kimbers-kreations/concepts/06-lightning-thick-ice-blue.png",
+          "dimensions_expected": "1672x941",
+          "dimensions_actual": "1672x941",
+          "sha256_expected": "f8032f1707a26fe86e83cc2095e128d8624cba7afbdeaec3b89e4e8e3b167843",
+          "sha256_actual": "ae02117d308afeff20ef9467ae560b142d3534111ec8a2c0df09db2ccc6201cb",
+          "status": "FAIL"
+        }
+      ],
+      "approved_asset_identity": [
+        {
+          "approved_path": "design/kimbers-kreations/approved/white-cloud-version.png",
+          "source_path": "design/kimbers-kreations/concepts/02-bright-clouds-black-thin.png",
+          "git_blob": "ed97042a80274bca282d75469716b1b0995627c5",
+          "sha256_actual": "93af84943b502bd3e84334bb006b9b928c5cca81cae8bcc8dedcb9f403d53444",
+          "byte_identical": true,
+          "status": "PASS"
+        },
+        {
+          "approved_path": "design/kimbers-kreations/approved/lightning-version.png",
+          "source_path": "design/kimbers-kreations/concepts/05-lightning-thin-ice-blue.png",
+          "git_blob": "7b153392b249e8d8467fed37e166b81e1350655a",
+          "sha256_actual": "8d6083443a9b1ab48aaaa5d7088096130ed2d403ea5b872b05ad9c7e405c21a1",
+          "byte_identical": true,
+          "status": "PASS"
+        }
+      ]
+    },
+    "git_diff_check": {
+      "status": "FAIL",
+      "errors": [
+        "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md:3: trailing whitespace",
+        "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md:4: trailing whitespace",
+        "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md:5: trailing whitespace",
+        "design/kimbers-kreations/NEXT-CHAT-HANDOFF.md:6: trailing whitespace"
+      ],
+      "note": "The whitespace consists of Markdown hard-break spaces, but the authorization required git diff --check to pass and granted no exception."
+    },
+    "safety": {
+      "authorized_path_scope": "PASS",
+      "no_executable_code": "PASS",
+      "no_build_output": "PASS",
+      "no_hidden_agent_state": "PASS",
+      "no_raw_transcript_in_changed_files": "PASS",
+      "no_sensitive_filenames": "PASS",
+      "high_confidence_secret_pattern_scan_of_changed_text": "PASS",
+      "status": "PASS"
+    }
+  },
+  "allowed_untracked_partial_transcript": {
+    "path": "design/kimbers-kreations/archive/visual-development-chat-2026-08-14.md",
+    "classification": "incomplete-local-transcript-fragment",
+    "tracked": false,
+    "staged": false,
+    "bytes": 4850,
+    "words": 670,
+    "lines": 148,
+    "sha256_baseline": "fa86707423cca2c05cbf067c9427cdfad43f49baedb7c53a32c471b80c7f60d3",
+    "incoming_path_collision": false,
+    "contents_inspected_or_published": false,
+    "preservation_status": "PASS"
+  },
+  "blockers": [
+    {
+      "code": "GIT_DIFF_CHECK_FAILED",
+      "summary": "The authorized source range fails git diff --check at four lines in NEXT-CHAT-HANDOFF.md.",
+      "governing_stop_condition": "Any validation failure stops the operation."
+    },
+    {
+      "code": "MANIFEST_ASSET_HASH_MISMATCH",
+      "summary": "All six concept PNG SHA-256 values differ from concept-manifest.json, although every dimension matches and each approved copy is byte-identical to its named source concept.",
+      "governing_stop_condition": "Any manifest hash or asset-integrity validation failure stops the operation."
+    }
+  ],
+  "action_outcomes": {
+    "target_main_fast_forward": "NOT_ATTEMPTED_DUE_TO_STOP_CONDITION",
+    "target_main_push": "NOT_ATTEMPTED_DUE_TO_STOP_CONDITION",
+    "source_branch_modified": false,
+    "target_files_modified": [],
+    "target_files_staged": [],
+    "target_commits_created": [],
+    "force_push": false,
+    "rebase": false,
+    "squash": false,
+    "amend": false,
+    "history_rewrite": false,
+    "branch_delete": false,
+    "raw_transcript_publication": false
+  },
+  "final_target_state": {
+    "local_main": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+    "origin_main": "c2ed613d380c049af53b6baaac98dfa2a9daad90",
+    "authorized_source_head": "fbb8e98e0282281a76b57f42baf65f439425cde0",
+    "main_equals_source": false,
+    "tracked_worktree_changes": [],
+    "staged_changes": [],
+    "untracked_paths": [
+      "design/kimbers-kreations/archive/visual-development-chat-2026-08-14.md"
+    ],
+    "unauthorized_tracked_changes": false
+  },
+  "publication": {
+    "result_branch": "gacp/blaine-av-studio-kimbers-kreations-main-integration-result-20260814",
+    "result_path": "handoffs/codex/2026-08-14/blAIne_AV_Studio_Kimbers_Kreations_Visual_Development_Main_Integration_Result_2026-08-14.json",
+    "result_commit": "containing-commit",
+    "normal_push_authorized": true,
+    "target_main_published": false
+  },
+  "exceptions_accepted": [],
+  "next_gate": "ChatGPT retrieves and independently reviews this BLOCKED result. Blaine must authorize a corrected source commit and a new or revised integration handoff after the manifest hashes and git diff --check failure are resolved; no exception was inferred or accepted."
+}
