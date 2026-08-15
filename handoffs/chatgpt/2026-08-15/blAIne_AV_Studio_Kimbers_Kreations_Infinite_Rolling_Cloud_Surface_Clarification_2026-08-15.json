@@ -1,0 +1,89 @@
+{
+  "protocol": "GACP",
+  "artifact_version": "1.0",
+  "artifact_class": "owner-approved cloud-material clarification",
+  "clarification_id": "blaine-av-studio-kimbers-kreations-infinite-rolling-cloud-surface-clarification-20260815",
+  "created_at": "2026-08-15",
+  "owner_source": "Blaine's explicit visual-direction clarification in ChatGPT on 2026-08-15 while the licensed-handwriting-font catalog operation was running.",
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "relationship_to_other_governed_inputs": {
+    "running_catalog_handoff_commit": "3abecb10b548c66373c494df5775f90e5300e17a",
+    "internal_lightning_clarification_commit": "d4ad3cbef4bc8aae59deaac7774683a66c4aa3d9",
+    "instruction": "Do not interrupt or expand the running font-catalog operation. The next implementation-revision handoff must consume this clarification together with the internal-lightning clarification."
+  },
+  "owner_intent": "The clouds must not read as solid objects, hard shells, water blobs, or shapes sliding through the frame. Their large-scale composition remains anchored, while their visible material behaves like an effectively infinite rolling cloud surface whose billows continuously form, fold, curl, recede, and replace one another.",
+  "approved_behavior": {
+    "anchored_macro_form": [
+      "Preserve the approved Frame 8 cloud-bank placement, open central composition, scale, and recognizable large billows.",
+      "Do not translate, bob, drift, orbit, or ping-pong entire cloud bodies.",
+      "The cloud bank may breathe and micro-deform locally, but it must not relocate or collapse into a different composition."
+    ],
+    "infinite_rolling_material": [
+      "Animate the cloud as a volumetric density field with continuous internal circulation rather than as a solid mesh or opaque blob.",
+      "Billows should appear to roll over, under, into, and out of one another; highlights and shadows should travel through the volume as new folds emerge and old folds dissolve.",
+      "The motion must suggest more cloud material continuing beyond the visible surface, with no perceivable finite skin, rotating texture sheet, conveyor belt, or repeated set of lobes.",
+      "Use layered multi-scale turbulent motion so large folds evolve slowly while smaller wisps and curls change more quickly.",
+      "Surface detail should continuously replenish itself and avoid freezing into a recognizable repeating pattern."
+    ],
+    "soft_boundary": [
+      "The cloud boundary is a soft, evolving density transition, not a visible wall, glass shell, hard outline, or solid collision surface.",
+      "The computational boundary used for lightning intersection may be a density threshold, signed-distance isosurface, alpha contour, or equivalent deterministic representation, but it must remain visually soft and partially transparent.",
+      "The visible lightning arc should appear to enter a gaseous volume at the contact region rather than strike a hard object.",
+      "Small boundary changes caused by rolling density are allowed within the anchored macro envelope."
+    ],
+    "lighting_and_depth": [
+      "Lighting must reveal depth inside the rolling density: foreground folds brighten differently from deeper folds, and shadows should imply internal occlusion rather than solid-surface shading.",
+      "The hidden internal lightning branches defined by the prior clarification illuminate volumetric paths through this density field.",
+      "Internal illumination should diffuse through different density layers, creating irregular depth-dependent lobes rather than a flat surface glow.",
+      "Avoid plastic, glossy, rubbery, watery, or stone-like specular behavior."
+    ],
+    "loop_behavior": [
+      "The website idle loop must preserve continuous forward-evolving rolling motion across its boundary.",
+      "Do not use a visibly reversing ping-pong animation.",
+      "Use temporally periodic deterministic turbulence or an equivalent cyclic field so the state after the last encoded frame continues naturally into the first.",
+      "No cloud feature may jump, stop, reverse abruptly, or expose an obvious repeating tile at the loop boundary."
+    ]
+  },
+  "implementation_guidance": {
+    "acceptable_approaches": [
+      "A stationary macro envelope modulated by layered periodic three-dimensional or four-dimensional noise.",
+      "Domain-warped fractal density, curl-like advection, or another deterministic volumetric method that creates rolling formation and dissolution.",
+      "Depth-aware illumination or ray-marched/approximated volume shading sufficient for the 1080p XPS/Sony-TV target."
+    ],
+    "performance_priority": [
+      "Preserve the convincing rolling-volume appearance and wordmark clarity first.",
+      "Reduce sampling resolution, octave count, or secondary wisp detail before falling back to whole-cloud sprite translation.",
+      "A slower deterministic production render is acceptable; the exported result must not sacrifice the approved visual behavior."
+    ],
+    "nonbinding_note": "These approaches describe acceptable mechanisms, not a mandate to introduce a new dependency or architecture. The implementation agent must use the existing AV Studio foundation where practical and stop for a genuine architecture expansion."
+  },
+  "rejected_behavior": [
+    "Whole blurred blobs floating or sliding as if suspended in water.",
+    "Rigid cloud silhouettes carrying a moving two-dimensional texture.",
+    "A hard shell or obvious surface boundary.",
+    "Solid-object lighting, glossy highlights, or spherical point-light shading.",
+    "Simple lateral oscillation, ping-pong motion, or obvious repeating noise tiles.",
+    "A static surface with only brightness pulsing."
+  ],
+  "acceptance_checks": [
+    "At normal playback speed, the cloud bank stays compositionally anchored while its material visibly rolls and renews.",
+    "Pausing at separated times shows evolved internal folds and wisps, not merely translated copies of the same blobs.",
+    "The edge remains soft and gaseous without a hard outline.",
+    "Lighting and shadows convey multiple density depths.",
+    "Lightning contact appears to enter and illuminate a volume, not strike a solid barrier.",
+    "The idle loop continues in the same apparent direction across the boundary without reversal or a visible reset.",
+    "The result remains recognizably consistent with approved Frame 8 at every stage."
+  ],
+  "current_authority": {
+    "target_modification_authorized": false,
+    "target_commit_or_push_authorized": false,
+    "main_change_or_merge_authorized": false,
+    "running_catalog_scope_expansion_authorized": false,
+    "durable_clarification_publication_authorized": true
+  },
+  "next_use": "After owner font selection, the next Kimbers Kreations implementation-revision handoff must retrieve this clarification and the internal-cloud-lightning clarification and bind both into the cloud renderer, loop validation, and owner-review requirements.",
+  "next_gate": "Complete and review the licensed handwriting-font catalog, then obtain an explicit owner font selection. This clarification does not independently authorize implementation."
+}
