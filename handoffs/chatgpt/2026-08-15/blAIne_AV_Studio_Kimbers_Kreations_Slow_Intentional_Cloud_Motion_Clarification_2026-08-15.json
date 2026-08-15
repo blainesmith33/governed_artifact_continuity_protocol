@@ -1,0 +1,59 @@
+{
+  "protocol": "GACP",
+  "artifact_version": "1.0",
+  "artifact_class": "owner-approved cloud-motion timing clarification",
+  "clarification_id": "blaine-av-studio-kimbers-kreations-slow-intentional-cloud-motion-clarification-20260815",
+  "created_at": "2026-08-15",
+  "owner_source": "Blaine's explicit visual-direction clarification in ChatGPT on 2026-08-15 while the licensed-handwriting-font catalog operation was running.",
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "governing_references": {
+    "licensed_font_catalog_handoff": "3abecb10b548c66373c494df5775f90e5300e17a",
+    "internal_cloud_lightning_clarification": "d4ad3cbef4bc8aae59deaac7774683a66c4aa3d9",
+    "infinite_rolling_cloud_surface_clarification": "764df1d24bb58f8f5f4302daeb78e45e4988270d",
+    "instruction": "Do not interrupt or expand the running font-catalog operation. The next implementation-revision handoff must consume all cloud and lightning clarifications together."
+  },
+  "owner_intent": "The infinite rolling cloud material must evolve slowly and intentionally. Motion should be continuously perceptible over time but restrained, atmospheric, and deliberate rather than busy, turbulent, accelerated, or rapidly boiling.",
+  "approved_timing_behavior": [
+    "Large cloud billows evolve at the slowest rate. Their folds should take several seconds to noticeably roll, deepen, recede, or replace one another.",
+    "Medium curls and surface folds may move somewhat faster than the large billows, but must remain calm and coordinated with the larger flow.",
+    "Fine wisps may change fastest, yet they must not flicker, chatter, vibrate, or create high-frequency visual noise.",
+    "Motion must feel directional and intentional, as though cloud material is steadily circulating through an effectively endless volume.",
+    "Use smooth continuous acceleration and deceleration within the flow; avoid abrupt velocity changes, random jitter, or unrelated movement in every region.",
+    "The slow cloud motion provides an atmospheric baseline so the brief electrical arcs and internal illumination remain visually distinct events.",
+    "Do not speed the cloud material merely to make the loop behavior obvious or to force a complete visible rollover within a short loop."
+  ],
+  "rejected_timing_behavior": [
+    "Rapid boiling or time-lapse storm-cloud motion.",
+    "Busy independent movement across every lobe.",
+    "Constant obvious churning that competes with the lettering or lightning.",
+    "Back-and-forth oscillation, ping-pong reversal, jitter, pulsing, or abrupt direction changes.",
+    "A nearly static cloud with only brightness changes; the rolling material must still be perceptible over several seconds."
+  ],
+  "loop_implications": [
+    "The loop must preserve the slow apparent forward flow across its boundary without a jump, pause, or reversal.",
+    "If a six-second idle loop makes the slow rolling motion visibly repeat or requires unnaturally fast movement, do not accelerate the clouds to preserve six seconds.",
+    "Instead, report the duration conflict and present an evidence-based longer-loop recommendation for owner review. This clarification alone does not authorize changing the established duration.",
+    "Any temporally periodic field must have a period long enough, or motion subtle enough, that the viewer does not perceive a short repeating cycle."
+  ],
+  "acceptance_checks": [
+    "At normal playback speed, the clouds clearly evolve when observed for several seconds but do not draw constant attention through speed.",
+    "Large forms remain compositionally stable while their internal folds change gradually.",
+    "Fine detail contains no flicker or jitter.",
+    "Lightning and its afterglow are temporally distinct against the calmer cloud motion.",
+    "Review at 1x speed, not only frame stepping or accelerated previews.",
+    "A side-by-side temporal comparison confirms real volumetric evolution rather than simple brightness pulsing or whole-cloud translation."
+  ],
+  "current_authority": {
+    "target_modification_authorized": false,
+    "target_commit_or_push_authorized": false,
+    "main_change_or_merge_authorized": false,
+    "running_catalog_scope_expansion_authorized": false,
+    "established_loop_duration_change_authorized": false,
+    "durable_clarification_publication_authorized": true
+  },
+  "next_use": "After owner font selection, the next Kimbers Kreations implementation-revision handoff must bind this slow intentional timing requirement into the rolling-volume renderer, performance tradeoffs, loop validation, and owner-review media.",
+  "next_gate": "Complete and review the licensed handwriting-font catalog, then obtain an explicit owner font selection. This clarification does not independently authorize implementation."
+}
