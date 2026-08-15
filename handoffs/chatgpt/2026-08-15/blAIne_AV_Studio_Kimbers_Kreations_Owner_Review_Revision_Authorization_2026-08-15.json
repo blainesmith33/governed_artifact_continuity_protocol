@@ -1,0 +1,184 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed implementation revision instruction",
+  "operation_id": "blaine-av-studio-kimbers-kreations-owner-review-revision-20260815",
+  "created_at": "2026-08-15",
+  "owner_authorization": {
+    "source": "Blaine's explicit owner review in ChatGPT on 2026-08-15 after inspecting the generated Kimbers Kreations media.",
+    "decision": "REJECT the current uncommitted implementation media for artistic nonconformance and authorize a bounded in-place revision on the existing implementation branch. Do not commit or push target-repository implementation changes until a later explicit owner approval.",
+    "reviewed_defects": [
+      "Allura Regular is the wrong typeface; Allure was not a misspelling.",
+      "The clouds move as whole blurred blobs and visually resemble objects floating in water instead of the approved storm-cloud composition.",
+      "Writing-contact arcs are difficult to recognize as arcs because they are too short and visually heavy.",
+      "The website idle loop has a visible boundary jump despite the prior automated seamless-boundary check.",
+      "Cloud-contact illumination appears as a tiny sphere and disappears too quickly."
+    ]
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "authoritative_target_state": {
+    "implementation_branch": "agent/kimbers-kreations-implementation-20260815",
+    "committed_baseline": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "source_handoff_branch": "agent/kimbers-kreations-final-visual-handoff-20260815",
+    "current_expected_state": "The implementation branch remains at the committed baseline with the just-reviewed implementation, generator changes, validation records, and five media exports uncommitted. Codex must inventory the exact dirty state before modifying it and stop if unrelated changes are present.",
+    "main_treatment": "main must remain untouched and unmerged",
+    "protected_untracked_path": "design/kimbers-kreations/archive/",
+    "protected_untracked_treatment": "Preserve in place; do not inspect contents, stage, commit, publish, move, rename, rewrite, or delete."
+  },
+  "locked_approved_assets": [
+    {
+      "role": "Frame 7 transitional state",
+      "path": "design/kimbers-kreations/storyboard/07-clean-lettering-particle-transition-approved.png",
+      "sha256": "982458d08728cedba23bb4ff506ab2a8d5d7cc8e87a608d7f7cda2b7ccd46cac"
+    },
+    {
+      "role": "Frame 8 authoritative final visual target",
+      "path": "design/kimbers-kreations/storyboard/08-final-billowy-cloud-wordmark-approved.png",
+      "sha256": "61e2bdeca29b76c7fb5ef142094978be1d3b617854260c83894755aa219cf449"
+    }
+  ],
+  "rejected_media_evidence": [
+    {
+      "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-cinematic.mp4",
+      "review_copy_bytes": 3515507,
+      "review_copy_sha256": "5865fe4f042d892c814ee61dd52d84cc3b7c8c0b49e75cb99ec3d342aeccd934"
+    },
+    {
+      "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-intro.mp4",
+      "review_copy_bytes": 2630879,
+      "review_copy_sha256": "bcb38e923fa07beb1e39d7ace9b295459e59850cd2386795cff30cc65fcc6afd"
+    },
+    {
+      "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-intro.webm",
+      "review_copy_bytes": 1100763,
+      "review_copy_sha256": "15eb253d425099a5a14c8300382d8763b1e910d7c43172fec06165edffe4ba8f"
+    },
+    {
+      "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-idle.mp4",
+      "review_copy_bytes": 1374257,
+      "review_copy_sha256": "bd90e33dfd86bbf4cfbf7e8eac72caf0f69741b453472a1513960fd6316b3da8"
+    },
+    {
+      "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-idle.webm",
+      "review_copy_bytes": 333999,
+      "review_copy_sha256": "012d2d174321d1e6b52eaea4f42adb341aa0b22f96541a2fa264ec8110f8481f"
+    }
+  ],
+  "superseding_owner_decisions": {
+    "font": [
+      "Allure is the intended and approved typeface name; it was not a misspelling.",
+      "Allura Regular, SHA-256 9c142b2e515832c0dfc4ff8b8ea18f40314943bf937b72e2b23c4661bac14cc6, is rejected for this deliverable.",
+      "The locally installed Allura font may remain available for unrelated future font work, but it is not an authoritative Kimbers Kreations input.",
+      "Do not commit design/kimbers-kreations/ALLURA-FONT-CORRECTION-2026-08-15.md as an accepted correction. Replace or supersede it with an explicit rejection record.",
+      "Locate and evaluate the actual Allure or Allure Script font. Before implementation use, report its exact filename, internal family name, PostScript name, version, creator/vendor metadata, SHA-256, and license/redistribution scope.",
+      "Render an exact 'Kimbers Kreations' comparison against the approved stills. Do not substitute Allura, Noto Sans, or another script font.",
+      "A candidate font may be downloaded into temporary or noncommitted local storage for metadata inspection and visual proof. If exact identity or lawful intended use cannot be verified, stop at the font gate."
+    ],
+    "cloud_motion": [
+      "The approved Frame 8 cloud positions, silhouettes, scale, open central composition, and detailed storm-cloud appearance are the visual anchor.",
+      "Cloud bodies must stay spatially fixed. No whole-cloud translation, bobbing, drifting, lateral oscillation, or back-and-forth interpolation among blob positions.",
+      "Reject the current blurred rounded masses that resemble blobs floating in water.",
+      "Animate only internal and surface behavior: subtle turbulent texture, rolling highlights and shadows, slow curling detail, and fine wispy edge deformation that does not materially relocate or reshape the cloud bank.",
+      "Every frame must remain recognizably the approved cloud formation rather than a newly generated blob arrangement.",
+      "This decision supersedes prior wording that required whole cloud masses to advance or interpolate."
+    ],
+    "writing_arcs": [
+      "Writing arcs remain anchored only at the live pen-to-letter contact point and extinguish behind it.",
+      "Make the writing arcs approximately twice the current physical length.",
+      "Make them substantially thinner and preserve clear jagged or branching electrical structure so they read unmistakably as arcs.",
+      "Use royal blue and royal purple while preserving legibility and controlled luminance."
+    ],
+    "cloud_contact_illumination": [
+      "The current tiny spherical contact dot and immediate disappearance are rejected.",
+      "When an environmental arc reaches a cloud, spread illumination through a broad irregular portion of the adjacent cloud surface and visible volume instead of producing a small circular orb.",
+      "The illumination must follow cloud contours, reveal nearby folds and wisps, and carry the royal-blue or royal-purple color of the striking arc.",
+      "Use a rapid 1-2 frame attack, approximately 4-6 frames near peak visibility, and a smooth 15-24 frame fading afterglow at 30 FPS, for an overall visible response of approximately 0.6-1.0 seconds.",
+      "The affected region must be several times larger than the rejected dot but remain localized to the struck cloud rather than illuminating the entire bank or screen.",
+      "Multiple strikes may create independently fading illuminated regions.",
+      "This decision supersedes the prior 'tight localized patch at the exact endpoint' wording wherever that wording would require the rejected tiny instantaneous dot."
+    ],
+    "idle_loop": [
+      "Owner visual review overrides the prior automated PASS: the reviewed idle loop has a visible boundary jump.",
+      "Use genuinely cyclic surface-deformation and illumination functions.",
+      "For a six-second 30 FPS loop, encode 180 frames at phases 0 through 179/180. The mathematical next state after frame 179 must be frame 0; do not encode a duplicated terminal frame that creates a pause.",
+      "The frame-179-to-frame-0 transition must be visually consistent with ordinary consecutive-frame motion. Cloud bodies and the completed wordmark must not change position, scale, or silhouette across the boundary.",
+      "The website intro must end on the exact initial visual state of the corrected idle loop."
+    ]
+  },
+  "required_bootstrap": [
+    "Verify target and GACP repository identities, remotes, current branches, upstreams, and freshly fetched state.",
+    "Read both repositories' AGENTS.md files completely.",
+    "Read GACP_File_First_Governed_Handoff_Workflow.md and this handoff completely.",
+    "Read the target Kimbers Kreations implementation handoff, README.md, DECISIONS.md, STORYBOARD.md, concept-manifest.json, and all current uncommitted implementation/result documents completely.",
+    "Verify Frame 7 and Frame 8 hashes and inspect all approved storyboard PNGs at native resolution.",
+    "Hash the local current exports and require exact agreement with the rejected-media evidence above before treating them as the owner-reviewed version; stop and report any mismatch."
+  ],
+  "authorized_execution": [
+    "Read-only inspection, hashing, metadata extraction, comparison, and validation in both repositories.",
+    "Normal fetch of target and GACP repositories.",
+    "Inventory and preserve the current uncommitted implementation state on the existing implementation branch.",
+    "Bounded revision of the existing uncommitted Kimbers Kreations generator, tests, documentation, validation records, and five named exports only as necessary to satisfy this handoff.",
+    "Temporary noncommitted acquisition and inspection of an Allure font candidate.",
+    "Deterministic local builds, tests, rendering, encoding, frame extraction, and visual-validation artifact generation.",
+    "Creation, commit, and normal push of the named durable GACP result branch and result artifact.",
+    "Presentation of revised target media for mandatory owner review without committing or pushing target-repository implementation changes."
+  ],
+  "publication_authorization": {
+    "target_implementation_commit": false,
+    "target_implementation_push": false,
+    "target_main_change_or_merge": false,
+    "target_force_push": false,
+    "target_rebase_or_history_rewrite": false,
+    "target_branch_delete": false,
+    "gacp_result_branch_create_commit_and_normal_push": true,
+    "raw_transcript_or_protected_archive_publication": false
+  },
+  "validation_requirements": [
+    "Confirm the local implementation branch remains based on committed baseline 70085215f54a2968b65302dd19c3cfef8917aaee and main remains unchanged.",
+    "Record the complete pre-revision and post-revision target worktree inventories and prove no unrelated path changed.",
+    "Run all applicable CTest targets and deterministic repeat checks.",
+    "Validate all five revised exports as 1920x1080, 30 FPS, decode-clean, no-audio, and deterministic.",
+    "Require the six-second website idle exports to contain exactly 180 frames and verify cyclic phase continuity at the 179-to-0 boundary.",
+    "Use both numerical boundary evidence and native-resolution visual inspection; a permissive global SSIM or PSNR threshold alone is insufficient.",
+    "Verify the website intro endpoint is visually and state-identical to the website idle start.",
+    "Generate native-resolution review frames or contact sheets that make font identity, stationary cloud composition, surface motion, writing-arc length/thickness, cloud-contact spread, and afterglow decay reviewable.",
+    "Recompute and record SHA-256 and byte counts for all revised review media.",
+    "Run git diff --check and verify all target changes remain uncommitted and unpushed pending owner review."
+  ],
+  "stop_conditions": [
+    "The local current media do not match the five owner-reviewed hashes.",
+    "The implementation branch is not based on the authorized baseline or contains unrelated/unexplained work.",
+    "The exact Allure font identity or intended-use license cannot be established sufficiently for implementation.",
+    "The approved Frame 7 or Frame 8 hash fails.",
+    "Any proposed revision requires replacing or modifying approved storyboard PNGs.",
+    "Stationary approved cloud composition, recognizable arc geometry, broader lingering contact illumination, or true cyclic continuity cannot be achieved within the authorized implementation.",
+    "The protected archive would be inspected, modified, staged, published, moved, renamed, or endangered.",
+    "Any validation fails or target commit/push would occur without a later explicit owner authorization."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-kimbers-kreations-owner-review-revision-result-20260815",
+    "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Owner_Review_Revision_Result_2026-08-15.json",
+    "required_contents": [
+      "Verified repository state, baseline, worktree inventory, protected archive status, and rejected-media hash match.",
+      "Allure candidate identity, metadata, visual-comparison evidence, license findings, and gate result.",
+      "Exact revised-file scope and an explanation of cloud, arc, illumination, and loop changes.",
+      "CTest, determinism, export metadata, cyclic-boundary, intro-to-idle, and visual-inspection evidence.",
+      "Revised media paths, byte counts, and SHA-256 values.",
+      "Confirmation that target changes remain uncommitted and unpushed, main remains untouched, blockers/exceptions, and the next owner gate."
+    ]
+  },
+  "exclusions": [
+    "No acceptance of Allura as the Kimbers Kreations font.",
+    "No substitution of another font.",
+    "No target commit, target push, pull request, main merge, or main modification.",
+    "No modification, replacement, re-encoding, deletion, or renaming of approved storyboard PNGs.",
+    "No whole-cloud drifting or blob interpolation.",
+    "No full-cloud-bank or full-screen lightning flash.",
+    "No unrelated renderer refactor, dependency expansion, product work, cleanup, or repository change.",
+    "No publication of private chat, raw transcript material, protected archive content, credentials, hidden agent state, or machine-local configuration."
+  ],
+  "next_gate": "ChatGPT retrieves and independently reviews the durable GACP result and the owner reviews the revised media. Only a later explicit owner authorization may permit a target-repository commit or push."
+}
