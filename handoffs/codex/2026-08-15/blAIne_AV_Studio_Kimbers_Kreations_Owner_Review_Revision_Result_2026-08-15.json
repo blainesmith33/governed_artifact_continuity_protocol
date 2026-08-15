@@ -1,0 +1,316 @@
+{
+  "protocol": "GACP",
+  "result_version": "1.0",
+  "artifact_class": "governed implementation revision result",
+  "operation_id": "blaine-av-studio-kimbers-kreations-owner-review-revision-20260815",
+  "created_at": "2026-08-15",
+  "status": "BLOCKED_AT_MANDATORY_FONT_GATE",
+  "summary": "Repository, locked-input, protected-archive, and rejected-media gates passed. Target revision stopped before modification because the exact intended Allure font identity and lawful intended-use license could not be established. No target revision, build, render, encode, commit, push, or main change was performed.",
+  "authority": {
+    "gacp_commit": "6d03e6bd85143f19d1fe014dbf2941b745ef4880",
+    "handoff_path": "handoffs/chatgpt/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Owner_Review_Revision_Authorization_2026-08-15.json",
+    "handoff_sha256": "33a750dca4b8194c3dcfa2b69793a409111a1ea781827728d556e6fd53005a50",
+    "operation_id_match": true,
+    "publication_authority": {
+      "target_commit": false,
+      "target_push": false,
+      "target_main_change_or_merge": false,
+      "gacp_result_branch_commit_and_normal_push": true
+    }
+  },
+  "repository_state": {
+    "target": {
+      "repository": "blainesmith33/blAIne_av_studio",
+      "remote": "https://github.com/blainesmith33/blAIne_av_studio.git",
+      "branch": "agent/kimbers-kreations-implementation-20260815",
+      "branch_upstream": null,
+      "head": "70085215f54a2968b65302dd19c3cfef8917aaee",
+      "authorized_baseline": "70085215f54a2968b65302dd19c3cfef8917aaee",
+      "baseline_exact_match": true,
+      "baseline_is_ancestor": true,
+      "index_has_staged_changes": false,
+      "main": "4a54142d5762f75df22a31f00682007f101321ad",
+      "origin_main": "4a54142d5762f75df22a31f00682007f101321ad",
+      "main_unchanged": true,
+      "implementation_remote_ref_present": false,
+      "source_handoff_remote_ref": "70085215f54a2968b65302dd19c3cfef8917aaee"
+    },
+    "gacp": {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "remote": "https://github.com/blainesmith33/governed_artifact_continuity_protocol.git",
+      "fetched_origin_main": "6d03e6bd85143f19d1fe014dbf2941b745ef4880",
+      "result_branch": "gacp/blaine-av-studio-kimbers-kreations-owner-review-revision-result-20260815",
+      "result_base": "6d03e6bd85143f19d1fe014dbf2941b745ef4880"
+    }
+  },
+  "protected_archive": {
+    "path": "design/kimbers-kreations/archive/",
+    "status": "present as a protected untracked directory",
+    "contents_enumerated": false,
+    "contents_inspected": false,
+    "modified": false,
+    "staged": false,
+    "published": false,
+    "moved_or_renamed": false,
+    "treatment": "preserved in place"
+  },
+  "locked_assets": [
+    {
+      "role": "Frame 7 transitional state",
+      "path": "design/kimbers-kreations/storyboard/07-clean-lettering-particle-transition-approved.png",
+      "dimensions": "1672x941",
+      "sha256": "982458d08728cedba23bb4ff506ab2a8d5d7cc8e87a608d7f7cda2b7ccd46cac",
+      "gate": "PASS"
+    },
+    {
+      "role": "Frame 8 authoritative final visual target",
+      "path": "design/kimbers-kreations/storyboard/08-final-billowy-cloud-wordmark-approved.png",
+      "dimensions": "1672x941",
+      "sha256": "61e2bdeca29b76c7fb5ef142094978be1d3b617854260c83894755aa219cf449",
+      "gate": "PASS"
+    }
+  ],
+  "approved_storyboard_inspection": {
+    "method": "Native-resolution visual inspection of each approved storyboard PNG; dimensions and SHA-256 values also verified.",
+    "all_dimensions": "1672x941",
+    "assets": [
+      {
+        "path": "design/kimbers-kreations/storyboard/01-opening-cloud-field-approved.png",
+        "sha256": "228077d9d7044ae9abce8839a76c34e7aecbc2377faf3f77c2df107a47b6bb17"
+      },
+      {
+        "path": "design/kimbers-kreations/storyboard/03-preliminary-cloud-arcs-approved.png",
+        "sha256": "6990adf3ac57ab522db85a488248df2c3c021eb960ccba172f2eba08a54fcc2d"
+      },
+      {
+        "path": "design/kimbers-kreations/storyboard/04-capital-k-live-contact-arcs-approved.png",
+        "sha256": "d96134d9c71c550956a2a7952a80ab400d33173597b33edd99f8ed8466660424"
+      },
+      {
+        "path": "design/kimbers-kreations/storyboard/05-partial-phrase-random-letter-cloud-arcs-approved.png",
+        "sha256": "ca5ccaf7d47312791fc2d1f717b62dfbaddaa89a4c078306df664961bcfcc4c4"
+      },
+      {
+        "path": "design/kimbers-kreations/storyboard/06-completed-calligraphy-localized-letter-cloud-arcs-approved.png",
+        "sha256": "36ee96eeb901678845ecd426b28d2d1d7f5c0afca3f7f0079557d53a43e561bc"
+      },
+      {
+        "path": "design/kimbers-kreations/storyboard/07-clean-lettering-particle-transition-approved.png",
+        "sha256": "982458d08728cedba23bb4ff506ab2a8d5d7cc8e87a608d7f7cda2b7ccd46cac"
+      },
+      {
+        "path": "design/kimbers-kreations/storyboard/08-final-billowy-cloud-wordmark-approved.png",
+        "sha256": "61e2bdeca29b76c7fb5ef142094978be1d3b617854260c83894755aa219cf449"
+      }
+    ],
+    "gate": "PASS"
+  },
+  "rejected_media_gate": {
+    "gate": "PASS",
+    "statement": "All five local review files matched the owner-reviewed byte counts and SHA-256 values exactly before any attempted revision.",
+    "files": [
+      {
+        "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-cinematic.mp4",
+        "bytes": 3515507,
+        "sha256": "5865fe4f042d892c814ee61dd52d84cc3b7c8c0b49e75cb99ec3d342aeccd934"
+      },
+      {
+        "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-intro.mp4",
+        "bytes": 2630879,
+        "sha256": "bcb38e923fa07beb1e39d7ace9b295459e59850cd2386795cff30cc65fcc6afd"
+      },
+      {
+        "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-intro.webm",
+        "bytes": 1100763,
+        "sha256": "15eb253d425099a5a14c8300382d8763b1e910d7c43172fec06165edffe4ba8f"
+      },
+      {
+        "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-idle.mp4",
+        "bytes": 1374257,
+        "sha256": "bd90e33dfd86bbf4cfbf7e8eac72caf0f69741b453472a1513960fd6316b3da8"
+      },
+      {
+        "path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-idle.webm",
+        "bytes": 333999,
+        "sha256": "012d2d174321d1e6b52eaea4f42adb341aa0b22f96541a2fa264ec8110f8481f"
+      }
+    ]
+  },
+  "pre_revision_worktree_inventory": {
+    "tracked_modified": [
+      {
+        "path": ".gitignore",
+        "sha256": "5b292dab6b679beb24404dfdc2f2b574c902ef1d7e618fd7e874e9c04a6ecfa9"
+      },
+      {
+        "path": "CMakeLists.txt",
+        "sha256": "9f534b11d1cef7fcab46e7fc66813a6934355e938cc6a7e7fcf61dde995aaea5"
+      },
+      {
+        "path": "tests/CMakeLists.txt",
+        "sha256": "4f81d9255604cd58189e98e91b549dd44ef2021d15db7444b88fd9ac68374299"
+      }
+    ],
+    "untracked_implementation_files": [
+      {
+        "path": "apps/kimbers-kreations/CMakeLists.txt",
+        "sha256": "fb6fe7d25df388f1257c53b88c6ebcad3097f0bd362d7854ca10da27244d0d31"
+      },
+      {
+        "path": "apps/kimbers-kreations/include/blaine/kimbers/scene.hpp",
+        "sha256": "31be470f42443ecb090641d9851ca22a25473ed954a3af5ab9ae837830ee435d"
+      },
+      {
+        "path": "apps/kimbers-kreations/src/main.cpp",
+        "sha256": "8e6eef65a5e8f241274a835c43dedb58162ece2fad3c6db459ea53f792270969"
+      },
+      {
+        "path": "apps/kimbers-kreations/src/scene.cpp",
+        "sha256": "4adaedf795c474169988f98b009531ac2d8eaacbe9244874623a79f629eb8ead"
+      },
+      {
+        "path": "design/kimbers-kreations/ALLURA-FONT-CORRECTION-2026-08-15.md",
+        "sha256": "de63a3e739740c8488812d621fdd6487b664c6314f1685dbe4ebdb9f56052df8",
+        "authority_note": "Rejected by the superseding owner decision and not eligible for target commit. It remains only in the preserved pre-revision dirty state because the operation stopped before target modification."
+      },
+      {
+        "path": "design/kimbers-kreations/CODEX-IMPLEMENTATION-RESULT-2026-08-15.md",
+        "sha256": "fe9bc8f1fa82b2016beb53339296b7658e691e75c583c26e1c99c2658fb9410f"
+      },
+      {
+        "path": "design/kimbers-kreations/IMPLEMENTATION.md",
+        "sha256": "2cf028722b35e293dff39ccb60e0ec5d3f32563b0a9082ff354241bdebefce52"
+      },
+      {
+        "path": "design/kimbers-kreations/font-assets/Allura-Regular.ttf",
+        "sha256": "9c142b2e515832c0dfc4ff8b8ea18f40314943bf937b72e2b23c4661bac14cc6",
+        "authority_note": "Rejected as a Kimbers Kreations input by the superseding owner decision."
+      },
+      {
+        "path": "design/kimbers-kreations/font-assets/OFL.txt",
+        "sha256": "c8cb4c94a558b6cb82ac5dc981a73a0b8aee35a5c52c8a7832fc0280c289ad49"
+      },
+      {
+        "path": "design/kimbers-kreations/font-assets/manifest.json",
+        "sha256": "5b783b04f83f026418b528f0806278ae3d3ca1aa76e05e32cd1e9223361624fb"
+      },
+      {
+        "path": "tests/kimbers_kreations_tests.cpp",
+        "sha256": "04e6d71483e10f14cbd8cb8332e8fd1323f0754520ccb50f660074f54e8ebd43"
+      },
+      {
+        "path": "tools/kimbers-kreations/export.sh",
+        "sha256": "6f0e0e7b614775eeec76b499852ecf6c262f87ae0056bf272d52e9483e5dbc6b"
+      }
+    ],
+    "protected_untracked_directory": "design/kimbers-kreations/archive/",
+    "unexpected_or_unexplained_paths": [],
+    "gate": "PASS"
+  },
+  "allure_font_gate": {
+    "installed_font_inventory": {
+      "allure_installed": false,
+      "fontconfig_query_for_allure": "Noto Sans Regular fallback; no Allure family match",
+      "allura_installed": true,
+      "allura_inventory": "Fontconfig reports Allura Regular; its already-recorded SHA-256 is 9c142b2e515832c0dfc4ff8b8ea18f40314943bf937b72e2b23c4661bac14cc6.",
+      "allura_treatment": "Not authoritative for Kimbers Kreations; not used as a substitute."
+    },
+    "candidate": {
+      "evaluation_only": true,
+      "repository_added": false,
+      "source_page": "https://www.azfonts.net/fonts/allure-script/regular-183989",
+      "source_download_content_disposition_filename": "allure-script.ttf",
+      "download_media_type": "font/sfnt",
+      "bytes": 61972,
+      "sha256": "e8efde6c21019d931cb51f84689d5e90b78900172cbaf0ba82ecb392d7e226cc",
+      "internal_metadata": {
+        "family": "Allure Script",
+        "full_name": "Allure Script",
+        "subfamily": "Regular",
+        "postscript_name": "AllureScript",
+        "head_font_revision": "1.0",
+        "name_version": "The IMSI MasterFonts Collection, tm 1995, 1996 IMSI (International Microcomputer Software Inc.)",
+        "unique_id": "Macromedia Fontographer 4.1 Allure Script",
+        "os2_vendor_id": "Alts",
+        "copyright": "Digital typeface data Copyright (c)1993,1996 Weatherly Systems, Inc. All Rights Reserved. Redistribution strictly prohibited.",
+        "trademark_or_license_notice": "Digital font data provided under commercial license to by W.S.I. (205-880-2277)",
+        "designer": null
+      }
+    },
+    "visual_comparison": {
+      "text": "Kimbers Kreations",
+      "candidate_render_dimensions": "1920x1080",
+      "candidate_render_sha256": "bdb1ae8f77c2213968feb35c07023752a69dd5be83eca7adf62ceaee48909956",
+      "candidate_render_publication": "Not published because the candidate's license and redistribution rights are unresolved.",
+      "approved_comparison_asset": "design/kimbers-kreations/storyboard/08-final-billowy-cloud-wordmark-approved.png",
+      "approved_comparison_sha256": "61e2bdeca29b76c7fb5ef142094978be1d3b617854260c83894755aa219cf449",
+      "inspection_result": "The candidate is a formal connected script, but it does not reproduce the approved still's visible wordmark geometry. Material differences are visible in both capital K forms, the large lower and entrance swashes, lowercase proportions and joins, and terminal strokes.",
+      "identity_inference": "The visual mismatch does not authorize substitution or prove that this candidate is the owner's exact intended Allure file. Multiple unrelated commercial faces use Allure in their names."
+    },
+    "license_findings": {
+      "download_source_statement": "The third-party download page states personal use only and directs commercial users to the font owner.",
+      "embedded_font_statement": "Commercial license required; redistribution strictly prohibited.",
+      "owner_license_evidence_present": false,
+      "rights_holder_authoritative_download_present": false,
+      "repository_redistribution_permitted": false,
+      "commercial_video_and_website_rendering_rights_verified": false
+    },
+    "gate": "FAIL",
+    "failure_reasons": [
+      "The exact owner-intended Allure file/version cannot be proven from repository or installed-font evidence.",
+      "The only evaluated candidate came from a third-party source and materially differs from the approved still's visible letterforms.",
+      "The candidate contains a restrictive commercial-license notice and an explicit redistribution prohibition.",
+      "No evidence establishes that the owner possesses a license covering the intended cinematic and website deliverables or that the font may be embedded in the repository."
+    ],
+    "mandatory_stop_condition_triggered": "The exact Allure font identity or intended-use license cannot be established sufficiently for implementation."
+  },
+  "target_revision": {
+    "started": false,
+    "files_revised_by_this_operation": [],
+    "exports_revised_by_this_operation": [],
+    "cloud_motion_revision": "NOT REACHED",
+    "writing_arc_revision": "NOT REACHED",
+    "cloud_contact_illumination_revision": "NOT REACHED",
+    "idle_loop_revision": "NOT REACHED",
+    "reason": "The handoff requires a stop at the failed font gate before implementation use or any bounded target revision."
+  },
+  "validation": {
+    "repository_identity_and_remote": "PASS",
+    "fresh_fetch": "PASS",
+    "baseline_and_main": "PASS",
+    "index_clean": "PASS",
+    "worktree_inventory": "PASS",
+    "locked_frame_hashes": "PASS",
+    "native_storyboard_inspection": "PASS",
+    "rejected_media_identity": "PASS",
+    "git_diff_check_on_preserved_target_state": "PASS",
+    "allure_identity_and_license": "FAIL",
+    "post_revision_ctest": "NOT RUN: no target revision was permitted after the mandatory stop",
+    "post_revision_determinism": "NOT RUN: no target revision was permitted after the mandatory stop",
+    "revised_export_validation": "NOT RUN: no revised exports were created",
+    "cyclic_boundary_validation": "NOT RUN: no corrected 180-frame idle loop was created",
+    "intro_to_idle_validation": "NOT RUN: no revised intro or idle media was created",
+    "post_revision_native_visual_inspection": "NOT RUN: no revised media was created"
+  },
+  "post_operation_target_state": {
+    "worktree_inventory_matches_pre_revision_inventory": true,
+    "all_pre_revision_file_hashes_unchanged": true,
+    "target_files_changed_by_operation": [],
+    "target_media_changed_by_operation": [],
+    "target_index_has_staged_changes": false,
+    "target_commit_created": false,
+    "target_push_performed": false,
+    "target_main_changed": false,
+    "target_main_merged": false,
+    "approved_storyboard_pngs_changed": false,
+    "protected_archive_changed_or_inspected": false
+  },
+  "blockers_and_exceptions": [
+    {
+      "type": "mandatory_stop",
+      "subject": "Allure identity and license",
+      "resolution_required": "Provide a lawfully obtained authoritative Allure font file whose exact identity is owner-confirmed, together with license evidence covering the intended static video and website output use and an explicit decision on whether repository redistribution or only local build use is permitted. A new or resumed governed authorization must verify the file hash and license before target revision continues."
+    }
+  ],
+  "next_gate": "Owner/ChatGPT must resolve the exact Allure font identity and intended-use license through a governed artifact. No target implementation revision, revised media review, target commit, or target push is authorized until that blocker is resolved. Main remains separately protected and unchanged."
+}
