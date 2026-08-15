@@ -1,0 +1,83 @@
+{
+  "protocol": "GACP",
+  "artifact_version": "1.0",
+  "artifact_class": "owner-approved visual-behavior clarification",
+  "clarification_id": "blaine-av-studio-kimbers-kreations-cloud-internal-lightning-clarification-20260815",
+  "created_at": "2026-08-15",
+  "owner_source": "Blaine's explicit visual-direction clarification in ChatGPT on 2026-08-15 while the licensed-handwriting-font catalog operation was running.",
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "relationship_to_current_operation": {
+    "running_operation": "blaine-av-studio-kimbers-kreations-licensed-handwriting-font-catalog-20260815",
+    "running_handoff_commit": "3abecb10b548c66373c494df5775f90e5300e17a",
+    "instruction": "Do not interrupt, amend, or expand the running font-catalog operation. This clarification is durable input for the later implementation-revision handoff after the owner selects a font."
+  },
+  "supersession": {
+    "rejected_behavior": [
+      "A small spherical point of light at the exact cloud-contact point.",
+      "An illumination response that disappears immediately.",
+      "A perfectly circular or uniformly radial glow.",
+      "A visible exterior arc simply ending in a point sprite without believable energy propagation into the cloud."
+    ],
+    "prior_clarification_reference": {
+      "handoff_commit": "6d03e6bd85143f19d1fe014dbf2941b745ef4880",
+      "operation_id": "blaine-av-studio-kimbers-kreations-owner-review-revision-20260815",
+      "relationship": "This artifact refines and makes mechanically explicit that handoff's broader, longer-lived, irregular cloud-contact illumination requirement."
+    }
+  },
+  "approved_behavior": {
+    "cloud_boundary": [
+      "Each stationary cloud formation must have a known renderable boundary derived from the same cloud density field, alpha mask, signed-distance representation, or equivalent deterministic geometry used to render the cloud.",
+      "The visible exterior letter-to-cloud arc must intersect the first valid point on that boundary rather than terminating at an arbitrary screen-space dot.",
+      "The cloud body and its boundary remain spatially anchored in accordance with the approved stationary-cloud requirement."
+    ],
+    "exterior_arc": [
+      "The visible royal-blue or royal-purple arc travels from completed lettering to the cloud boundary.",
+      "The visible main arc terminates at or just enters the boundary. It must not remain visibly drawn as a full exterior-style bolt through the cloud interior.",
+      "The contact point may flash briefly, but it must not be represented by a persistent or dominant sphere."
+    ],
+    "internal_branching": [
+      "At the boundary intersection, the incoming energy splits into multiple deterministic pseudo-random branches that continue past the boundary into the cloud volume.",
+      "Internal branches should vary per strike in count, direction, length, curvature, depth, and relative strength while remaining reproducible from the fixed export seed.",
+      "The branch network should spread away from the entry point into an irregular fan or tree rather than a symmetric starburst.",
+      "Branches must remain confined to the cloud volume and terminate naturally as their energy dissipates.",
+      "The internal branch lines do not need to be directly visible to the viewer. Their primary visual consequence is the volumetric illumination they produce."
+    ],
+    "volumetric_illumination": [
+      "Illuminate the cloud volume along and around the hidden internal branch network, producing several overlapping irregular regions rather than one circular glow.",
+      "The illumination must reveal a meaningfully wider area of nearby cloud folds, billows, and wisps while remaining localized to the struck portion of the cloud rather than flashing the entire cloud bank or screen.",
+      "The illumination color follows the incoming arc: royal blue for a blue strike and royal purple for a purple strike, with physically plausible brighter energy nearer the entry and branches and softer diffusion farther away.",
+      "The cloud surface should show the internal light diffusing outward through its thickness, similar to real lightning illuminating the interior of a cloud.",
+      "The glow must have spatial variation: different branch lobes may peak and decay slightly differently so the response feels organic instead of uniform."
+    ],
+    "timing_and_randomness": [
+      "Preserve the previously approved overall response of approximately 0.6 to 1.0 seconds at 30 FPS unless visual review requires adjustment.",
+      "Use a rapid onset, a short readable peak, and a smooth afterglow decay rather than immediate disappearance.",
+      "Vary branch topology, illuminated spread, intensity distribution, and decay subtly between strikes.",
+      "All apparent randomness must be deterministic for fixed-step exports and seamless loops.",
+      "Multiple strikes may produce independent internal branch networks and independently fading illumination regions."
+    ]
+  },
+  "technical_acceptance_checks": [
+    "Boundary intersection is derived from cloud geometry/density and is not a hard-coded screen-space point.",
+    "No rejected spherical point-light effect dominates the contact.",
+    "A contact strike illuminates multiple irregular internal lobes distributed along hidden branches.",
+    "The illuminated footprint is visibly wider than the prior dot yet does not illuminate the whole cloud bank.",
+    "The external arc remains readable and the internal branches are not required to be visibly drawn.",
+    "Royal-blue and royal-purple strikes produce corresponding internal cloud color.",
+    "The afterglow remains visible long enough to read and decays smoothly.",
+    "Repeated strikes show deterministic variation rather than identical symmetric patterns.",
+    "The effect respects stationary cloud bodies, cyclic idle-loop continuity, controlled luminance, and approved Frame 8 composition."
+  ],
+  "current_authority": {
+    "target_modification_authorized": false,
+    "target_commit_or_push_authorized": false,
+    "main_change_or_merge_authorized": false,
+    "running_catalog_scope_expansion_authorized": false,
+    "durable_clarification_publication_authorized": true
+  },
+  "next_use": "The next owner-authorized Kimbers Kreations implementation-revision handoff, created after font selection, must retrieve and incorporate this clarification together with the stationary-cloud, longer/thinner writing-arc, font, and seamless-loop requirements.",
+  "next_gate": "Complete the currently running licensed handwriting-font catalog, review the catalog, and obtain an explicit owner font selection. This clarification alone does not authorize implementation."
+}
