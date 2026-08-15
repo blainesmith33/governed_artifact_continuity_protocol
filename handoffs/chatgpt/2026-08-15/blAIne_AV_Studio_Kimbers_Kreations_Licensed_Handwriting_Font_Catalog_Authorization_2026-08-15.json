@@ -1,0 +1,194 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed research and owner-review artifact instruction",
+  "operation_id": "blaine-av-studio-kimbers-kreations-licensed-handwriting-font-catalog-20260815",
+  "created_at": "2026-08-15",
+  "prior_result": {
+    "commit": "f03e9f065f2a1a9cbb7f16be144b8139ffd6014d",
+    "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Owner_Review_Revision_Result_2026-08-15.json",
+    "status": "BLOCKED_AT_MANDATORY_FONT_GATE",
+    "accepted_interpretation": "The stop was correct. The evaluated Weatherly Systems Allure Script candidate is not the authoritative approved geometry, requires commercial licensing, prohibits redistribution, and is not authorized for implementation."
+  },
+  "owner_authorization": {
+    "source": "Blaine's explicit direction in ChatGPT on 2026-08-15 after reviewing the durable font-gate result.",
+    "direction": "Find handwriting/script fonts with verifiable licenses that permit the intended commercial website and rendered-video use, and produce a review document showing every included font rendering the exact phrase 'Kimbers Kreations' so Blaine and Kimberly can choose a replacement.",
+    "decision_boundary": "This operation authorizes research, evaluation-only font downloads, proof rendering, catalog generation, and a durable result. It does not select, approve, install system-wide, commit into the target repository, or implement any replacement font."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol",
+    "primary_font_source": "google/fonts"
+  },
+  "authoritative_target_state": {
+    "branch": "agent/kimbers-kreations-implementation-20260815",
+    "committed_baseline": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "expected_dirty_state_reference": {
+      "result_commit": "f03e9f065f2a1a9cbb7f16be144b8139ffd6014d",
+      "section": "pre_revision_worktree_inventory",
+      "requirement": "All previously inventoried tracked modifications, untracked implementation files, rejected Allura assets/documents, and five rejected media exports must remain byte-identical throughout this research operation."
+    },
+    "main": "4a54142d5762f75df22a31f00682007f101321ad",
+    "main_treatment": "unchanged and unmerged",
+    "protected_archive": "design/kimbers-kreations/archive/",
+    "protected_archive_treatment": "Do not enumerate, inspect, hash contents, modify, stage, publish, move, rename, or delete."
+  },
+  "catalog_scope": {
+    "complete_primary_set": [
+      "Pin an exact commit of the official google/fonts repository.",
+      "Enumerate every font family classified as HANDWRITING in official Google Fonts metadata at that pinned commit.",
+      "Include each family that has official font bytes capable of rendering every character in the exact phrase 'Kimbers Kreations' and whose repository license evidence permits commercial use and the required rendered website/video output.",
+      "Treat one family as one primary catalog entry. Render its official Regular/default Roman style; when no Regular style exists, choose the closest official default style and record the choice.",
+      "Do not silently curate the complete primary set down to a subjective shortlist."
+    ],
+    "additional_candidates": [
+      "Additional free/open or commercially licensable handwriting/script families may be included only in a separately labeled appendix when the actual rights holder or authoritative vendor provides the font and explicit license terms.",
+      "Do not rely on third-party mirror claims, scraped 'free font' labels, or embedded files that prohibit redistribution.",
+      "Do not include the rejected Weatherly Systems Allure Script candidate as an eligible choice. It may appear only in a clearly marked rejected/reference note without embedding or rendering its restricted bytes."
+    ],
+    "interpretation": "For a bounded, reproducible, comprehensive first catalog, 'all handwriting fonts that we can get licenses for' means the complete official Google Fonts HANDWRITING category at one pinned repository snapshot, plus only separately verified authoritative additions. This avoids an unbounded internet-wide claim."
+  },
+  "licensing_gate": {
+    "accepted_evidence": [
+      "The exact license file stored with the official font family in the pinned google/fonts repository.",
+      "An authoritative rights-holder or vendor license page for any separately listed non-Google candidate."
+    ],
+    "required_fields_per_font": [
+      "family name",
+      "rendered style",
+      "internal full name and PostScript name",
+      "version",
+      "source repository/path or authoritative URL",
+      "license identifier",
+      "license evidence path or URL",
+      "commercial website/rendered-video use status",
+      "repository redistribution status",
+      "font-file SHA-256",
+      "font-file byte count"
+    ],
+    "exclusions": [
+      "No font with missing, conflicting, personal-use-only, noncommercial-only, evaluation-only, or redistribution-prohibited evidence may appear as an eligible choice.",
+      "No inference that Google Fonts inclusion alone replaces inspection of the family license file.",
+      "No claim that the catalog is legal advice."
+    ]
+  },
+  "proof_document_requirements": {
+    "output_directory": "design/kimbers-kreations/font-selection/2026-08-15/",
+    "required_files": [
+      {
+        "path": "design/kimbers-kreations/font-selection/2026-08-15/Kimbers_Kreations_Licensed_Handwriting_Font_Catalog_2026-08-15.pdf",
+        "role": "Primary owner-review document"
+      },
+      {
+        "path": "design/kimbers-kreations/font-selection/2026-08-15/font-catalog-manifest.json",
+        "role": "Machine-readable provenance, licensing, metadata, hashes, inclusion, and exclusion record"
+      },
+      {
+        "path": "design/kimbers-kreations/font-selection/2026-08-15/README.md",
+        "role": "Short viewing guide, source snapshot, limitations, and selection instructions"
+      }
+    ],
+    "pdf_layout": [
+      "Use a clear landscape layout suitable for the XPS 13 and a 1080p display.",
+      "Start with a concise explanation of eligibility and licensing, the pinned source snapshot, total included family count, and how to record a selection.",
+      "Provide an alphabetical index.",
+      "Show the exact phrase 'Kimbers Kreations' as a large primary sample for every eligible family.",
+      "Use a consistent dark desaturated midnight-blue sample field with pale ice-blue lettering so the samples resemble the intended project context.",
+      "Use a neutral sans-serif label that cannot be mistaken for the candidate font.",
+      "Label every sample with family, style, license, source identifier, and a short stable catalog ID.",
+      "Keep samples large enough to judge both capital K forms, lowercase joins, swashes, spacing, stroke weight, and terminal forms.",
+      "Do not distort letter geometry. Uniformly scale only as needed to fit the sample box and record any nondefault style/axis settings.",
+      "Use one representative entry per family in the main catalog. A compact appendix may show materially distinct official styles or variable-axis examples when they could change the selection.",
+      "Add a final owner-selection page with blank fields for chosen catalog ID, family, style/axes, and approval notes.",
+      "Do not rank or label a font as selected. An optional clearly labeled similarity shortlist may precede the complete alphabetical catalog, but it must not replace or omit any eligible family."
+    ],
+    "render_text": "Kimbers Kreations",
+    "render_integrity": [
+      "Confirm every PDF sample was rendered with the labeled font file rather than a fallback.",
+      "Reject a sample if any required character falls back to another font.",
+      "Use vector text or sufficiently high-resolution rasterization so thin script strokes remain reviewable.",
+      "Embed fonts in the PDF only when the verified license permits embedding. Otherwise render the sample to a high-resolution image and do not embed or redistribute the font bytes."
+    ]
+  },
+  "font_file_treatment": [
+    "Use a temporary local evaluation cache outside the target repository for downloaded font repositories and files.",
+    "Do not install the complete catalog system-wide.",
+    "Do not copy candidate font files or license files into the target repository during this operation.",
+    "Do not alter or remove the already installed Allura font; it remains available for unrelated future use but is not selected for Kimbers Kreations.",
+    "After the owner chooses a font, a separate governed handoff will authorize exact acquisition, installation, hash locking, repository treatment, and implementation."
+  ],
+  "required_bootstrap": [
+    "Verify target and GACP repository identities, remotes, branches, upstreams, and freshly fetched state.",
+    "Read both repositories' complete AGENTS.md files and GACP_File_First_Governed_Handoff_Workflow.md.",
+    "Read this handoff and the complete prior durable result at f03e9f065f2a1a9cbb7f16be144b8139ffd6014d.",
+    "Verify the target baseline, dirty worktree inventory, rejected media hashes, main identity, and protected archive treatment exactly as recorded by the prior result.",
+    "Stop before research output generation if any existing target byte differs or any unrelated path is present."
+  ],
+  "authorized_execution": [
+    "Read-only inspection, hashing, metadata parsing, license review, and comparison.",
+    "Normal fetch of the target, GACP, and official google/fonts repositories.",
+    "Creation of a temporary evaluation cache outside the target repository.",
+    "Evaluation-only download and rendering of fonts that satisfy the stated authoritative-source gate.",
+    "Creation of only the three required uncommitted target review artifacts under design/kimbers-kreations/font-selection/2026-08-15/.",
+    "PDF rendering and visual inspection, including page rasterization/contact sheets when needed for QA.",
+    "Creation, commit, and normal push of the named durable GACP result branch and result artifact."
+  ],
+  "publication_authorization": {
+    "target_review_artifact_commit": false,
+    "target_review_artifact_push": false,
+    "target_implementation_modification": false,
+    "target_existing_dirty_state_modification": false,
+    "target_main_change_or_merge": false,
+    "target_force_push_rebase_or_history_rewrite": false,
+    "system_wide_font_installation": false,
+    "candidate_font_repository_publication": false,
+    "gacp_result_branch_create_commit_and_normal_push": true
+  },
+  "validation_requirements": [
+    "Record the exact google/fonts source commit and prove every eligible primary entry came from that snapshot.",
+    "Validate the manifest as JSON and require one unique stable catalog ID per included family.",
+    "Record the complete eligible-family count, included-family list, excluded-family list, and exact exclusion reason for each skipped HANDWRITING family.",
+    "Verify every included font file hash and internal metadata.",
+    "Verify each included license against the authoritative source and clearly distinguish rendered-output rights from font-file redistribution/embedding rights.",
+    "Programmatically verify the exact phrase has full glyph coverage and no fallback for every sample.",
+    "Render the PDF twice from the same inputs and require deterministic SHA-256 identity, or document and eliminate nondeterministic PDF metadata before completion.",
+    "Validate PDF readability, page count, dimensions, fonts/images, and absence of corrupt pages.",
+    "Rasterize every PDF page and inspect representative first, middle, last, densest, and appendix pages at native resolution; correct clipping, overlap, illegible labels, missing glyphs, and overly thin samples.",
+    "Recompute SHA-256 and byte counts for the PDF, manifest, and README.",
+    "Verify the operation created only the three authorized target review files, left all prior dirty-state bytes unchanged, left all five rejected exports unchanged, kept the index unstaged, and did not inspect or affect the protected archive.",
+    "Run git diff --check on the new text artifacts."
+  ],
+  "stop_conditions": [
+    "The prior target dirty-state inventory or any rejected-media hash differs.",
+    "The target branch or baseline differs from the authorized state.",
+    "The protected archive would need to be enumerated, inspected, modified, staged, or published.",
+    "The official source snapshot cannot be pinned or its handwriting-family metadata cannot be enumerated reproducibly.",
+    "A font's source, identity, glyph coverage, or license cannot be verified.",
+    "Generating the catalog requires modifying existing implementation, design, test, export, Allura, or media files.",
+    "The PDF would need to embed or redistribute font bytes contrary to the verified license.",
+    "Any required validation fails or any target commit/push would occur."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-kimbers-kreations-licensed-font-catalog-result-20260815",
+    "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Licensed_Handwriting_Font_Catalog_Result_2026-08-15.json",
+    "required_contents": [
+      "Verified repository state and byte-identical preservation of all prior dirty-state files and rejected exports.",
+      "Pinned Google Fonts commit, enumeration method, eligible count, included and excluded family counts, and license summary.",
+      "Exact paths, byte counts, SHA-256 values, page count, and validation evidence for the PDF, manifest, and README.",
+      "Font fallback/glyph coverage, PDF determinism, rendering, page-rasterization, and visual-QA evidence.",
+      "Confirmation that candidate font files remained evaluation-only and outside the target repository, no system-wide installation occurred, target artifacts remain uncommitted/unpushed, main remained unchanged, and the archive remained unenumerated/uninspected.",
+      "Blockers, exceptions, catalog limitations, and the next owner selection gate."
+    ]
+  },
+  "exclusions": [
+    "No selection or approval of a replacement font.",
+    "No claim that Allure has been recovered or licensed.",
+    "No use of Allura as an approved substitute.",
+    "No target implementation, cloud, arc, illumination, loop, test, build, or export revision.",
+    "No modification of existing target files or media.",
+    "No system-wide installation or repository vendoring of the catalog fonts.",
+    "No commit or push in the target repository and no main modification.",
+    "No unverified third-party font mirrors, personal-use-only files, restricted candidates, raw chat, protected archive content, credentials, hidden agent state, or unrelated work."
+  ],
+  "next_gate": "ChatGPT retrieves and independently reviews the durable GACP result. Blaine and Kimberly inspect the generated PDF and identify a preferred catalog ID/family/style. Only a later explicit governed authorization may acquire, install, vendor, or implement the selected font."
+}
