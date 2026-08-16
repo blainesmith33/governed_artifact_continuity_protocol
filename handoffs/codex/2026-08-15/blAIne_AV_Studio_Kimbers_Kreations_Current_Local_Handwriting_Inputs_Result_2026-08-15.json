@@ -1,0 +1,275 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed private-input continuation execution result",
+  "operation_id": "blaine-av-studio-kimbers-kreations-current-local-handwriting-inputs-continuation-20260815",
+  "created_at": "2026-08-15",
+  "status": "COMPLETED_OWNER_REVIEW_ONLY",
+  "authorization": {
+    "commit": "24dd55a4328f5c00a12797dfbb16445ab35a2b0d",
+    "path": "handoffs/chatgpt/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Current_Local_Handwriting_Inputs_Superseding_Authorization_2026-08-15.json",
+    "sha256": "63f4888d95c65bb8c2aa113b735bdfd8660c761ac1dd322ea1a2fea84bbe7eec",
+    "parent": "c5fa74b2c48ebcdbdb22c20d8d174a41dbced466",
+    "superseded_identity_treatment": "The prior ChatGPT-side attachment byte identities remain historical evidence only and were not used as an execution gate. The stable bytes at the two owner-verified canonical local relative locators were bound as authoritative."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "private_input_binding": {
+    "procedure": {
+      "regular_non_symlink_outside_repositories": true,
+      "independent_complete_sequential_reads_per_input": 2,
+      "hash_and_byte_count_agreement": true,
+      "file_state_unchanged_before_between_and_after_reads": true,
+      "immediately_before_final_generation_recheck": "PASS",
+      "after_all_source_dependent_work_recheck": "PASS"
+    },
+    "inputs": [
+      {
+        "role": "Final handwriting reference sheet",
+        "relative_locator": "../kimbers-kreations-private-inputs/2026-08-15_2739.jpg",
+        "bytes": 4935474,
+        "sha256": "d35adcb5456d740f7e9eaf8d56f884482312ca32dda49377d4ebd53360a0761f",
+        "stable_through_operation": true
+      },
+      {
+        "role": "Writing-process and stroke-order reference",
+        "relative_locator": "../kimbers-kreations-private-inputs/2026-08-15_2737.mp4",
+        "bytes": 129507374,
+        "sha256": "ee85e08fe8236f771b8abf3c1c8b7dc33aa120bd0f2973feba20e13119f59a58",
+        "stable_through_operation": true
+      }
+    ]
+  },
+  "semantic_content_gate": {
+    "status": "PASS",
+    "jpeg": {
+      "decode": "PASS",
+      "native_dimensions": [
+        3024,
+        4032
+      ],
+      "non_sensitive_finding": "The sheet contains numerous repeated two-word handwriting samples consistent with the owner-verified exact phrase and is suitable for tracing."
+    },
+    "mp4_visual_stream": {
+      "decode": "PASS",
+      "native_dimensions": [
+        1920,
+        1080
+      ],
+      "representative_private_samples": 13,
+      "samples_with_sustained_motion": 12,
+      "samples_with_warm_moving_foreground_consistent_with_a_hand": 11,
+      "non_sensitive_finding": "The visual stream is consistent with the owner-verified writing-process reference and provides partial stroke-sequence evidence."
+    },
+    "audio": {
+      "connected": false,
+      "listened": false,
+      "extracted": false,
+      "transcribed": false,
+      "classified": false,
+      "preserved": false,
+      "treatment": "Ignored and unprocessed."
+    },
+    "raw_imagery_published": false
+  },
+  "target_repository_preservation": {
+    "branch": "agent/kimbers-kreations-implementation-20260815",
+    "head_before_and_after": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "branch_upstream": null,
+    "main_before_and_after": "4a54142d5762f75df22a31f00682007f101321ad",
+    "origin_main_before_and_after": "4a54142d5762f75df22a31f00682007f101321ad",
+    "index_staged_before_and_after": false,
+    "existing_dirty_files_verified": 23,
+    "existing_dirty_file_hashes": {
+      ".gitignore": "5b292dab6b679beb24404dfdc2f2b574c902ef1d7e618fd7e874e9c04a6ecfa9",
+      "CMakeLists.txt": "9f534b11d1cef7fcab46e7fc66813a6934355e938cc6a7e7fcf61dde995aaea5",
+      "tests/CMakeLists.txt": "4f81d9255604cd58189e98e91b549dd44ef2021d15db7444b88fd9ac68374299",
+      "apps/kimbers-kreations/CMakeLists.txt": "fb6fe7d25df388f1257c53b88c6ebcad3097f0bd362d7854ca10da27244d0d31",
+      "apps/kimbers-kreations/include/blaine/kimbers/scene.hpp": "31be470f42443ecb090641d9851ca22a25473ed954a3af5ab9ae837830ee435d",
+      "apps/kimbers-kreations/src/main.cpp": "8e6eef65a5e8f241274a835c43dedb58162ece2fad3c6db459ea53f792270969",
+      "apps/kimbers-kreations/src/scene.cpp": "4adaedf795c474169988f98b009531ac2d8eaacbe9244874623a79f629eb8ead",
+      "design/kimbers-kreations/ALLURA-FONT-CORRECTION-2026-08-15.md": "de63a3e739740c8488812d621fdd6487b664c6314f1685dbe4ebdb9f56052df8",
+      "design/kimbers-kreations/CODEX-IMPLEMENTATION-RESULT-2026-08-15.md": "fe9bc8f1fa82b2016beb53339296b7658e691e75c583c26e1c99c2658fb9410f",
+      "design/kimbers-kreations/IMPLEMENTATION.md": "2cf028722b35e293dff39ccb60e0ec5d3f32563b0a9082ff354241bdebefce52",
+      "design/kimbers-kreations/font-assets/Allura-Regular.ttf": "9c142b2e515832c0dfc4ff8b8ea18f40314943bf937b72e2b23c4661bac14cc6",
+      "design/kimbers-kreations/font-assets/OFL.txt": "c8cb4c94a558b6cb82ac5dc981a73a0b8aee35a5c52c8a7832fc0280c289ad49",
+      "design/kimbers-kreations/font-assets/manifest.json": "5b783b04f83f026418b528f0806278ae3d3ca1aa76e05e32cd1e9223361624fb",
+      "tests/kimbers_kreations_tests.cpp": "04e6d71483e10f14cbd8cb8332e8fd1323f0754520ccb50f660074f54e8ebd43",
+      "tools/kimbers-kreations/export.sh": "6f0e0e7b614775eeec76b499852ecf6c262f87ae0056bf272d52e9483e5dbc6b",
+      "exports/kimbers-kreations/2026-08-15/kimbers-kreations-cinematic.mp4": "5865fe4f042d892c814ee61dd52d84cc3b7c8c0b49e75cb99ec3d342aeccd934",
+      "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-intro.mp4": "bcb38e923fa07beb1e39d7ace9b295459e59850cd2386795cff30cc65fcc6afd",
+      "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-intro.webm": "15eb253d425099a5a14c8300382d8763b1e910d7c43172fec06165edffe4ba8f",
+      "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-idle.mp4": "bd90e33dfd86bbf4cfbf7e8eac72caf0f69741b453472a1513960fd6316b3da8",
+      "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-idle.webm": "012d2d174321d1e6b52eaea4f42adb341aa0b22f96541a2fa264ec8110f8481f",
+      "design/kimbers-kreations/font-selection/2026-08-15/Kimbers_Kreations_Licensed_Handwriting_Font_Catalog_2026-08-15.pdf": "6da30a53ba29f40055ef60232037e7450306a17b3ac717688674e6f09c9a7487",
+      "design/kimbers-kreations/font-selection/2026-08-15/font-catalog-manifest.json": "cda536901fd9b1fb93bc63d9bac0dd39e49b18c77bbf74fd048516f628d3b21e",
+      "design/kimbers-kreations/font-selection/2026-08-15/README.md": "5978db9d7343863d8bc7e88a72adbe749fd652ca91722c39735fec7290f05ceb"
+    },
+    "implementation_renderer_clouds_arcs_illumination_loop_tests_builds_fonts_exports_media_modified": false,
+    "only_new_target_directory": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/",
+    "protected_archive": {
+      "path": "design/kimbers-kreations/archive/",
+      "present": true,
+      "contents_enumerated_or_inspected": false,
+      "hashed": false,
+      "modified_staged_published_moved_renamed_or_deleted": false
+    },
+    "target_commit_created": false,
+    "target_branch_pushed": false,
+    "target_main_modified_or_merged": false
+  },
+  "candidate_set": {
+    "phrase": "Kimbers Kreations",
+    "status": "OWNER_REVIEW_ONLY",
+    "output_directory": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/",
+    "output_state": {
+      "untracked": true,
+      "uncommitted": true,
+      "unpushed": true
+    },
+    "candidates": [
+      {
+        "candidate_id": "KK-HW-A",
+        "classification": "single-sample tracing",
+        "grounding": "One isolated complete supplied phrase occurrence; no cross-occurrence substitution.",
+        "stroke_count": 223,
+        "stroke_confidence_limitation": "Centerline decomposition and individual stroke directions are inferred where the hand or pencil occluded the source; they are not claimed as directly observed motion for every segment."
+      },
+      {
+        "candidate_id": "KK-HW-B",
+        "classification": "supplied-sample composite",
+        "grounding": "The first and second words were selected from two compatible supplied complete phrase occurrences.",
+        "stroke_count": 169,
+        "stroke_confidence_limitation": "Centerline decomposition and individual stroke directions are inferred where the hand or pencil occluded the source; they are not claimed as directly observed motion for every segment."
+      },
+      {
+        "candidate_id": "KK-HW-C",
+        "classification": "lightly refined derivative",
+        "grounding": "Derived from KK-HW-B using restrained edge smoothing and minor continuity correction.",
+        "stroke_count": 189,
+        "stroke_confidence_limitation": "Centerline decomposition and individual stroke directions are inferred where the hand or pencil occluded the source; they are not claimed as directly observed motion for every segment."
+      }
+    ],
+    "selection": null,
+    "approval": null,
+    "commercial_rights_claim": null
+  },
+  "sanitized_artifacts": [
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/Kimbers_Kreations_Kimberly_Handwriting_Candidate_Review_2026-08-15.pdf",
+      "bytes": 1239745,
+      "sha256": "651dcfb2ebdbe2ed899acff6df1a8bd12d6925ea8d4bd413afc0548b9782085f",
+      "pages": 6,
+      "page_size_points": [960, 540],
+      "native_raster_per_page": [1920, 1080]
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-A.svg",
+      "bytes": 80031,
+      "sha256": "06fbc8458ece783dbb08af28cb785cc0410a67ed8637a086058141aab3161a50",
+      "viewBox": [0, 0, 1600, 480]
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-A.png",
+      "bytes": 16712,
+      "sha256": "ba2264151e7726072f9612d4ed64ca626ad091ace3e72c6aac54feadd2c5e971",
+      "dimensions": [1920, 1080],
+      "mode": "RGBA",
+      "background": "transparent"
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-A-strokes.json",
+      "bytes": 149221,
+      "sha256": "21c70f2d995b304795818eae8d42747d93331e815e88973e569f6f5b4fbcb3ae",
+      "coordinate_system": [1600, 480],
+      "stroke_count": 223
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-B.svg",
+      "bytes": 60013,
+      "sha256": "8a90453325010b2c0a297c306d790133953cca0bfdef91cc7006f7f3c19a3010",
+      "viewBox": [0, 0, 1600, 480]
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-B.png",
+      "bytes": 16604,
+      "sha256": "6f933bc99555904040128af470bd4e01f74a0ebe42b4fee9bea3f4e55bb5372d",
+      "dimensions": [1920, 1080],
+      "mode": "RGBA",
+      "background": "transparent"
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-B-strokes.json",
+      "bytes": 111949,
+      "sha256": "1f989274bf2272942c127c459931a4d6ee7023dac7ada10581b89f8a258a013b",
+      "coordinate_system": [1600, 480],
+      "stroke_count": 169
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-C.svg",
+      "bytes": 60532,
+      "sha256": "77ee8758c868a61f68fc3b94eff9a59324b62a32744a080e06273c8e3bf4f55f",
+      "viewBox": [0, 0, 1600, 480]
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-C.png",
+      "bytes": 16404,
+      "sha256": "9be7ca28a47ac12d610b316a78136e61d965612bf3026032cd478425fbd58107",
+      "dimensions": [1920, 1080],
+      "mode": "RGBA",
+      "background": "transparent"
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/KK-HW-C-strokes.json",
+      "bytes": 125224,
+      "sha256": "4c2b2d25e828c65f9866daf38bbbb33c2bdad6232798de6b078623eb057bc885",
+      "coordinate_system": [1600, 480],
+      "stroke_count": 189
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/candidate-manifest.json",
+      "bytes": 4414,
+      "sha256": "ed50818eb8212b06af40de86ee5158d321357155e38bd6ec76fcb219bdbcb382"
+    },
+    {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/README.md",
+      "bytes": 1602,
+      "sha256": "1db5108f63f11182b8a55ecc2ff380ff8631bf204977485e8068f2b4c0042b5b"
+    }
+  ],
+  "validation": {
+    "complete_expected_file_set_12": "PASS",
+    "deterministic_second_build_byte_for_byte": "PASS",
+    "manifest_hash_and_byte_references": "PASS",
+    "json_schema_and_internal_stroke_consistency": "PASS",
+    "svg_xml_path_only_no_font_raster_script_external_reference_or_metadata": "PASS",
+    "svg_independent_constrained_path_decode_matches_png_alpha_exactly": "PASS",
+    "png_rgba_1920x1080_nonempty_transparent_geometry_no_embedded_metadata": "PASS",
+    "native_resolution_candidate_visual_review_white_and_midnight_blue": "PASS",
+    "pdf_structure_6_pages_960x540_points": "PASS",
+    "pdf_one_1920x1080_jpeg_per_page_no_fonts_javascript_forms_encryption_or_metadata": "PASS",
+    "pdf_ghostscript_decode": "PASS",
+    "pdf_all_6_pages_rasterized_at_144_dpi_and_visually_reviewed": "PASS",
+    "line_endings_json_xml_and_trailing_whitespace": "PASS",
+    "target_git_diff_check": "PASS",
+    "phrase_only_and_no_neighboring_or_unrelated_handwriting_visual_gate": "PASS",
+    "repository_privacy_scan_excluding_unenumerated_protected_archive": "PASS",
+    "temporary_private_workspace_deleted": true,
+    "no_raw_input_or_temporary_raw_derivative_found_under_either_repository": true
+  },
+  "privacy_and_publication": {
+    "raw_input_published_or_placed_in_git": false,
+    "raw_frame_crop_contact_sheet_or_thumbnail_published_or_placed_in_git": false,
+    "unrelated_handwriting_published_or_placed_in_git": false,
+    "hand_background_or_audio_published_or_placed_in_git": false,
+    "absolute_private_path_published": false,
+    "target_artifacts_committed_or_pushed": false,
+    "target_implementation_or_media_modified": false,
+    "target_main_modified": false,
+    "protected_archive_contents_accessed": false,
+    "gacp_result_contains_only_non_sensitive_hashes_metadata_and_validation_evidence": true
+  },
+  "next_owner_gate": "Blaine and Kimberly review the local six-page PDF and three sanitized candidates. Kimberly must explicitly confirm authorship/consent and the intended commercial website/video use before any later governed authorization may publish or implement a selected derivative. No further private-input identity confirmation is required."
+}
