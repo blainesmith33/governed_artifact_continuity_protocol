@@ -1,0 +1,139 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "superseding governed private-input identity and continuation authorization",
+  "operation_id": "blaine-av-studio-kimbers-kreations-current-local-handwriting-inputs-continuation-20260815",
+  "created_at": "2026-08-15",
+  "supersedes": {
+    "authorization_commit": "c0c3d6b473056b9061ecadcf0d52ae4371eea4fb",
+    "authorization_path": "handoffs/chatgpt/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Kimberly_Handwriting_Wordmark_Candidates_Authorization_2026-08-15.json",
+    "blocked_result_commit": "c5fa74b2c48ebcdbdb22c20d8d174a41dbced466",
+    "blocked_result_path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Kimberly_Handwriting_Wordmark_Candidates_Result_2026-08-15.json",
+    "superseded_fields": [
+      "The two SHA-256 values and byte counts derived from the ChatGPT-side attachment copies.",
+      "The rule that treated mismatch against those ChatGPT-side byte identities as a missing-input stop."
+    ],
+    "preserved_fields": "Every other scope, privacy, analysis, candidate, stroke-path, output, validation, publication, exclusion, protected-archive, target-state, and owner-review requirement in the original authorization remains mandatory unless this artifact explicitly refines it."
+  },
+  "owner_authorization": {
+    "source": "Blaine's explicit confirmation in ChatGPT on 2026-08-15 after independent review of the durable blocked result.",
+    "exact_substantive_direction": "Blaine verifies that the two files he placed at the corrected XPS private-input locations are the same intended source materials he uploaded: a video of Kimberly writing 'Kimbers Kreations' and a photograph showing Kimberly's handwritten 'Kimbers Kreations' repeated many times.",
+    "decision": "Treat the two current local files at the exact canonical private locators as the authoritative private inputs, replacing the ChatGPT-side attachment byte identities.",
+    "no_repeat_gate": "Do not ask Blaine to verify again that these are the intended files. The content identity decision is made.",
+    "authority_boundary": "This authorizes binding the present local bytes, performing the originally authorized private analysis, and generating the three local sanitized owner-review candidates. It does not authorize raw-source publication, target commit/push, implementation changes, candidate selection, commercial-rights claims, or main changes."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "canonical_private_inputs": [
+    {
+      "role": "Final handwriting reference sheet",
+      "relative_to_runtime_repository_root": "../kimbers-kreations-private-inputs/2026-08-15_2739.jpg",
+      "owner_verified_semantics": "A photograph of Kimberly's sheet containing many handwritten 'Kimbers Kreations' samples.",
+      "expected_media_type": "decodable JPEG image"
+    },
+    {
+      "role": "Writing-process and stroke-order reference",
+      "relative_to_runtime_repository_root": "../kimbers-kreations-private-inputs/2026-08-15_2737.mp4",
+      "owner_verified_semantics": "A video of Kimberly writing 'Kimbers Kreations'.",
+      "expected_media_type": "decodable MP4 video with a visual stream; any audio stream remains ignored"
+    }
+  ],
+  "authoritative_identity_rule": {
+    "definition": "For this continuation, the authoritative byte identity of each input is the stable regular-file byte sequence present at its exact canonical private locator when the continuation preflight begins.",
+    "rationale": "The prior locked identities came from ChatGPT-side attachment copies and do not match the owner-verified XPS copies. The owner has explicitly identified the present XPS files as the intended sources.",
+    "binding_procedure": [
+      "Resolve only the two canonical relative locators from runtime-repository-root and confirm both resolve outside every Git repository.",
+      "Reject symlinks, directories, devices, sockets, or any non-regular file.",
+      "Before content inspection, record non-sensitive file metadata needed to detect mutation, including byte count and modification state, without publishing an absolute path.",
+      "Compute SHA-256 and byte count through two complete independent sequential reads. Require exact agreement.",
+      "Check the file state before, between, and after both reads; stop if it changes.",
+      "Bind the agreed byte count and SHA-256 as the authoritative private-input identity for the remainder of the operation.",
+      "Immediately before candidate generation and again after all source-dependent work, recompute SHA-256 and byte count and require identity with the bound values.",
+      "The final GACP result may publish only the relative locator, byte count, SHA-256, stability checks, and semantic-gate outcome. It must not publish raw bytes, frames, crops, audio, absolute private paths, or unrelated handwriting."
+    ],
+    "prior_hash_treatment": "The prior expected sizes and hashes remain historical evidence of the ChatGPT attachment copies only. Do not compare the current local inputs against them as an execution gate."
+  },
+  "semantic_content_gate": {
+    "timing": "Run only after stable byte identities have been bound.",
+    "required_checks": [
+      "Decode the JPEG privately and confirm it is the owner-described handwriting sheet with numerous visible 'Kimbers Kreations' samples suitable for tracing.",
+      "Decode representative MP4 frames privately and confirm the video shows Kimberly's hand writing 'Kimbers Kreations' and is suitable for observing at least some stroke sequence.",
+      "Ignore the audio stream completely: do not listen, transcribe, classify, extract, or preserve it.",
+      "If either file fails decoding or materially does not match the owner-verified description, stop with BLOCKED_SEMANTIC_MISMATCH and publish no source imagery."
+    ],
+    "privacy": "Semantic verification occurs only in a private temporary workspace outside Git. No raw screenshot, frame, crop, contact sheet, thumbnail, embedded data, or source-derived reproduction other than the sanitized exact phrase may be published."
+  },
+  "continuation_instruction": {
+    "original_operation": "blaine-av-studio-kimbers-kreations-kimberly-handwriting-wordmark-candidates-20260815",
+    "action": "After the stable identity and semantic gates pass, resume and complete the original candidate-generation operation without requesting another owner input-identity decision.",
+    "required_candidates": [
+      "KK-HW-A faithful single-sample tracing",
+      "KK-HW-B curated Kimberly composite",
+      "KK-HW-C lightly refined wordmark"
+    ],
+    "output_directory": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/",
+    "output_state": "local, untracked, uncommitted, and unpushed",
+    "implementation_treatment": "Do not modify the renderer, clouds, arcs, illumination, loop, tests, builds, fonts, exports, or media. The three previously published visual clarifications remain pending future implementation inputs only."
+  },
+  "required_bootstrap": [
+    "Read both repositories' complete AGENTS.md files and GACP_File_First_Governed_Handoff_Workflow.md.",
+    "Read this superseding authorization completely.",
+    "Read the original authorization at c0c3d6b473056b9061ecadcf0d52ae4371eea4fb completely.",
+    "Read the blocked result at c5fa74b2c48ebcdbdb22c20d8d174a41dbced466 completely.",
+    "Read the prior owner-review result f03e9f065f2a1a9cbb7f16be144b8139ffd6014d, font-catalog result 74c8cb888f7ea98a1812a6956167f507f765fea9, and pending visual clarification commits d4ad3cbef4bc8aae59deaac7774683a66c4aa3d9, 764df1d24bb58f8f5f4302daeb78e45e4988270d, and 6f327bca331cc42bb1077753116b5d8dd8fad882.",
+    "Freshly fetch both repositories and rerun the complete repository-preservation gate before touching private input content."
+  ],
+  "authoritative_target_state": {
+    "branch": "agent/kimbers-kreations-implementation-20260815",
+    "committed_baseline": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "main": "4a54142d5762f75df22a31f00682007f101321ad",
+    "preservation_reference": "c5fa74b2c48ebcdbdb22c20d8d174a41dbced466",
+    "required_treatment": "All existing dirty implementation files, rejected exports, font-catalog review artifacts, Git index state, main, and protected archive must remain exactly as verified by the blocked result.",
+    "protected_archive": "design/kimbers-kreations/archive/",
+    "protected_archive_treatment": "Do not enumerate, inspect, hash contents, modify, stage, publish, move, rename, or delete."
+  },
+  "privacy_and_publication": {
+    "raw_inputs_commit_push_upload_embed": false,
+    "raw_frames_crops_contact_sheets_or_thumbnails": false,
+    "audio_access_or_processing": false,
+    "absolute_private_paths_in_public_result": false,
+    "target_review_artifact_commit_or_push": false,
+    "target_existing_file_modification": false,
+    "target_implementation_or_media_modification": false,
+    "target_main_change_or_merge": false,
+    "target_force_push_rebase_or_history_rewrite": false,
+    "candidate_selection_or_commercial_rights_claim": false,
+    "gacp_hash_only_result_branch_create_commit_and_normal_push": true
+  },
+  "validation_requirements": [
+    "Rerun and pass the complete preservation gate recorded by c5fa74b2c48ebcdbdb22c20d8d174a41dbced466.",
+    "Bind and verify each current private file through the stable repeated-hash procedure before visual inspection.",
+    "Pass the private semantic content gate without publishing source imagery or processing audio.",
+    "Apply every candidate, stroke-path, review-PDF, SVG, PNG, JSON, determinism, structural, native-resolution visual-QA, metadata-stripping, and privacy-leak validation from the original authorization.",
+    "Verify only the authorized untracked candidate-review directory was created and every preexisting target byte and Git state remained unchanged.",
+    "Delete temporary private frames and crops after sanitized outputs validate, then verify no raw input or temporary derivative exists under either repository."
+  ],
+  "stop_conditions": [
+    "Either canonical input is absent, non-regular, changes during binding, produces inconsistent repeated hashes, or changes after binding.",
+    "Either file cannot be decoded or materially fails the owner-verified semantic description.",
+    "Any raw source, frame, crop, contact sheet, thumbnail, audio, absolute private path, or unrelated handwriting would be published or placed in a repository.",
+    "Any preservation, candidate-grounding, deterministic, structural, visual, privacy, or repository-state validation fails.",
+    "Any action would modify existing target work, implementation, media, fonts, exports, Git index, commits, main, or the protected archive."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-kimbers-kreations-current-private-inputs-result-20260815",
+    "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Current_Local_Handwriting_Inputs_Result_2026-08-15.json",
+    "publication": "Create, commit, and normally push this hash-only GACP result branch only.",
+    "required_contents": [
+      "Stable bound byte count and SHA-256 for each relative private locator, repeated-hash and unchanged-through-operation evidence, and semantic-gate PASS/FAIL without raw imagery.",
+      "Complete repository preservation evidence.",
+      "Candidate IDs, classifications, sanitized local output paths, byte counts, SHA-256 values, dimensions/pages, stroke-confidence limitations, deterministic-build evidence, and privacy-leak validation.",
+      "Confirmation that no raw input, frame, crop, contact sheet, thumbnail, audio, or absolute private path was published or placed in Git.",
+      "Confirmation that target outputs remain untracked, uncommitted, and unpushed and implementation/media/main/archive remain unchanged.",
+      "Next owner gate: Blaine and Kimberly review the local PDF and candidates; Kimberly confirms authorship/consent and intended commercial use before any later publication or implementation authorization."
+    ]
+  },
+  "next_gate": "Codex executes this continuation. If it completes, Blaine and Kimberly review the three sanitized candidates. No further input-identity confirmation is required."
+}
