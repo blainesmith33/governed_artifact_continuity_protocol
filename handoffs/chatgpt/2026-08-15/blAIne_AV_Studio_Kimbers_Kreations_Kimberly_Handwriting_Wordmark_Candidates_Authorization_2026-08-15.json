@@ -1,0 +1,230 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed private-input analysis and owner-review candidate-generation instruction",
+  "operation_id": "blaine-av-studio-kimbers-kreations-kimberly-handwriting-wordmark-candidates-20260815",
+  "created_at": "2026-08-15",
+  "owner_authorization": {
+    "source": "Blaine's explicit 'Do it' authorization in ChatGPT on 2026-08-15 after receiving the privacy-preserving workflow summary.",
+    "approved_scope": "Use Kimberly's owner-supplied handwriting sheet and writing video only as private, local, evaluation inputs to create three sanitized 'Kimbers Kreations' wordmark candidates for Blaine and Kimberly to review.",
+    "privacy_boundary": "Raw source bytes remain outside every Git repository and must never be committed, pushed, embedded in a result, uploaded, or exposed. Only later owner-approved sanitized derivatives may enter target Git history.",
+    "authority_limit": "This authorization covers local candidate generation and publication of a hash-only GACP result. It does not select a candidate, grant commercial rights in Kimberly's handwriting, authorize implementation changes, or authorize any target commit or push."
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "authoritative_context": {
+    "target_branch": "agent/kimbers-kreations-implementation-20260815",
+    "target_committed_baseline": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "target_main": "4a54142d5762f75df22a31f00682007f101321ad",
+    "font_catalog_result": {
+      "commit": "74c8cb888f7ea98a1812a6956167f507f765fea9",
+      "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Licensed_Handwriting_Font_Catalog_Result_2026-08-15.json",
+      "treatment": "Preserve its three uncommitted target review artifacts byte-for-byte. This handwriting operation neither selects a catalog font nor removes, commits, or publishes those artifacts."
+    },
+    "owner_review_revision_result": {
+      "commit": "f03e9f065f2a1a9cbb7f16be144b8139ffd6014d",
+      "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Owner_Review_Revision_Result_2026-08-15.json",
+      "treatment": "Use its complete dirty-worktree and rejected-export inventory as a mandatory preservation gate."
+    },
+    "pending_visual_clarifications": [
+      {
+        "commit": "d4ad3cbef4bc8aae59deaac7774683a66c4aa3d9",
+        "path": "handoffs/chatgpt/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Cloud_Internal_Lightning_Clarification_2026-08-15.json"
+      },
+      {
+        "commit": "764df1d24bb58f8f5f4302daeb78e45e4988270d",
+        "path": "handoffs/chatgpt/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Infinite_Rolling_Cloud_Surface_Clarification_2026-08-15.json"
+      },
+      {
+        "commit": "6f327bca331cc42bb1077753116b5d8dd8fad882",
+        "path": "handoffs/chatgpt/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Slow_Intentional_Cloud_Motion_Clarification_2026-08-15.json"
+      }
+    ],
+    "visual_clarification_treatment": "Retrieve and preserve these as pending future implementation inputs only. Do not implement or modify cloud, lightning, arc, illumination, timing, loop, test, build, or export behavior in this operation.",
+    "protected_archive": {
+      "path": "design/kimbers-kreations/archive/",
+      "treatment": "Do not enumerate, inspect, hash contents, modify, stage, publish, move, rename, or delete."
+    }
+  },
+  "private_inputs": {
+    "private_root_rule": "Resolve each locator relative to runtime-repository-root. The resolved files must remain outside the target repository and its .git directory.",
+    "canonical_locators": [
+      {
+        "role": "Final handwriting reference sheet",
+        "upload_name": "2739.jpg",
+        "relative_to_runtime_repository_root": "../kimbers-kreations-private-inputs/2026-08-15/2739.jpg",
+        "bytes": 288045,
+        "sha256": "c1a1035d9e265c0d5f07e5870ebfe66d735d9d41ddf16d074983602df829058b",
+        "media_type": "image/jpeg",
+        "visible_content": "Multiple handwritten 'Kimbers Kreations' samples, capital-K studies, and other handwriting including Kimberly's name."
+      },
+      {
+        "role": "Writing-process and stroke-order reference",
+        "upload_name": "2737.mp4",
+        "relative_to_runtime_repository_root": "../kimbers-kreations-private-inputs/2026-08-15/2737.mp4",
+        "bytes": 129507374,
+        "sha256": "611e808e5fefc0b9f09a5dc241ebbd82b8fc894f3b37e7c2e25f2f27475a0327",
+        "media_type": "video/mp4",
+        "verified_media_summary": {
+          "duration_seconds": "36.714667",
+          "video": "H.264, 1920x1080, 2165 frames, average approximately 58.96 fps",
+          "audio": "AAC stream present"
+        }
+      }
+    ],
+    "availability_gate": [
+      "Check only the two canonical private locators. Do not broadly enumerate Downloads, home directories, attached-device storage, unrelated media, or the protected archive to search for them.",
+      "Require exact byte counts and SHA-256 matches before visual analysis.",
+      "If either file is absent or mismatched, stop without target changes and publish a durable GACP BLOCKED_MISSING_PRIVATE_INPUT result naming only the expected relative locator, byte count, and SHA-256.",
+      "Do not retrieve these bytes from Git, a public URL, ChatGPT, a third-party service, or any unapproved remote source.",
+      "An alternate local path may be accepted only when Blaine explicitly supplies it to the active Codex session and its bytes match exactly; the result must not publish the absolute machine path."
+    ],
+    "privacy_and_data_handling": [
+      "Treat the sheet, handwriting identity, hand imagery, room/background imagery, and video audio as private source material.",
+      "Do not copy the raw files into the target, GACP, temporary Git worktrees, build outputs intended for publication, logs, reports, PDFs, contact sheets, thumbnails, or result artifacts.",
+      "Do not commit, push, upload, attach, base64-encode, quote, or reproduce any raw frame or raw crop.",
+      "Do not listen to, transcribe, classify, summarize, extract, or retain the audio. Audio is irrelevant to this operation; ignore it except to record that an AAC stream exists.",
+      "Temporary visual-analysis frames and crops must stay in a private local temporary directory outside all repositories, use restrictive permissions where supported, and be deleted after validated sanitized derivatives are produced.",
+      "No artifact may reproduce 'Kimberly James', the full sheet, crossed-out writing, isolated signature-like material unrelated to the intended phrase, hands, background, or audio.",
+      "A sanitized derivative may contain only the phrase 'Kimbers Kreations', candidate labels, neutral review annotations, and nonidentifying geometric provenance."
+    ]
+  },
+  "analysis_requirements": [
+    "Inspect the handwriting sheet at native resolution and inspect enough native-resolution video frames to associate visible writing motion with completed phrase samples.",
+    "Correct page perspective and curvature only for measurement/tracing; do not stylize the source before candidate derivation.",
+    "Document consistent handwriting traits relevant to the wordmark, including the capital K construction, baseline/slant, joins, ascenders, descenders, stroke contrast, loops, terminal swashes, spacing, and repeated variation.",
+    "Use the video only to recover observable stroke order, direction, pen lifts, and timing. Where the hand or pencil occludes a stroke, mark the sequence as inferred rather than claiming direct observation.",
+    "Do not substitute a typeface, imitate Weatherly Allure Script, use Allura, or generate a synthetic font approximation.",
+    "Do not invent letterforms that are not grounded in Kimberly's supplied samples. Any composite must identify the source occurrence of every joined component in private local notes, while the public/hash-only result records only nonidentifying candidate lineage categories."
+  ],
+  "candidate_requirements": [
+    {
+      "id": "KK-HW-A",
+      "name": "Faithful single-sample tracing",
+      "definition": "Choose one strongest complete 'Kimbers Kreations' occurrence and trace that single occurrence faithfully. Do not combine letters from different occurrences. Correct only page perspective, scanning noise, accidental gaps caused by capture, and clearly unintended dust or paper artifacts.",
+      "authenticity_rule": "Preserve original spacing, proportions, natural asymmetry, and line character. Any uncertainty must remain visible in private review notes."
+    },
+    {
+      "id": "KK-HW-B",
+      "name": "Curated Kimberly composite",
+      "definition": "Assemble a coherent wordmark only from Kimberly's supplied handwritten phrase and capital-K occurrences, selecting the strongest compatible forms and joins.",
+      "authenticity_rule": "Every visible letterform and flourish must originate from the supplied samples. Normalize joins and spacing only enough to form one coherent phrase; disclose that this is a composite."
+    },
+    {
+      "id": "KK-HW-C",
+      "name": "Lightly refined wordmark",
+      "definition": "Begin from the strongest faithful or composite candidate and make restrained production refinements for balance, legibility, and animation-path continuity.",
+      "authenticity_rule": "Preserve Kimberly's recognizable handwriting. Permit only minor spacing, baseline, curve-continuity, stroke-width, and collision corrections. Do not beautify it into a generic script font or remove its distinctive imperfections."
+    }
+  ],
+  "stroke_and_animation_preparation": [
+    "For each candidate, create a centerline or ordered-stroke representation suitable for later pen-tip reveal animation.",
+    "Record stroke order, direction, pen-up events, and confidence per stroke in a machine-readable local review artifact.",
+    "The visible final outline and the animation centerline must agree geometrically; do not let animation-path convenience distort the wordmark.",
+    "This operation prepares paths only. It does not integrate them into the renderer or regenerate any video."
+  ],
+  "owner_review_outputs": {
+    "output_directory": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/",
+    "status": "local, untracked, uncommitted, and unpushed until a later owner decision",
+    "required_files": [
+      "Kimbers_Kreations_Kimberly_Handwriting_Candidate_Review_2026-08-15.pdf",
+      "KK-HW-A.svg",
+      "KK-HW-A.png",
+      "KK-HW-A-strokes.json",
+      "KK-HW-B.svg",
+      "KK-HW-B.png",
+      "KK-HW-B-strokes.json",
+      "KK-HW-C.svg",
+      "KK-HW-C.png",
+      "KK-HW-C-strokes.json",
+      "candidate-manifest.json",
+      "README.md"
+    ],
+    "review_document": [
+      "Use a deterministic landscape document suitable for a 1920x1080 display.",
+      "Show each candidate large enough to judge both capital K forms, joins, spacing, swashes, balance, and thin strokes.",
+      "Show each candidate black on white for geometry inspection and pale ice-blue on the approved dark midnight-blue context for project judgment.",
+      "Label each candidate with its exact ID and classification: single-sample tracing, supplied-sample composite, or lightly refined derivative.",
+      "Do not embed source crops, source frames, raw handwriting outside the phrase, hands, background, or audio.",
+      "Do not rank, select, or label a candidate as approved.",
+      "Include a final selection page for Blaine and Kimberly to record candidate ID, requested refinements, Kimberly's authorship/consent confirmation, and intended commercial website/video-use approval."
+    ],
+    "vector_and_raster_integrity": [
+      "SVGs must contain vector paths only for the phrase and no embedded raster/source data, metadata thumbnails, external references, scripts, or font dependencies.",
+      "PNGs must contain only the sanitized candidate on a neutral transparent or approved review background; strip unnecessary metadata.",
+      "Stroke JSON must contain geometry, order, direction, pen lifts, confidence, and candidate ID only; no raw frames, absolute private paths, or unrelated handwriting.",
+      "Generate each review artifact twice from the same sanitized inputs and require deterministic SHA-256 identity, or remove nondeterministic metadata and repeat."
+    ]
+  },
+  "validation_requirements": [
+    "Read both repositories' complete AGENTS.md files, GACP_File_First_Governed_Handoff_Workflow.md, this authorization, the referenced prior results, and all three pending clarification artifacts before acting.",
+    "Freshly fetch both repositories and verify repository identities, target branch, committed baseline, main, upstream state, and the complete prior dirty-worktree/rejected-export inventory.",
+    "Verify the font-catalog artifacts and every preexisting target file remain byte-identical throughout.",
+    "Verify both private-input byte counts and SHA-256 values before inspection.",
+    "Confirm no raw input or temporary raw frame exists anywhere under either repository before staging any GACP result.",
+    "Validate all SVGs structurally and visually rasterize them at 1920x1080; inspect for broken paths, clipping, unintended fills, embedded data, and font dependencies.",
+    "Validate all PNG dimensions, alpha/background treatment, metadata stripping, and visual correspondence to their SVG.",
+    "Validate every stroke JSON as JSON and verify candidate IDs, ordered strokes, confidence fields, pen lifts, and geometry bounds.",
+    "Render and rasterize every PDF page at native review resolution; inspect all pages for clipping, overlap, illegible thin strokes, incorrect labels, or leaked raw/private imagery.",
+    "Recompute SHA-256 and byte counts for every candidate artifact and record them in candidate-manifest.json and the durable GACP result.",
+    "Run text/JSON/SVG whitespace and parse checks appropriate to the generated files.",
+    "Verify only the authorized untracked candidate-review output directory was created in the target and no existing target byte, index entry, implementation, media, font asset, export, main ref, or protected archive state changed.",
+    "Delete private temporary frames/crops after validated sanitized outputs exist, then verify their absence from all repository paths."
+  ],
+  "authorized_execution": [
+    "Read-only repository inspection, hashing, metadata checks, and normal fetch.",
+    "Read-only access to the two exact verified private inputs for this operation.",
+    "Private local temporary extraction, perspective correction, tracing, vectorization, stroke-order analysis, and visual QA outside Git repositories.",
+    "Creation of only the listed untracked owner-review outputs in the target output directory.",
+    "Creation, commit, and normal push of only the named durable GACP result branch and hash-only result artifact."
+  ],
+  "publication_authorization": {
+    "raw_source_commit_push_upload_or_embedding": false,
+    "temporary_frame_or_crop_publication": false,
+    "target_candidate_artifact_commit": false,
+    "target_candidate_artifact_push": false,
+    "target_existing_file_modification": false,
+    "target_implementation_or_media_modification": false,
+    "target_main_change_or_merge": false,
+    "target_force_push_rebase_or_history_rewrite": false,
+    "font_selection_or_substitution": false,
+    "commercial_rights_claim": false,
+    "gacp_result_branch_create_commit_and_normal_push": true
+  },
+  "stop_conditions": [
+    "Either private input is missing or fails exact byte-count/SHA-256 verification.",
+    "Any requested action would require publishing raw source bytes, frames, crops, audio, absolute private paths, or unrelated handwriting.",
+    "The target branch, baseline, dirty-state inventory, rejected exports, main, font-catalog artifacts, or protected archive treatment differs from the authoritative evidence.",
+    "A candidate cannot be grounded in Kimberly's supplied samples or would require a font/synthetic substitute.",
+    "The raw sheet/video would need to be copied into a repository or external service.",
+    "Candidate generation would modify any existing target file, implementation, media, font asset, export, Git index, commit, branch, or main.",
+    "Any review artifact leaks source imagery, signature-like unrelated content, hands, background, audio, private paths, or embedded raster data in SVG.",
+    "Any required deterministic, structural, visual, privacy, or repository-state validation fails."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-kimbers-kreations-handwriting-wordmark-candidates-result-20260815",
+    "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Kimberly_Handwriting_Wordmark_Candidates_Result_2026-08-15.json",
+    "publication": "Create, commit, and normally push this result branch only.",
+    "required_contents": [
+      "Status COMPLETED, BLOCKED_MISSING_PRIVATE_INPUT, or another exact governed stop status.",
+      "Repository identity and preservation evidence, including unchanged target baseline, main, dirty-state inventory, font catalog, rejected exports, and protected archive treatment.",
+      "Private-input verification using upload name, byte count, and SHA-256 only; do not publish absolute paths, images, crops, frames, audio, or extracted private content.",
+      "Candidate IDs, classifications, sanitized output paths, byte counts, SHA-256 values, dimensions/pages, vector/raster/stroke validation, deterministic-build evidence, and privacy-leak checks.",
+      "Confirmation that raw inputs and temporary frames/crops were never placed in Git and that temporary materials were removed after sanitized output validation.",
+      "Confirmation that target outputs remain untracked, uncommitted, and unpushed; implementation/media/main remain unchanged.",
+      "Ambiguities in stroke reconstruction and any recommended owner-visible refinements without reproducing private source material.",
+      "Next gate requiring Blaine and Kimberly to inspect the local review PDF, choose or reject a candidate, explicitly confirm Kimberly's authorship/consent and intended commercial use, and authorize any later target publication or implementation separately."
+    ]
+  },
+  "exclusions": [
+    "No publication of the raw JPEG, MP4, audio, frames, crops, contact sheets, handwriting sheet, hands, background, or unrelated writing.",
+    "No target commit, push, PR, merge, main change, implementation revision, media export, test revision, build revision, cloud revision, lightning revision, arc revision, illumination revision, loop revision, or font asset change.",
+    "No automatic selection, approval, or ranking of a candidate.",
+    "No claim that Kimberly has granted a commercial license or ownership transfer; obtain her explicit confirmation at the next gate.",
+    "No conversion of the complete handwriting into a reusable font and no generation of additional words beyond the exact phrase 'Kimbers Kreations'.",
+    "No inspection or modification of the protected archive, credentials, hidden agent state, raw chats, or unrelated files."
+  ],
+  "next_gate": "Blaine and Kimberly review the three local sanitized candidates. They select, reject, or request refinement; Kimberly explicitly confirms authorship/consent and intended commercial website/video use. Only a later governed authorization may publish the selected derivative to the target repository or revise the animation."
+}
