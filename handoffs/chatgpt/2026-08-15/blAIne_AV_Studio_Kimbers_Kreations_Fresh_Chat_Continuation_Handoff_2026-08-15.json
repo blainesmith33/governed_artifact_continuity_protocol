@@ -1,0 +1,171 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "continuation/new-chat handoff",
+  "handoff_id": "blaine-av-studio-kimbers-kreations-fresh-chat-continuation-20260815",
+  "created_at": "2026-08-15",
+  "status": "READY_FOR_OWNER_REVIEW_GATE",
+  "purpose": "Provide a clean, Kimbers-Kreations-only continuation state for a fresh ChatGPT conversation without carrying forward unrelated Secured Personal Font, social-platform, advertising, identity, bot-prevention, or other product brainstorming.",
+  "owner_authority": {
+    "source": "Blaine explicitly requested that ChatGPT reconstruct the Kimbers Kreations state, determine the next step, publish a durable handoff, and provide only a small receipt for a fresh chat.",
+    "authorized_now": [
+      "Publish this continuation handoff to a non-main GACP branch.",
+      "In the fresh chat, retrieve and interpret the referenced GACP evidence.",
+      "Guide Blaine and Kimberly through the existing candidate-review and consent gate."
+    ],
+    "not_authorized_now": [
+      "Modify, stage, commit, or push any file in blainesmith33/blAIne_av_studio.",
+      "Select a handwriting candidate on behalf of Blaine or Kimberly.",
+      "Claim Kimberly's authorship, consent, commercial-use authorization, or publication authorization without her explicit confirmation.",
+      "Revise the renderer or regenerate media before the selection and consent gate is completed.",
+      "Commit or push the current untracked candidate artifacts.",
+      "Merge any branch into main."
+    ]
+  },
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "target_state": {
+    "implementation_branch": "agent/kimbers-kreations-implementation-20260815",
+    "authoritative_target_head": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "main_must_remain_untouched": true,
+    "implementation_worktree": "Pre-existing implementation, exports, font-catalog artifacts, and the new handwriting-candidate directory are uncommitted and unpushed. The exact dirty-file baseline is recorded in the current-local-handwriting result.",
+    "candidate_output_directory": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/",
+    "candidate_artifacts_state": "untracked, uncommitted, and unpushed",
+    "protected_archive": {
+      "path": "design/kimbers-kreations/archive/",
+      "rule": "Do not enumerate, inspect, hash, modify, stage, publish, move, rename, or delete its contents."
+    },
+    "raw_private_inputs": {
+      "rule": "The handwriting photo and writing-process video remain outside Git. Do not publish raw inputs, raw frames, crops, thumbnails, hand/background imagery, audio, or unrelated handwriting.",
+      "authoritative_identities": "Bound and verified by GACP result commit 4eee91a1efe309fd3867b4d4f2ed4d9180a4d0a4. No further private-input identity confirmation is required."
+    }
+  },
+  "authoritative_visual_baseline": {
+    "corrected_tip": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "approved_frame_hashes": {
+      "frame_7_sha256": "982458d08728cedba23bb4ff506ab2a8d5d7cc8e87a608d7f7cda2b7ccd46cac",
+      "frame_8_sha256": "61e2bdeca29b76c7fb5ef142094978be1d3b617854260c83894755aa219cf449"
+    },
+    "preserved_direction": [
+      "Dark midnight-blue background and approved Frame 8 composition.",
+      "Broad billowy clouds framing an open central wordmark area.",
+      "The final implementation must remain recognizably consistent with the approved stills."
+    ]
+  },
+  "completed_history": [
+    {
+      "result": "Corrected approved PNG integrity gate passed at target tip 70085215f54a2968b65302dd19c3cfef8917aaee.",
+      "constraint": "main was not modified or merged."
+    },
+    {
+      "result": "An initial technically validated implementation and five 1920x1080 exports were produced locally, but owner review rejected material visual behavior and the work remains uncommitted/unpushed.",
+      "rejected_or_incomplete": [
+        "Allura was not the intended Allure look.",
+        "Clouds read as moving blobs and moved back and forth.",
+        "Writing arcs were too short/thick to read clearly as arcs.",
+        "The repeating wordmark loop had a visible boundary jump.",
+        "Cloud-contact illumination was a tiny sphere/dot that disappeared too quickly."
+      ]
+    },
+    {
+      "result": "The commercial Weatherly Systems Allure Script candidate was evaluation-only, was not licensed or published, and did not materially match the approved still.",
+      "consequence": "Do not return to Allura or claim that the unavailable Allure font is the selected solution."
+    },
+    {
+      "result": "A licensed handwriting-font catalog was generated, but the owners then chose to derive candidates from Kimberly's own supplied handwriting instead of selecting a catalog font."
+    },
+    {
+      "result": "Codex generated three sanitized deterministic Kimberly-handwriting candidates and a six-page review PDF. No target implementation or media was revised.",
+      "authoritative_result_commit": "4eee91a1efe309fd3867b4d4f2ed4d9180a4d0a4",
+      "review_pdf": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/Kimbers_Kreations_Kimberly_Handwriting_Candidate_Review_2026-08-15.pdf",
+      "candidates": {
+        "KK-HW-A": "Single-sample tracing from one complete supplied phrase occurrence.",
+        "KK-HW-B": "Composite using the first and second words from two compatible supplied complete phrase occurrences.",
+        "KK-HW-C": "Lightly refined derivative of KK-HW-B with restrained edge smoothing and minor continuity correction."
+      },
+      "selection": null,
+      "approval": null,
+      "commercial_rights_claim": null
+    }
+  ],
+  "governing_gacp_evidence": [
+    {
+      "commit": "4eee91a1efe309fd3867b4d4f2ed4d9180a4d0a4",
+      "role": "Authoritative completed handwriting-candidate result and exact target/private-input/output state."
+    },
+    {
+      "commit": "24dd55a4328f5c00a12797dfbb16445ab35a2b0d",
+      "role": "Superseding authorization that bound the owner-verified local handwriting inputs."
+    },
+    {
+      "commit": "d4ad3cbef4bc8aae59deaac7774683a66c4aa3d9",
+      "role": "Owner-approved internal cloud lightning, branching, wider illumination, deterministic variation, and afterglow behavior."
+    },
+    {
+      "commit": "764df1d24bb58f8f5f4302daeb78e45e4988270d",
+      "role": "Owner-approved anchored, infinite rolling volumetric cloud material and seamless forward-evolving loop behavior."
+    },
+    {
+      "commit": "6f327bca331cc42bb1077753116b5d8dd8fad882",
+      "role": "Owner-approved slow, restrained, intentional cloud-motion timing."
+    }
+  ],
+  "locked_future_revision_requirements": {
+    "wordmark": [
+      "Use only the candidate explicitly selected by Blaine and Kimberly after review.",
+      "Treat the selected sanitized SVG/stroke data as the wordmark source; do not substitute Allura, Noto Sans, an unlicensed Allure font, or an invented typeface.",
+      "Preserve the lettering's handwriting character and derive writing animation from the selected governed stroke data."
+    ],
+    "writing_arcs": [
+      "Make the visible letter-to-cloud arcs approximately twice as long as the rejected implementation and thinner so they read unmistakably as arcs.",
+      "Keep the approved royal-blue and royal-purple electrical language."
+    ],
+    "cloud_material": [
+      "Keep the cloud bank's large-scale composition spatially anchored.",
+      "Render the visible material as an effectively infinite rolling volumetric density surface: billows form, fold, curl, recede, and replace one another.",
+      "Motion must be slow, intentional, continuous, and forward-evolving—not drifting blobs, water-like floating, ping-pong motion, rapid boiling, jitter, or brightness-only pulsing.",
+      "The visible boundary remains soft and gaseous even though a deterministic computational boundary is used for arc intersection."
+    ],
+    "cloud_strike": [
+      "Intersect the visible arc with the first valid cloud-density boundary.",
+      "At the boundary, split energy into multiple deterministic pseudo-random branches that continue into the cloud volume.",
+      "Internal branch lines need not be visible; their illumination is the primary visible effect.",
+      "Illuminate a wider irregular region along and around the internal branches in the incoming arc color, revealing cloud depth and folds.",
+      "Do not use a dominant tiny sphere, circular point glow, symmetric starburst, or immediate disappearance.",
+      "Use rapid onset, a readable peak, and smooth afterglow lasting approximately 0.6 to 1.0 seconds at 30 FPS unless later owner review authorizes adjustment."
+    ],
+    "loop": [
+      "The website idle/repeating wordmark animation must be genuinely seamless: the final encoded state must continue naturally into the first without a visual jump, pause, or reversal.",
+      "Validate state and motion continuity, not merely nominal frame counts or file decode.",
+      "If the established idle-loop duration cannot support the required slow cloud motion without an obvious repeat, stop and present an evidence-based longer-duration recommendation; do not silently accelerate the clouds or change the duration."
+    ]
+  },
+  "next_owner_gate": {
+    "required_actions": [
+      "Blaine and Kimberly review the local six-page PDF and the three sanitized candidates at native resolution.",
+      "They select KK-HW-A, KK-HW-B, or KK-HW-C, or explicitly reject all three and describe the required revision.",
+      "Kimberly explicitly confirms that the supplied handwriting is hers and consents to the selected sanitized derivative being used for Kimbers Kreations.",
+      "Kimberly explicitly confirms the intended commercial website, video, wordmark/logo, and promotional-media scope, including permission to commit and push the selected sanitized derivative to the non-main implementation branch.",
+      "Blaine explicitly authorizes the next bounded implementation-revision phase after the above decisions are recorded."
+    ],
+    "suggested_owner_decision_record": {
+      "selected_candidate": "KK-HW-A | KK-HW-B | KK-HW-C | REJECT_ALL",
+      "requested_candidate_adjustments": "none or a precise description",
+      "kimberly_authorship_confirmation": "explicit yes/no",
+      "kimberly_commercial_use_consent": "explicit yes/no for Kimbers Kreations website, video, wordmark/logo, and promotional media",
+      "sanitized_derivative_git_publication_consent": "explicit yes/no for commit and push to the non-main implementation branch",
+      "blaine_next_phase_authorization": "explicit yes/no"
+    }
+  },
+  "fresh_chat_instructions": [
+    "Treat this artifact and its referenced GACP commits as the durable Kimbers Kreations state; do not rely on conversational memory.",
+    "Do not import, summarize, or continue the unrelated SPF/social-platform/advertising/identity/bot-prevention discussion.",
+    "First provide Blaine a concise plain-English review-gate summary and ask only for the decision fields that remain unresolved.",
+    "Do not ask Blaine to manually relay substantive Codex results already available in Git.",
+    "Do not create a Codex implementation handoff until the owner selection, Kimberly authorship/consent, commercial-use scope, sanitized-derivative publication consent, and Blaine next-phase authorization are explicit.",
+    "After those decisions are explicit, publish a separate bounded GACP Codex implementation-revision authorization that retrieves all governing commits above, preserves the target dirty baseline, limits changes to Kimbers Kreations implementation/candidate/export files, requires deterministic validation and native-resolution owner-review media, leaves all results uncommitted/unpushed unless publication is expressly authorized, and never merges main without separate explicit authorization."
+  ],
+  "final_state": "This handoff authorizes context continuity and owner review only. It is not an implementation, target-publication, or merge authorization."
+}
