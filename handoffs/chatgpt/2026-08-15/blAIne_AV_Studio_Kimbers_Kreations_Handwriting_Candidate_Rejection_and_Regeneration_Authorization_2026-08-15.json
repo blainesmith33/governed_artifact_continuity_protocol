@@ -1,0 +1,175 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "owner rejection and bounded handwriting-candidate regeneration authorization",
+  "operation_id": "blaine-av-studio-kimbers-kreations-handwriting-candidate-regeneration-20260815",
+  "created_at": "2026-08-15",
+  "status": "AUTHORIZED_CANDIDATE_REGENERATION_ONLY",
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "governing_continuation": {
+    "branch": "gacp/blaine-av-studio-kimbers-kreations-fresh-chat-continuation-20260815",
+    "commit": "5d89ee7576042fb9ce5eccc104d8214595a80b37",
+    "path": "handoffs/chatgpt/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Fresh_Chat_Continuation_Handoff_2026-08-15.json"
+  },
+  "owner_decision": {
+    "selected_candidate": "REJECT_ALL",
+    "rejected_candidates": [
+      "KK-HW-A",
+      "KK-HW-B",
+      "KK-HW-C"
+    ],
+    "decision_source": "Blaine's explicit owner review in ChatGPT on 2026-08-15 after inspecting the governed six-page PDF.",
+    "owner_finding": "All three candidates look horrible, are not acceptably HD, and resemble a printer or pen running out of ink. Kimberly's handwriting source does not have this defective appearance and must not be blamed for it.",
+    "required_disposition": "None of the current candidates may be selected, implemented, published in the target repository, or used as the basis for the Kimbers Kreations wordmark. They remain rejected owner-review evidence only."
+  },
+  "reviewed_evidence": {
+    "authoritative_candidate_result_commit": "4eee91a1efe309fd3867b4d4f2ed4d9180a4d0a4",
+    "review_pdf": {
+      "path": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/Kimbers_Kreations_Kimberly_Handwriting_Candidate_Review_2026-08-15.pdf",
+      "bytes": 1239745,
+      "sha256": "651dcfb2ebdbe2ed899acff6df1a8bd12d6925ea8d4bd413afc0548b9782085f",
+      "pages": 6,
+      "page_size_points": [960, 540],
+      "independently_rendered_page_size": [1920, 1080],
+      "pdf_image_structure": "Each page contains one full-page 1920x1080 JPEG image at 144 PPI; the PDF does not preserve the candidate panels as native vector or lossless wordmark geometry."
+    },
+    "independent_visual_review": [
+      "The PDF headings, borders, and ordinary page typography render sharply, while the candidate lettering is visibly fragmented, mottled, and intermittently missing coverage.",
+      "The same defective stroke texture appears in black-on-white and pale-blue-on-midnight renderings, so it is not caused by the display background.",
+      "All three candidates show the dry-ink or printer-running-out-of-ink appearance; KK-HW-C does not correct the defect.",
+      "The failure is visible at normal native-resolution review and becomes more obvious when enlarged."
+    ],
+    "candidate_fragmentation_evidence": {
+      "KK-HW-A_recorded_stroke_count": 223,
+      "KK-HW-B_recorded_stroke_count": 169,
+      "KK-HW-C_recorded_stroke_count": 189,
+      "governed_result_statement": "The prior validation established that each SVG path decode matched its PNG alpha exactly. That proves consistency between derivatives, not visual quality; it also means the fragmented geometry was preserved as the candidate source rather than introduced only by PDF viewing."
+    }
+  },
+  "failure_assessment": {
+    "confirmed": [
+      "This is a candidate-generation and quality-control failure, not an acceptable characteristic of Kimberly's source handwriting.",
+      "A 1920x1080 page container does not make the wordmark geometry HD. The candidate geometry itself lacks clean, continuous coverage.",
+      "The prior deterministic, structural, decode, and hash validations reproduced the defective result consistently but did not establish artistic or visual acceptability.",
+      "Full-page JPEG encoding may add compression damage, but it cannot explain the matching broken appearance already preserved across the SVG and PNG derivatives."
+    ],
+    "root_cause_hypothesis_to_verify": [
+      "The source-to-mask extraction likely used an overly harsh threshold or inadequate coverage reconstruction, dropping lighter but legitimate portions of continuous handwritten strokes.",
+      "The vectorization or centerline decomposition then likely preserved threshold fragments, photographic texture, and disconnected islands instead of reconstructing clean intentional stroke geometry.",
+      "The review-PDF exporter then rasterized entire pages to JPEG, making it harder to distinguish container resolution from actual wordmark quality."
+    ],
+    "codex_requirement": "Inspect the actual local candidate-generation procedure and artifacts and report the proven root cause. Do not merely repeat the hypothesis above, and do not attribute the failure to Kimberly's handwriting without new owner-reviewed evidence."
+  },
+  "authorized_scope": {
+    "allowed": [
+      "Read both repositories' applicable AGENTS.md files, the GACP workflow, this authorization, the governing continuation, and result commit 4eee91a1efe309fd3867b4d4f2ed4d9180a4d0a4.",
+      "Verify the target repository branch, HEAD, dirty-file baseline, index state, main state, and protected-archive exclusion before any source-dependent work.",
+      "Privately inspect the existing sanitized candidates and the local candidate-generation method to determine the exact failure mechanism.",
+      "Privately reuse the already bound owner-verified handwriting photograph and writing-process video under the privacy restrictions below; ignore audio completely.",
+      "Generate one replacement set of three sanitized owner-review candidates in the new revision directory only.",
+      "Create and normally push a hash-only GACP result on the specified non-main result branch."
+    ],
+    "not_allowed": [
+      "Modify the Kimbers Kreations renderer, clouds, arcs, illumination, animation timing, loop, tests, builds, fonts, exports, or media.",
+      "Modify, overwrite, delete, rename, stage, commit, or push any existing artifact in the rejected candidate directory or any other pre-existing target file; creating the specifically authorized revision-2 subdirectory is the sole exception.",
+      "Select or approve a replacement candidate on behalf of Blaine or Kimberly.",
+      "Claim Kimberly's final authorship confirmation, commercial-use consent, sanitized-derivative publication consent, or final acceptance before the later owner gate.",
+      "Commit or push replacement candidate artifacts to the target repository.",
+      "Modify or merge target main, force-push, rebase, rewrite history, or touch the protected archive."
+    ]
+  },
+  "authoritative_target_state": {
+    "implementation_branch": "agent/kimbers-kreations-implementation-20260815",
+    "authoritative_target_head": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "main_must_remain_untouched": true,
+    "existing_dirty_baseline_reference": "4eee91a1efe309fd3867b4d4f2ed4d9180a4d0a4",
+    "rejected_candidate_directory": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/",
+    "replacement_output_directory": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/revision-2/",
+    "replacement_output_state": "untracked, uncommitted, and unpushed",
+    "protected_archive": {
+      "path": "design/kimbers-kreations/archive/",
+      "rule": "Do not enumerate, inspect, hash contents, modify, stage, publish, move, rename, or delete."
+    }
+  },
+  "replacement_candidate_requirements": {
+    "candidate_ids": [
+      "KK-HW-A-R2",
+      "KK-HW-B-R2",
+      "KK-HW-C-R2"
+    ],
+    "source_grounding": [
+      "A-R2 remains a faithful clean tracing of one complete supplied phrase occurrence.",
+      "B-R2 remains a curated composite of compatible supplied occurrences.",
+      "C-R2 remains a restrained refinement of B-R2.",
+      "Every result must remain recognizably Kimberly's handwriting; do not substitute a font, invent a generic script, or redesign the letterforms."
+    ],
+    "visual_geometry": [
+      "Reconstruct clean, solid, continuous intentional strokes from the source evidence instead of preserving photographic grain, paper texture, threshold dropout, or isolated raster fragments.",
+      "Preserve genuine pen lifts, intended gaps, joins, pressure character, capital-K construction, spacing, slant, swashes, and proportions while repairing extraction-induced holes and discontinuities.",
+      "No candidate may resemble dry ink, a failing printer, a scratchy threshold mask, dotted coverage, broken toner, or missing line segments.",
+      "Use smooth vector geometry with restrained adaptive smoothing. Do not over-smooth away Kimberly's recognizable handwriting character.",
+      "Do not create hundreds of disconnected components merely because of pixel thresholding. If a high path or stroke count remains, prove that it represents intentional handwriting structure rather than extraction debris.",
+      "The wordmark must remain clean when shown at the intended 1080p display size and when enlarged to 200 percent for defect inspection."
+    ],
+    "rendering_quality": [
+      "Keep the SVG as the resolution-independent source of truth and verify that its geometry is continuous and clean before deriving PNG or stroke data.",
+      "Render PNG review assets using at least 4x supersampling with high-quality antialiased downsampling to 1920x1080.",
+      "Do not use JPEG for candidate artwork, alpha masks, or wordmark panels. Use vector content or lossless PNG in the review document.",
+      "A nominal 1920x1080 container is insufficient: report the actual displayed wordmark bounds and demonstrate clean edge coverage within those bounds."
+    ],
+    "stroke_animation_data": [
+      "Derive governed stroke-order data from the cleaned intentional geometry and the private writing-process evidence.",
+      "Where stroke direction or order remains inferred, label that limitation honestly.",
+      "Do not turn threshold fragments or outline islands into separate animation strokes."
+    ]
+  },
+  "required_review_artifacts": [
+    "A replacement six-page or comparably complete owner-review PDF that uses vector or lossless candidate panels rather than one full-page JPEG per page.",
+    "Individual transparent 1920x1080 PNGs, SVGs, and stroke-order JSON for A-R2, B-R2, and C-R2.",
+    "White-background and approved midnight-blue-background renderings at actual intended display size.",
+    "Lossless 200-percent inspection crops for each candidate that make continuity, edge quality, and antialiasing directly reviewable.",
+    "A concise defect-correction page stating the proven original root cause and how the replacement pipeline prevents recurrence, without publishing raw private imagery."
+  ],
+  "validation_requirements": [
+    "Rebuild the entire replacement set twice from the same bound inputs and fixed parameters and require byte-for-byte deterministic outputs where the format permits deterministic encoding.",
+    "Privately compare each replacement to its selected source occurrence or occurrences for recognizable shape fidelity; do not publish the raw comparison.",
+    "Run native-resolution visual review at 100 percent and enlarged review at 200 percent on both white and midnight-blue backgrounds.",
+    "Reject any visible dropout, pepper noise, isolated pixel islands, unintended holes, ragged threshold texture, broken joins, or JPEG contamination.",
+    "Measure and report connected components, subpixel coverage continuity, displayed wordmark bounds, and any repaired gaps; metrics supplement but do not replace visual review.",
+    "Validate SVG, PNG alpha, JSON stroke consistency, PDF structure, lossless candidate-panel encoding, metadata stripping, privacy boundaries, hashes, and expected file set.",
+    "Confirm every pre-existing target byte, Git index state, branch HEAD, main state, rejected candidate artifact, implementation file, export, and protected boundary remained unchanged.",
+    "Delete temporary private frames, crops, overlays, and source-dependent intermediates after validation and confirm none exists under either repository."
+  ],
+  "privacy": {
+    "raw_handwriting_photo_publication": false,
+    "raw_writing_video_publication": false,
+    "raw_frames_crops_thumbnails_or_overlays_publication": false,
+    "audio_access_or_processing": false,
+    "unrelated_handwriting_publication": false,
+    "absolute_private_path_publication": false,
+    "sanitized_exact_phrase_only": true
+  },
+  "stop_conditions": [
+    "The target branch, HEAD, dirty baseline, index, main, or protected boundary does not match the governing evidence.",
+    "The bound private inputs are absent, changed, undecodable, or cannot be used without violating privacy.",
+    "The proven failure cannot be corrected without modifying an existing target file or expanding into implementation work.",
+    "Any replacement retains the dry-ink, broken-printer, fragmented-threshold, non-HD, or JPEG-damaged appearance.",
+    "Any validation, determinism, privacy, source-fidelity, or repository-preservation check fails."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-kimbers-kreations-handwriting-candidate-regeneration-result-20260815",
+    "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Handwriting_Candidate_Regeneration_Result_2026-08-15.json",
+    "publication": "Create, commit, and normally push this hash-only GACP result branch only.",
+    "required_contents": [
+      "Proven root cause and correction method.",
+      "Exact replacement file list, sizes, hashes, dimensions, geometry and continuity metrics, deterministic evidence, and lossless PDF structure evidence.",
+      "Native-resolution and 200-percent visual-QA results without raw private imagery.",
+      "Complete privacy, target-preservation, rejected-artifact-preservation, implementation exclusion, main exclusion, and protected-archive evidence.",
+      "Explicit statement that replacement artifacts remain untracked, uncommitted, and unpushed in the target repository."
+    ]
+  },
+  "next_owner_gate": "Blaine and Kimberly review the replacement PDF and A-R2, B-R2, and C-R2 candidates. No replacement is selected or authorized for implementation, commercial use, or target publication until that later explicit owner decision."
+}
