@@ -1,0 +1,146 @@
+{
+  "protocol": "GACP",
+  "result_version": "1.0",
+  "artifact_class": "governed private-input analysis and owner-review candidate-generation result",
+  "operation_id": "blaine-av-studio-kimbers-kreations-kimberly-handwriting-wordmark-candidates-20260815",
+  "created_at": "2026-08-15",
+  "status": "BLOCKED_MISSING_PRIVATE_INPUT",
+  "summary": "The repository and preservation preflight passed, and both corrected canonical private locators were present, but neither file matched its authorized byte count and SHA-256. The operation stopped before private-source visual inspection, temporary extraction, candidate generation, target modification, staging, commit, or push, as required by the authorization.",
+  "authority": {
+    "gacp_commit": "c0c3d6b473056b9061ecadcf0d52ae4371eea4fb",
+    "handoff_path": "handoffs/chatgpt/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Kimberly_Handwriting_Wordmark_Candidates_Authorization_2026-08-15.json",
+    "handoff_sha256": "7e4dcdfe715b086bf9d65581acf1483d2eed25bfa31a5d0692044505231b648a",
+    "operation_id_match": true,
+    "stop_rule_applied": "If either canonical private file is absent or mismatched, stop without target changes and publish a hash-only BLOCKED_MISSING_PRIVATE_INPUT result."
+  },
+  "repository_state": {
+    "target": {
+      "repository": "blainesmith33/blAIne_av_studio",
+      "remote": "https://github.com/blainesmith33/blAIne_av_studio.git",
+      "branch": "agent/kimbers-kreations-implementation-20260815",
+      "branch_upstream": null,
+      "head_before_and_after": "70085215f54a2968b65302dd19c3cfef8917aaee",
+      "main_before_and_after": "4a54142d5762f75df22a31f00682007f101321ad",
+      "origin_main_before_and_after": "4a54142d5762f75df22a31f00682007f101321ad",
+      "fresh_fetch_performed": true,
+      "index_staged_changes_before_and_after": false,
+      "target_commit_created": false,
+      "target_push_performed": false,
+      "main_modified_or_merged": false
+    },
+    "gacp": {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "remote": "https://github.com/blainesmith33/governed_artifact_continuity_protocol.git",
+      "authoritative_handoff_commit": "c0c3d6b473056b9061ecadcf0d52ae4371eea4fb",
+      "result_branch": "gacp/blaine-av-studio-kimbers-kreations-handwriting-wordmark-candidates-result-20260815",
+      "result_branch_base": "c0c3d6b473056b9061ecadcf0d52ae4371eea4fb",
+      "fresh_fetch_performed": true,
+      "normal_push_authorized": true
+    }
+  },
+  "private_input_gate": {
+    "status": "FAIL_MISMATCH",
+    "search_scope": "Only the two canonical relative locators were checked; no other directories, devices, repositories, or remote sources were searched.",
+    "inputs": [
+      {
+        "role": "Final handwriting reference sheet",
+        "upload_name": "2739.jpg",
+        "expected_relative_locator": "../kimbers-kreations-private-inputs/2026-08-15_2739.jpg",
+        "expected_bytes": 288045,
+        "expected_sha256": "c1a1035d9e265c0d5f07e5870ebfe66d735d9d41ddf16d074983602df829058b",
+        "status": "PRESENT_BUT_BYTE_COUNT_AND_SHA256_MISMATCH"
+      },
+      {
+        "role": "Writing-process and stroke-order reference",
+        "upload_name": "2737.mp4",
+        "expected_relative_locator": "../kimbers-kreations-private-inputs/2026-08-15_2737.mp4",
+        "expected_bytes": 129507374,
+        "expected_sha256": "611e808e5fefc0b9f09a5dc241ebbd82b8fc894f3b37e7c2e25f2f27475a0327",
+        "status": "PRESENT_BUT_SHA256_MISMATCH"
+      }
+    ],
+    "raw_bytes_read_for_integrity_hashing_only": true,
+    "raw_content_inspected": false,
+    "audio_accessed_or_processed": false,
+    "absolute_private_paths_published": false
+  },
+  "preservation_gate": {
+    "status": "PASS_BEFORE_PRIVATE_INPUT_STOP",
+    "authoritative_dirty_state_reference": {
+      "commit": "f03e9f065f2a1a9cbb7f16be144b8139ffd6014d",
+      "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Owner_Review_Revision_Result_2026-08-15.json"
+    },
+    "preexisting_dirty_files_verified_byte_identical": 15,
+    "rejected_exports": [
+      {"path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-cinematic.mp4", "bytes": 3515507, "sha256": "5865fe4f042d892c814ee61dd52d84cc3b7c8c0b49e75cb99ec3d342aeccd934"},
+      {"path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-intro.mp4", "bytes": 2630879, "sha256": "bcb38e923fa07beb1e39d7ace9b295459e59850cd2386795cff30cc65fcc6afd"},
+      {"path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-intro.webm", "bytes": 1100763, "sha256": "15eb253d425099a5a14c8300382d8763b1e910d7c43172fec06165edffe4ba8f"},
+      {"path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-idle.mp4", "bytes": 1374257, "sha256": "bd90e33dfd86bbf4cfbf7e8eac72caf0f69741b453472a1513960fd6316b3da8"},
+      {"path": "exports/kimbers-kreations/2026-08-15/kimbers-kreations-website-idle.webm", "bytes": 333999, "sha256": "012d2d174321d1e6b52eaea4f42adb341aa0b22f96541a2fa264ec8110f8481f"}
+    ],
+    "font_catalog_result_reference": {
+      "commit": "74c8cb888f7ea98a1812a6956167f507f765fea9",
+      "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_Licensed_Handwriting_Font_Catalog_Result_2026-08-15.json"
+    },
+    "font_catalog_artifacts_verified_byte_identical": [
+      {"path": "design/kimbers-kreations/font-selection/2026-08-15/Kimbers_Kreations_Licensed_Handwriting_Font_Catalog_2026-08-15.pdf", "bytes": 37264316, "sha256": "6da30a53ba29f40055ef60232037e7450306a17b3ac717688674e6f09c9a7487"},
+      {"path": "design/kimbers-kreations/font-selection/2026-08-15/font-catalog-manifest.json", "bytes": 933002, "sha256": "cda536901fd9b1fb93bc63d9bac0dd39e49b18c77bbf74fd048516f628d3b21e"},
+      {"path": "design/kimbers-kreations/font-selection/2026-08-15/README.md", "bytes": 2322, "sha256": "5978db9d7343863d8bc7e88a72adbe749fd652ca91722c39735fec7290f05ceb"}
+    ],
+    "protected_archive": {
+      "path": "design/kimbers-kreations/archive/",
+      "present": true,
+      "contents_enumerated": false,
+      "contents_inspected": false,
+      "modified_staged_published_moved_or_renamed": false
+    }
+  },
+  "pending_visual_clarifications": {
+    "retrieved_and_read": [
+      "d4ad3cbef4bc8aae59deaac7774683a66c4aa3d9",
+      "764df1d24bb58f8f5f4302daeb78e45e4988270d",
+      "6f327bca331cc42bb1077753116b5d8dd8fad882"
+    ],
+    "implemented": false,
+    "treatment": "Preserved only as pending future implementation inputs, as required."
+  },
+  "candidate_generation": {
+    "started": false,
+    "candidate_ids_created": [],
+    "target_output_directory_created": false,
+    "target_review_artifacts_created": [],
+    "temporary_frames_or_crops_created": false,
+    "temporary_material_cleanup_required": false,
+    "reason": "The mandatory private-input availability gate failed before inspection or generation."
+  },
+  "validation": {
+    "repository_identity_remote_branch_baseline_main_and_upstream": "PASS",
+    "fresh_fetch": "PASS",
+    "complete_prior_dirty_state_and_rejected_export_inventory": "PASS",
+    "font_catalog_artifact_identity": "PASS",
+    "protected_archive_treatment": "PASS",
+    "private_input_availability": "PASS: both corrected canonical locators are present",
+    "private_input_hash_and_byte_verification": "FAIL: neither file matches its locked authorized identity",
+    "source_visual_analysis": "NOT RUN: mandatory stop",
+    "candidate_determinism_structure_visual_and_privacy_checks": "NOT RUN: no candidates created",
+    "target_change_scope": "PASS: no target files or directories were created or modified",
+    "target_index_unstaged": "PASS",
+    "target_commit_push_or_main_change": "PASS: none performed"
+  },
+  "privacy_and_publication": {
+    "raw_inputs_copied_to_any_repository": false,
+    "raw_inputs_or_derivatives_uploaded_attached_embedded_or_published": false,
+    "raw_frames_crops_contact_sheets_or_thumbnails_created": false,
+    "audio_listened_to_transcribed_classified_summarized_or_extracted": false,
+    "private_absolute_paths_in_result": false,
+    "target_outputs_untracked_uncommitted_unpushed": "No target outputs exist."
+  },
+  "blockers_and_exceptions": [
+    {
+      "type": "mandatory_stop",
+      "subject": "Canonical private inputs fail locked byte identity",
+      "resolution_required": "Replace the files at the two authorized relative locators with the byte-exact authorized inputs, or issue a superseding governed authorization for the actual file identities. Both files must match governed byte counts and SHA-256 values before analysis may begin."
+    }
+  ],
+  "next_gate": "After byte-exact authorized private inputs are placed at the corrected canonical locators, or a superseding governed authorization locks the present files' identities, resume this operation and rerun the mandatory integrity gate. If candidate generation later completes, Blaine and Kimberly must inspect the local review PDF, choose or reject a candidate, and Kimberly must explicitly confirm authorship/consent and intended commercial website/video use before any target publication or implementation is separately authorized."
+}
