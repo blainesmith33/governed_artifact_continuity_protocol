@@ -1,0 +1,145 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "owner-directed bounded handwriting-candidate refinement authorization",
+  "operation_id": "blaine-av-studio-kimbers-kreations-b-r3-ers-and-edge-refinement-20260815",
+  "created_at": "2026-08-15",
+  "status": "AUTHORIZED_OWNER_REVIEW_REFINEMENT_ONLY",
+  "repositories": {
+    "target": "blainesmith33/blAIne_av_studio",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "governing_evidence": {
+    "r2_regeneration_authorization_commit": "20a0f0309cc7863ed7df87371c52224e8abaec27",
+    "r2_regeneration_result_commit": "c93d5317c38ec9539fff005a07b4ab1cda70aeb4",
+    "r2_result_sha256": "9468fff49b15166f177c1f53238b2e61448f5e4698d1e782257cc8dc63608c05",
+    "authoritative_target_head": "70085215f54a2968b65302dd19c3cfef8917aaee"
+  },
+  "owner_review_decision": {
+    "base_candidate": "KK-HW-B-R2",
+    "decision": "PREFERRED_BASE_FOR_REFINEMENT_NOT_SELECTED_OR_APPROVED",
+    "owner_source": "Blaine's and Kimberly's review of the KK-HW-B-R2 supplied-sample composite on 2026-08-15.",
+    "owner_direction": "They like this version and want to keep refining it. In the word 'Kimbers', the ending does not read as three letters 'ers'; it looks like only two letters. Preserve the main writing, repair 'ers', and continue restrained edge and curve cleanup.",
+    "review_screenshot": {
+      "role": "Sanitized owner-review crop showing KK-HW-B-R2 on the midnight-blue context",
+      "dimensions": [1662, 256],
+      "sha256": "30eaec4f3bdcf8cda2573b6326cb5e69a56ef172b8ec736070f841cebf9952c4",
+      "publication": "The screenshot itself is not required in Git; this hash and the governed B-R2 artifact identify the reviewed visual state."
+    },
+    "commercial_authorship_publication_and_implementation_consent": "Still pending. This preference and refinement request is not final candidate selection or commercial/publication authorization."
+  },
+  "visual_problem": {
+    "location": "The transition leaving the lowercase 'b' through the terminal 'e-r-s' of 'Kimbers'.",
+    "observed_failure": "The source-grounded B-R2 ending compresses and merges the intended e, r, and s into two visually ambiguous letter masses. A viewer cannot reliably parse three distinct letters.",
+    "required_outcome": "The word must still look like Kimberly wrote it, but the terminal sequence must read unmistakably as e-r-s while retaining natural cursive connection, matching slant, x-height, rhythm, and stroke character."
+  },
+  "authorized_scope": {
+    "allowed": [
+      "Read both repositories' applicable AGENTS.md files, the GACP workflow, this authorization, the R2 authorization, and the complete R2 result.",
+      "Verify the target branch, HEAD, dirty-file baseline, R1 and R2 artifacts, index, main, and protected-archive exclusion before source-dependent work.",
+      "Use KK-HW-B-R2 as the immutable geometric base and privately consult the already bound handwriting photograph and writing-process video for authentic Kimberly e-r-s constructions and joining behavior.",
+      "Generate three localized B-based R3 owner-review variants and their deterministic sanitized derivatives in the new revision-3 directory only.",
+      "Apply restrained contour and edge cleanup outside the e-r-s repair region while preserving the recognized base letter construction.",
+      "Publish one hash-only GACP result on the specified non-main result branch."
+    ],
+    "not_allowed": [
+      "Modify, overwrite, delete, rename, stage, commit, or push any R1, R2, implementation, export, font, test, build, or media artifact.",
+      "Substitute a font, generic script, invented lettering style, or unrelated writer's letterforms.",
+      "Redesign the capital K, the letters K-i-m-b, or the word Kreations beyond restrained edge cleanup.",
+      "Modify the renderer, clouds, arcs, illumination, animation timing, loop, tests, builds, fonts, exports, or media.",
+      "Select or approve an R3 variant, claim final authorship or commercial consent, commit or push target artifacts, modify main, or touch the protected archive."
+    ]
+  },
+  "target_state_and_outputs": {
+    "implementation_branch": "agent/kimbers-kreations-implementation-20260815",
+    "head_before_and_after_required": "70085215f54a2968b65302dd19c3cfef8917aaee",
+    "existing_dirty_baseline_reference": "4eee91a1efe309fd3867b4d4f2ed4d9180a4d0a4",
+    "r2_output_reference": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/revision-2/",
+    "r3_output_directory": "design/kimbers-kreations/handwriting-wordmark-selection/2026-08-15/revision-3/",
+    "r3_output_state": "untracked, uncommitted, and unpushed",
+    "main_must_remain_untouched": true,
+    "protected_archive": {
+      "path": "design/kimbers-kreations/archive/",
+      "rule": "Do not enumerate, inspect, hash contents, modify, stage, publish, move, rename, or delete."
+    }
+  },
+  "r3_variant_requirements": {
+    "common_base": [
+      "Start from the exact KK-HW-B-R2 vector geometry, not from the rejected R1 pipeline or an independently re-extracted complete phrase.",
+      "Preserve the overall placement, proportions, slant, baseline, capital-K construction, K-i-m-b sequence, space between words, and complete Kreations construction.",
+      "The primary geometric edit region begins at the exit from the lowercase b and ends at the terminal exit of the s in Kimbers.",
+      "Outside that region, allow only restrained contour smoothing, removal of extraction-induced kinks or bumps, and consistent antialiasing. Do not materially move the handwriting skeleton or redesign letter shapes."
+    ],
+    "legibility_requirements": [
+      "The e must have a readable cursive entry and loop/counter or opening that distinguishes it from a connector stroke.",
+      "The r must have a recognizable rise and shoulder/turn and must not disappear into the e or s.",
+      "The s must have a recognizable upper turn and terminal return/exit and must not absorb the r.",
+      "All three letters must remain naturally connected where Kimberly's source supports connection, but spacing and joins must allow a viewer to count and parse e-r-s as three letters.",
+      "Maintain the B-R2 line weight, x-height, slant, rhythm, and energetic handwritten character. Do not make the repair look typeset or pasted on."
+    ],
+    "variants": [
+      {
+        "candidate_id": "KK-HW-B-R3A",
+        "intent": "Most source-faithful repair: use one compatible supplied Kimberly e-r-s occurrence with only the geometric adaptation necessary to join the B-R2 lowercase b and match its scale and slant."
+      },
+      {
+        "candidate_id": "KK-HW-B-R3B",
+        "intent": "Clarity-balanced repair: use source-grounded Kimberly e-r-s forms with slightly clearer spacing and joins than R3A while remaining naturally cursive."
+      },
+      {
+        "candidate_id": "KK-HW-B-R3C",
+        "intent": "Restrained refined repair: begin from the strongest source-grounded R3 repair, further clean the e-r-s contours and apply conservative full-wordmark edge refinement without altering recognized letter construction."
+      }
+    ],
+    "source_disclosure": "For each variant, state exactly which supplied occurrence or occurrences ground the repaired letters and whether any joining or spacing adjustment was inferred. Do not publish raw private imagery."
+  },
+  "edge_refinement_requirements": [
+    "Remove visible vector bumps, sharp extraction-induced corners, wavering contour noise, tiny hooks, and inconsistent edge steps that are not part of Kimberly's intentional stroke character.",
+    "Retain meaningful pressure variation, genuine taper, handwritten asymmetry, intentional joins, counters, and swashes.",
+    "Use smooth quadratic or cubic curves and simplify redundant control points where simplification does not change the visible handwriting.",
+    "Do not thicken the lettering globally, erase fine authentic strokes, round every corner uniformly, or make the wordmark mechanically perfect.",
+    "Render at four-times supersampling or better and derive lossless antialiased 1920x1080 review assets."
+  ],
+  "required_review_artifacts": [
+    "A lossless owner-review PDF presenting B-R2 beside R3A, R3B, and R3C at the same scale on white and midnight-blue backgrounds.",
+    "A dedicated Kimbers-only comparison page and lossless 200-percent crops centered on the repaired e-r-s region.",
+    "An annotated review page that labels the intended e, r, and s positions without drawing over or obscuring the candidate geometry.",
+    "Individual SVG, transparent PNG, stroke-order JSON, white-context PNG, midnight-context PNG, and 200-percent e-r-s inspection crop for each R3 variant.",
+    "A concise change report describing the localized e-r-s replacement, outside-region edge cleanup, source grounding, and any inferred joins."
+  ],
+  "validation_requirements": [
+    "Build the complete R3 set twice with fixed inputs and parameters and require deterministic byte identity where encoding permits it.",
+    "Verify KK-HW-B-R2 and every R1/R2 artifact remain byte-exact and unmodified.",
+    "Privately compare each repaired e-r-s sequence with its Kimberly source occurrence or occurrences for recognizable authorship fidelity.",
+    "At native 100-percent review and lossless 200-percent review, require three visually distinguishable letters e, r, and s with no dry-ink dropout, debris, unintended holes, broken joins, edge chatter, or JPEG contamination.",
+    "Generate an overlay/difference metric against B-R2 proving that material geometry changes are localized to e-r-s and that any outside-region changes are limited to restrained contour cleanup; do not publish raw source imagery.",
+    "Validate SVG geometry, PNG alpha and bounds, stroke JSON, lossless PDF structure, metadata stripping, privacy, expected file set, hashes, dimensions, and repository preservation.",
+    "Delete all temporary private frames, crops, source overlays, and other source-dependent intermediates after validation and confirm none exists under either repository."
+  ],
+  "privacy": {
+    "raw_photo_video_frames_crops_overlays_or_unrelated_handwriting_publication": false,
+    "audio_access_or_processing": false,
+    "absolute_private_path_publication": false,
+    "sanitized_exact_phrase_and_repair_derivatives_only": true
+  },
+  "stop_conditions": [
+    "The target repository state or any protected R1/R2 artifact differs from governing evidence.",
+    "A source-grounded Kimberly e-r-s construction cannot be made legible without redesigning unrelated letters or substituting generic script.",
+    "Any R3 variant still reads as fewer than three letters in the terminal e-r-s sequence.",
+    "Any refinement materially changes K-i-m-b, Kreations, overall composition, or handwriting identity beyond authorized contour cleanup.",
+    "Any determinism, visual, privacy, source-fidelity, lossless-rendering, or preservation validation fails."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/blaine-av-studio-kimbers-kreations-b-r3-ers-refinement-result-20260815",
+    "path": "handoffs/codex/2026-08-15/blAIne_AV_Studio_Kimbers_Kreations_B_R3_ERS_and_Edge_Refinement_Result_2026-08-15.json",
+    "publication": "Create, commit, and normally push this hash-only GACP result branch only.",
+    "required_contents": [
+      "Exact R3 artifacts, sizes, hashes, dimensions, vector and stroke metrics, source-grounding disclosures, and deterministic evidence.",
+      "Native and 200-percent e-r-s visual-QA evidence without raw private imagery.",
+      "Localized-change and outside-region preservation evidence relative to KK-HW-B-R2.",
+      "Complete target, R1, R2, main, privacy, implementation, and protected-archive preservation evidence.",
+      "Confirmation that all R3 artifacts remain untracked, uncommitted, and unpushed in the target repository."
+    ]
+  },
+  "next_owner_gate": "Blaine and Kimberly review R3A, R3B, and R3C and either choose one as the next refinement base, request another bounded adjustment, or reject them. No candidate is selected for implementation, commercial use, target commit, or target push by this authorization."
+}
