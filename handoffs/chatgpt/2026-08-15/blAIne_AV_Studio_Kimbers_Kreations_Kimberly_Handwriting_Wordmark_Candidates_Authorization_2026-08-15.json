@@ -54,7 +54,7 @@
       {
         "role": "Final handwriting reference sheet",
         "upload_name": "2739.jpg",
-        "relative_to_runtime_repository_root": "../kimbers-kreations-private-inputs/2026-08-15/2739.jpg",
+        "relative_to_runtime_repository_root": "../kimbers-kreations-private-inputs/2026-08-15_2739.jpg",
         "bytes": 288045,
         "sha256": "c1a1035d9e265c0d5f07e5870ebfe66d735d9d41ddf16d074983602df829058b",
         "media_type": "image/jpeg",
@@ -63,7 +63,7 @@
       {
         "role": "Writing-process and stroke-order reference",
         "upload_name": "2737.mp4",
-        "relative_to_runtime_repository_root": "../kimbers-kreations-private-inputs/2026-08-15/2737.mp4",
+        "relative_to_runtime_repository_root": "../kimbers-kreations-private-inputs/2026-08-15_2737.mp4",
         "bytes": 129507374,
         "sha256": "611e808e5fefc0b9f09a5dc241ebbd82b8fc894f3b37e7c2e25f2f27475a0327",
         "media_type": "video/mp4",
