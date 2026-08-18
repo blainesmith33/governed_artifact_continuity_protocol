@@ -1,0 +1,103 @@
+{
+  "protocol": "GACP",
+  "result_version": "1.0",
+  "operation_id": "career-applications-backend-bootstrap-closeout-20260818",
+  "created_at": "2026-08-18T23:43:51Z",
+  "status": "PASS",
+  "authorization": {
+    "repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "branch": "gacp/career-applications-backend-bootstrap-closeout-20260818",
+    "handoff_commit": "f29a38f7eb84ed11c40cb6f780999f0201f4e689",
+    "handoff_path": "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Authorization_2026-08-18.json",
+    "handoff_bytes": 8575,
+    "handoff_sha256": "467746bec78ed26388c66def2a0e935e9c9071898f758e50ee23dca10637f67a",
+    "manifest_commit": "1d3b8794d444bbae2336666c1f4ffc8551c49742",
+    "manifest_path": "operations/2026-08-18/career-applications-backend-bootstrap-closeout.json",
+    "handoff_integrity": "PASS",
+    "manifest_validation": "PASS"
+  },
+  "verified_prior_completion": {
+    "ckf_repository": "blainesmith33/career-knowledge-framework",
+    "working_branch": "agent/applications-governance-bootstrap-20260818",
+    "bootstrap_implementation_commit": "fa7ffd5cb302ea1a71b438d0fd30e7ac2cf9006d",
+    "bootstrap_receipt_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "gacp_result_branch": "gacp/career-applications-backend-bootstrap-corrected-result-20260818",
+    "gacp_result_commit": "cb5c9e409582645605f9d937f6dafc1cea2e04e6",
+    "prior_result_status": "PASS"
+  },
+  "target_closeout": {
+    "repository": "blainesmith33/career-knowledge-framework",
+    "local_path": "/run/media/deck/WD5T_ARC/Repositories/career-knowledge-framework",
+    "remote": "origin",
+    "branch": "agent/applications-governance-bootstrap-20260818",
+    "base_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "implementation_commit": "fd9ff6b7f977eff1b28d7d73ef2d332fe22da248",
+    "receipt_commit": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3",
+    "verified_remote_commit": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3",
+    "changed_paths": [
+      "coordination/CURRENT_TASK.md",
+      "evidence/applications-backend-bootstrap.json"
+    ],
+    "runner_receipt_path": "evidence/gacp-applications-backend-closeout-receipt.json",
+    "synchronization": "PASS",
+    "final_worktree": "clean"
+  },
+  "validation": [
+    {
+      "name": "required-governance-and-prior-result-reading",
+      "status": "PASS"
+    },
+    {
+      "name": "repository-identity-start-commit-branch-and-upstream",
+      "status": "PASS"
+    },
+    {
+      "name": "protected-agents-sha256",
+      "status": "PASS"
+    },
+    {
+      "name": "candidate-and-staged-scope",
+      "status": "PASS"
+    },
+    {
+      "name": "json-utf8-final-newline-markdown-and-diff-check",
+      "status": "PASS"
+    },
+    {
+      "name": "credential-secret-transcript-binary-large-file-and-unrelated-change-scan",
+      "status": "PASS"
+    },
+    {
+      "name": "runner-receipt-validation",
+      "status": "PASS"
+    },
+    {
+      "name": "normal-push-and-remote-ref-verification",
+      "status": "PASS"
+    }
+  ],
+  "publication": {
+    "target_branch_status": "published-and-verified",
+    "gacp_result_branch": "gacp/career-applications-backend-bootstrap-closeout-result-20260818",
+    "json_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Result_2026-08-18.json",
+    "markdown_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Result_2026-08-18.md",
+    "gacp_result_commit": "containing-commit"
+  },
+  "exceptions": [],
+  "limitations": [
+    "Final corrected-state review and bootstrap merge acceptance remain owner-facing gates.",
+    "Artifact inventory and the MEL-first accuracy audit require a later governed start authorization.",
+    "The deferred self-service open-source direction does not authorize a visibility change or public release."
+  ],
+  "exclusions_confirmed": {
+    "ckf_main_changed": false,
+    "gacp_main_changed": false,
+    "personal_artifacts_changed_or_migrated": false,
+    "applications_created_or_modified": false,
+    "external_system_or_third_party_action": false,
+    "repository_visibility_changed": false,
+    "open_source_release_published": false,
+    "merge_force_push_history_rewrite_branch_deletion_or_destructive_action": false
+  },
+  "next_gate": "ChatGPT independently retrieves and reviews the corrected CKF branch and this durable close-out result. Blaine then explicitly decides whether to accept and merge the bootstrap into CKF main."
+}
