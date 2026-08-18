@@ -1,0 +1,191 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "governed cross-repository continuation and recoverable media-quarantine instruction",
+  "operation_id": "movie-library-duplicate-quarantine-continuation-20260818",
+  "created_at": "2026-08-18",
+  "owner_authorization": {
+    "source": "Blaine's explicit instructions in ChatGPT on 2026-08-18.",
+    "decisions": [
+      "Resume the existing blainesmith33/movie_library project from its last durable Git state in a fresh local checkout.",
+      "Use GACP as the durable ChatGPT-to-Codex and Codex-to-ChatGPT communication backend.",
+      "Quarantine every confirmed extra duplicate copy while retaining one selected survivor in the active movie library.",
+      "Classify byte-identical extra copies under a safe-to-delete quarantine and byte-different confirmed same-movie extra copies under a keep-for-later quarantine.",
+      "Permanent deletion is not authorized."
+    ]
+  },
+  "repositories": {
+    "target": "blainesmith33/movie_library",
+    "gacp": "blainesmith33/governed_artifact_continuity_protocol"
+  },
+  "authoritative_target_state": {
+    "canonical_branch": "main",
+    "expected_remote": "origin",
+    "last_known_main_commit": "ef5d863482e5ad83cb9e132e8b4fd6e8defb0ccf",
+    "latest_commit_subject": "Require durable checkpointing for long-running analysis",
+    "durable_completed_work": [
+      "Repository scaffolding and read-only scan tooling were committed.",
+      "The authoritative inventory was committed at dc5683d2ba3a2bf475151bf75bc5ddf6006cd3bb.",
+      "The inventory contains 2,536 probable primary movie records representing 6,731,019,618,952 logical bytes.",
+      "Header inspection succeeded for 2,526 records and logged 25 errors.",
+      "Identity verification and proposed canonical naming were committed at bae89dc36c22c14879e44dcf3bf9f95be230ee46.",
+      "Rich metadata enrichment and provisional Jellyfin planning were added.",
+      "Mandatory checkpoint/resume requirements were committed at ef5d863482e5ad83cb9e132e8b4fd6e8defb0ccf."
+    ],
+    "incomplete_or_stale_state": [
+      "coordination/CURRENT_TASK.md still describes TASK-0001 as ready and read-only and must be superseded by this handoff.",
+      "No final coordination/runs/TASK-0001-report.md is present on main.",
+      "No durable exact-duplicate result artifacts are present on main.",
+      "The checkpointed duplicate analyzer implementation and its interruption/resumption tests are not present on main.",
+      "A prior machine-local byte-comparison run was interrupted after approximately 105 GB of reads; no uncommitted or ignored runtime state from that former checkout may be assumed to exist."
+    ],
+    "resume_rule": "Trust current fetched Git evidence. Preserve usable committed inventory and identity results, revalidate them against the current media source, and repeat only missing, invalid, or changed work."
+  },
+  "runtime_bindings": {
+    "target_repository_root": "runtime-repository-root",
+    "requested_local_checkout": "/run/media/deck/WD5T_ARC/Repositories/movie_library",
+    "media_source": "The target repository's configured MOVIE_LIBRARY_ROOT; the prior authoritative value was /run/media/deck/20_TB/media_library/movies/. Verify the actual directly mounted source before any scan or move and stop if unavailable or different without owner authorization.",
+    "quarantine_root": "Resolve as a sibling of MOVIE_LIBRARY_ROOT named movie_quarantine, on the same filesystem as the active movie library.",
+    "quarantine_classes": {
+      "safe_to_delete": "movie_quarantine/safe-to-delete",
+      "keep_for_later": "movie_quarantine/keep-for-later"
+    }
+  },
+  "required_bootstrap": [
+    "Verify the target and GACP repository identities, remotes, current branches, upstreams, fetched state, and worktree/index condition.",
+    "Read GACP AGENTS.md, GACP_File_First_Governed_Handoff_Workflow.md, docs/GACP_Codex_Execution_Adapter.md, and this handoff completely.",
+    "Read the target repository README.md, coordination/CURRENT_TASK.md, complete TASK-0001 specification, policies, committed reports, schemas, and scripts completely.",
+    "Inspect the current Git history and committed artifacts instead of asking the owner to reconstruct prior work.",
+    "Use the GACP Codex execution adapter when available and do not treat technical permissions as expanded owner authority."
+  ],
+  "duplicate_classification": {
+    "exact_byte_duplicate": {
+      "requirements": [
+        "same logical byte size",
+        "same SHA-256",
+        "successful deterministic chunked byte-for-byte comparison",
+        "source identity revalidated immediately before quarantine"
+      ],
+      "active_library_action": "Select and retain exactly one conservative survivor in the active library.",
+      "quarantine_action": "Move every other complete extra copy to safe-to-delete.",
+      "deletion_status": "Classification only; no automatic or permanent deletion.",
+      "hard_links": "Report hard-linked duplicate paths separately, preserve one active path, quarantine extra confirmed paths if safe, and never claim recoverable physical space where none would be recovered."
+    },
+    "byte_different_same_movie": {
+      "requirements": [
+        "different bytes or hash",
+        "same movie identity verified by stable provider ID or strong title/year/runtime/edition evidence",
+        "quality, edition, language, cut, and completeness evaluated",
+        "source identity revalidated immediately before quarantine"
+      ],
+      "active_library_action": "Retain the preferred complete copy in the active library using documented deterministic quality and completeness criteria.",
+      "quarantine_action": "Move other confirmed same-movie versions to keep-for-later, preserving the ability to restore or reconsider them.",
+      "ambiguous_cases": "Do not quarantine suspected matches whose identity or survivor choice remains materially ambiguous; place them in manual review and report why confirmation is incomplete."
+    }
+  },
+  "quarantine_safety_contract": [
+    "Implement and test checkpointed duplicate analysis before resuming real long-running hashing or comparison.",
+    "Persist atomic checkpoints after each completed pair/group and at most every 60 seconds or 1 GiB of verified comparison work, including verified byte offsets for active pairs.",
+    "Produce a complete dry-run quarantine manifest before moving anything.",
+    "The manifest must record operation ID, class, inventory IDs, source-relative path, absolute runtime-resolved source, destination-relative path, size, expected mtime/inode/device where available, SHA-256 for exact duplicates, byte-comparison result, movie identity evidence, selected survivor, reason, associated sidecars, and rollback destination.",
+    "Validate that the quarantine root and source are on the same filesystem. Use atomic rename moves only; do not fall back to copy-and-delete.",
+    "Never overwrite or merge with an existing destination. Use deterministic collision-free paths preserving the original relative structure and inventory identity.",
+    "Move a whole movie folder only when it contains one confirmed movie unit and no unrelated content. Otherwise move only the confirmed media and reliably associated sidecars.",
+    "Preserve associated subtitles, NFO files, artwork, and other sidecars with the quarantined copy when their relationship is reliable; leave ambiguous sidecars in place and report them.",
+    "Write and fsync an append-only transaction journal after every move. Each entry must be sufficient for deterministic rollback.",
+    "Provide and test a rollback command before the first real move.",
+    "Handle interruption safely: never record a move as complete until the filesystem state is verified and durably journaled; reconcile source and destination on resume.",
+    "After execution, verify every manifest row, verify all active survivors remain readable, verify no unlisted path moved, and reconcile counts and bytes.",
+    "Do not change permissions, ownership, timestamps beyond unavoidable filesystem rename semantics, container bytes, embedded metadata, or active survivor names in this phase."
+  ],
+  "authorized_target_work": [
+    "Normal clone/fetch and fast-forward-only synchronization of the target main branch.",
+    "Read-only inspection and revalidation of committed inventory and identity artifacts.",
+    "Implementation and testing of checkpointed duplicate analysis.",
+    "Creation of a superseding target task record and correction of coordination/CURRENT_TASK.md.",
+    "Creation of duplicate candidates, exact-duplicate groups, distinct-version groups, survivor decisions, manual-review queues, quarantine manifests, reports, schemas, scripts, rollback tooling, and durable run records.",
+    "Intentional scoped commits and normal pushes to target main after checking staged files for media, secrets, unexpected large files, and unrelated changes.",
+    "Execution of the recoverable quarantine exactly according to the validated manifest and safety contract.",
+    "Creation, commit, and normal push of the named durable GACP result branch and result artifact."
+  ],
+  "publication_authorization": {
+    "target_scoped_commits_and_normal_push_to_main": true,
+    "target_force_push_or_history_rewrite": false,
+    "target_media_or_quarantine_content_in_git": false,
+    "gacp_result_branch_create_commit_and_normal_push": true,
+    "gacp_main_merge": false,
+    "permanent_deletion": false,
+    "active_library_bulk_rename": false,
+    "metadata_embedding_or_sidecar_generation_in_active_library": false,
+    "jellyfin_installation_or_configuration": false
+  },
+  "required_target_artifacts": [
+    "coordination/tasks/TASK-0001A-resume-and-quarantine-duplicates.md",
+    "coordination/runs/TASK-0001A-report.md",
+    "coordination/CURRENT_TASK.md",
+    "config/duplicate_policy.md",
+    "config/quarantine_policy.md",
+    "analysis/duplicate_candidates.csv",
+    "analysis/exact_duplicate_hashes.csv",
+    "analysis/exact_duplicate_groups.json",
+    "analysis/same_movie_distinct_versions.csv",
+    "analysis/manual_duplicate_review.csv",
+    "plans/duplicate_quarantine_manifest.csv",
+    "plans/duplicate_quarantine_manifest.json",
+    "reports/duplicate_quarantine_report.md",
+    "logs/duplicate_quarantine_journal.jsonl",
+    "schemas/duplicate_quarantine_manifest.schema.json",
+    "scripts/analyze_duplicates.py",
+    "scripts/quarantine_duplicates.py",
+    "scripts/rollback_quarantine.py",
+    "automated interruption/resumption, dry-run, collision, journal, and rollback tests"
+  ],
+  "validation_requirements": [
+    "Prove interrupted and uninterrupted duplicate-analysis fixture runs produce identical final results.",
+    "Prove a deliberate interruption during quarantine can resume without a duplicate move, overwrite, missing journal record, or data loss.",
+    "Prove rollback fixtures restore original paths and bytes.",
+    "Run target repository tests and git diff --check.",
+    "Record exact counts and bytes for active survivors, safe-to-delete items, keep-for-later items, hard links, manual-review items, errors, and blocked items.",
+    "Verify target local and origin/main commit identity after publication.",
+    "Verify the GACP result branch and result artifact are published and retrievable."
+  ],
+  "stop_conditions": [
+    "The fetched target history is not a safe descendant of the expected durable state and cannot be reconciled without rewriting history.",
+    "The configured media source is unavailable, not directly mounted, unreadable, or differs materially from the prior authoritative source without owner authorization.",
+    "The quarantine destination is not on the same filesystem as the source.",
+    "A source file changed after analysis or does not match the manifest immediately before its move.",
+    "The selected active survivor is missing, unreadable, incomplete, or materially ambiguous.",
+    "A destination collision or unrelated mixed-folder content cannot be resolved deterministically without risk.",
+    "Checkpoint, dry-run, interruption, journal, rollback, or repository tests fail.",
+    "Any operation would permanently delete media, overwrite content, modify media bytes, rename active survivors, or exceed this handoff.",
+    "Unexpected sensitive content, secrets, media files, or large machine-local datasets would be committed.",
+    "Any force push, history rewrite, or unapproved GACP main merge would be required."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/movie-library-duplicate-quarantine-continuation-result-20260818",
+    "path": "handoffs/codex/2026-08-18/Movie_Library_Duplicate_Quarantine_Continuation_Result_2026-08-18.json",
+    "required_contents": [
+      "Verified target and GACP repository identities, branches, remotes, fetched baselines, and final synchronization.",
+      "Exact target commits created and pushed.",
+      "Inventory revalidation results and explanation of reused versus repeated work.",
+      "Checkpoint/resume implementation and test evidence.",
+      "Exact duplicate, distinct-version, survivor, hard-link, and manual-review counts and bytes.",
+      "Quarantine destination identity and same-filesystem proof.",
+      "Manifest, journal, rollback, interruption/resume, and post-execution verification evidence.",
+      "Counts and bytes moved into safe-to-delete and keep-for-later.",
+      "Confirmation that no permanent deletion, active-library bulk rename, media-byte modification, metadata embedding, sidecar generation, or Jellyfin installation occurred.",
+      "Exceptions, blockers, and the next owner review gate."
+    ]
+  },
+  "exclusions": [
+    "No permanent deletion or trash emptying.",
+    "No deletion of anything from safe-to-delete without a later explicit owner instruction.",
+    "No quarantine of merely suspected or ambiguous same-movie matches.",
+    "No copy-and-delete fallback across filesystems.",
+    "No overwrite, collision merge, media conversion, transcoding, remuxing, or embedded metadata change.",
+    "No active-library naming normalization or bulk rename in this phase.",
+    "No Jellyfin installation, configuration, exposure, or media write access.",
+    "No publication of media, provider caches, credentials, raw transcripts, private local configuration, or machine-local runtime databases."
+  ],
+  "next_gate": "ChatGPT retrieves and independently reviews the target repository results and the durable GACP result. Blaine then reviews the quarantine report. Permanent deletion remains a separate explicit owner gate."
+}
