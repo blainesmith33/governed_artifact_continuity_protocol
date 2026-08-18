@@ -1,0 +1,154 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "owner-authorized governed cross-repository Applications backend bootstrap",
+  "operation_id": "career-applications-backend-bootstrap-20260818",
+  "created_at": "2026-08-18",
+  "owner_authorization": {
+    "source": "Blaine's explicit ChatGPT instructions on 2026-08-18 to use GACP for a Git backend for new application work, use blainesmith33/career-knowledge-framework, clone it locally, and permit personal and application content in the private repository.",
+    "authorized_phase": "Create the isolated CKF Applications bootstrap branch, clone and verify it locally, add the minimum GACP-aware project coordination and Applications structure, commit and normally push the scoped bootstrap, and publish a durable GACP result.",
+    "private_repository_content": "Blaine explicitly stated that the CKF repository is private and that personal, career, and application content may exist in Git. No separate local-only privacy restriction applies to this operation.",
+    "publication": "Scoped commits and normal pushes are authorized only on the named CKF working branch. The governed handoff may be published only on the named GACP handoff branch. Codex results may be published only on the named GACP result branch.",
+    "prohibited_authority": "No merge to CKF main or GACP main, force push, history rewrite, branch deletion, destructive action, external application submission, email, or third-party disclosure is authorized."
+  },
+  "repositories": {
+    "target": {
+      "project": "Applications using the Career Knowledge Framework",
+      "repository": "blainesmith33/career-knowledge-framework",
+      "local_path": "/run/media/deck/WD5T_ARC/Repositories/career-knowledge-framework",
+      "canonical_branch": "main",
+      "baseline_commit": "a8f0cfc0df5902364e53c73ead0240ae75e69001",
+      "working_branch": "agent/applications-governance-bootstrap-20260818",
+      "expected_remote": "origin",
+      "source_of_truth": "CKF methodology, Blaine's authoritative career artifacts, application sources, analysis, drafts, generated deliverables, and application history."
+    },
+    "gacp": {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "local_path": "/run/media/deck/WD5T_ARC/Repositories/governed_artifact_continuity_protocol",
+      "handoff_branch": "gacp/career-applications-backend-bootstrap-20260818",
+      "baseline_commit": "c9af9916ee1c9c409b1399e6aabab508a27cbaeb",
+      "operation_manifest": "operations/2026-08-18/career-applications-backend-bootstrap.json",
+      "result_branch": "gacp/career-applications-backend-bootstrap-result-20260818",
+      "source_of_truth": "Durable authorization, handoff, prompt receipt, exception, evidence, result, and continuation communication between ChatGPT and Codex."
+    }
+  },
+  "required_bootstrap": [
+    "Verify the target and GACP repository identities, remotes, branches, upstreams, fetched commit state, divergence, index, worktree, and protected or untracked paths.",
+    "Read GACP AGENTS.md, GACP_File_First_Governed_Handoff_Workflow.md, docs/GACP_Codex_Execution_Adapter.md, this handoff, and its operation manifest completely.",
+    "Verify this handoff's exact bytes and SHA-256 against the operation manifest.",
+    "Read CKF README.md, GETTING_STARTED.md, its charter, governance, methodology, artifact relationships, all four core framework specifications, and all four artifact templates completely.",
+    "Use the GACP Codex profile if installed and verified.",
+    "Treat this Git artifact, not pasted chat, as the substantive Codex instruction.",
+    "Stop on any repository identity, hash, branch, authorization, sensitivity, path, ownership, unexpected-content, or scope mismatch."
+  ],
+  "clone_and_synchronization": {
+    "target_rule": "If /run/media/deck/WD5T_ARC/Repositories/career-knowledge-framework is absent, clone the private target repository there and check out the named working branch. If it is already the correct clone, fetch without merging and check out the named working branch. If the path exists but is not the expected repository, or contains unexpected work, do not overwrite, reset, clean, stash, move, or delete it; stop and report the exact state.",
+    "gacp_rule": "Use the existing GACP checkout at the named path, fetch without merging, and retrieve the exact handoff branch, handoff path, and operation manifest.",
+    "expected_target_state": "The working branch must start exactly at a8f0cfc0df5902364e53c73ead0240ae75e69001 unless the owner-facing coordinator publishes a corrected governed baseline before execution."
+  },
+  "ckf_required_reading": [
+    "README.md",
+    "GETTING_STARTED.md",
+    "docs/charters/ckf_project_charter_v1.md",
+    "docs/governance/ckf_governance_rules_v1.md",
+    "docs/methodology/ckf_methodology_v1.md",
+    "docs/artifacts/artifact_relationships_v1.md",
+    "framework/MEL/README.md",
+    "framework/CPIL/README.md",
+    "framework/CCA/README.md",
+    "framework/RGF/README.md",
+    "templates/MEL_template.md",
+    "templates/CPIL_template.md",
+    "templates/CCA_template.md",
+    "templates/RGF_template.md"
+  ],
+  "authorized_target_paths": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "coordination/CURRENT_TASK.md",
+    "coordination/PROMPT_RECEIPT.json",
+    "governance/GACP_APPLICATIONS_WORKFLOW.md",
+    "governance/APPLICATION_ARTIFACT_POLICY.md",
+    "evidence/applications-backend-bootstrap.json",
+    "personal/README.md",
+    "personal/authoritative/.gitkeep",
+    "applications/README.md",
+    "applications/active/.gitkeep",
+    "applications/archive/.gitkeep",
+    "applications/templates/application_record.template.md"
+  ],
+  "target_structure_and_authority": {
+    "personal_authoritative": "personal/authoritative/ owns Blaine's governed personal MEL, CPIL, CCA, RGF, evidence indexes, and later approved successors. The exact artifact authority chain remains CKF-governed.",
+    "applications_active": "applications/active/ owns in-progress opportunity records, source job descriptions, fit analysis, resume variants, cover letters, submission records, and follow-up state.",
+    "applications_archive": "applications/archive/ owns closed, withdrawn, rejected, accepted, or otherwise completed opportunity workspaces without erasing their history.",
+    "framework_boundary": "Existing CKF framework specifications and templates remain the methodology authority. Personal instances and application outputs must not silently modify framework definitions.",
+    "gacp_boundary": "GACP owns cross-agent authorization and continuity records. CKF owns substantive career and application artifacts. GACP references CKF artifacts and commits instead of becoming a competing store for their canonical contents.",
+    "application_record": "The template must define stable application ID, employer, role, source, capture date, job description path, governing CKF artifact versions, analysis status, output paths, submission state, follow-up state, decisions, evidence, and provenance without inventing facts.",
+    "authority_updates": "A job-specific presentation artifact may be derived from the current authoritative chain, but it may not silently rewrite MEL, CPIL, CCA, or RGF. New evidence or corrected history must enter through the applicable upstream governance process."
+  },
+  "required_coordination_and_evidence": {
+    "prompt_receipt": "coordination/PROMPT_RECEIPT.json must record protocol, operation ID, GACP repository, handoff branch, resolved handoff commit, handoff path, manifest path, verified SHA-256, retrieval timestamp, and status without reproducing the full handoff.",
+    "current_task": "coordination/CURRENT_TASK.md must point to the exact GACP handoff branch, resolved commit, handoff path, operation manifest, target working branch, current phase, completed state, and next gate.",
+    "bootstrap_evidence": "evidence/applications-backend-bootstrap.json must record target and GACP identities, branches, baselines, created paths, validation, publication state, exceptions, and next gate. Do not include credentials, tokens, private keys, raw transcripts, or machine-local secrets."
+  },
+  "authorized_actions": [
+    "Create the named CKF working branch from the exact baseline if it does not already exist.",
+    "Clone or fetch and check out the named target working branch at the authorized local path.",
+    "Read the named CKF and GACP artifacts.",
+    "Create or update only the authorized target paths required for the Applications backend bootstrap.",
+    "Create one or more intentional scoped target commits and normally push only the named target working branch.",
+    "Create, commit, and normally push the JSON and Markdown GACP results only on the named result branch."
+  ],
+  "validation_requirements": [
+    "Verify target origin URL, working branch, baseline ancestry, upstream, index, and worktree before and after execution.",
+    "Verify every changed and committed target path is within the authorized target path list.",
+    "Validate JSON syntax, UTF-8, final newline, Markdown readability, and git diff --check.",
+    "Review the complete target diff and staged file list before publication.",
+    "Scan staged files for credentials, tokens, private keys, raw transcripts, unexpected binary or large files, and unrelated changes.",
+    "Verify target local HEAD and remote working-branch commit identity after normal push.",
+    "Verify GACP result branch and both result artifacts are published and retrievable.",
+    "Confirm target main and GACP main remain unchanged."
+  ],
+  "stop_conditions": [
+    "The target clone is not on the named working branch at the baseline commit or a verified safe descendant.",
+    "Either remote identity differs from the named repository.",
+    "Unexpected local changes, protected data, or unrelated content would be overwritten or published.",
+    "A required GACP input is missing or its hash does not match.",
+    "A requested bootstrap file requires a new CKF architectural decision beyond the authority and separation rules already defined by the repository.",
+    "Any credential, token, private key, raw transcript, or execution-environment secret would be committed.",
+    "Validation fails or publication would exceed the named branches and paths.",
+    "A merge, force push, history rewrite, branch deletion, external application action, or destructive operation would be required."
+  ],
+  "durable_result": {
+    "gacp_branch": "gacp/career-applications-backend-bootstrap-result-20260818",
+    "json_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Result_2026-08-18.json",
+    "markdown_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Result_2026-08-18.md",
+    "required_contents": [
+      "PASS, BLOCKED, or FAIL.",
+      "Verified GACP handoff branch, commit, artifact path, manifest path, and SHA-256.",
+      "Verified CKF repository, branch, baseline, remote, local checkout path, synchronization, and final commit.",
+      "Exact created and changed path list.",
+      "Validation and publication evidence.",
+      "Exceptions, limitations, and the next owner gate.",
+      "Confirmation that neither main branch changed and no external application was submitted."
+    ]
+  },
+  "exclusions": [
+    "No merge to CKF main or GACP main.",
+    "No force push, history rewrite, branch deletion, reset, clean, stash, or destructive filesystem action.",
+    "No external job application submission, email, message, calendar action, or third-party account interaction.",
+    "No credential, token, private key, raw transcript, or machine-local secret publication.",
+    "No migration or rewriting of existing personal MEL, CPIL, CCA, RGF, resume, or application content during this bootstrap unless already present and required only for non-mutating compatibility inspection.",
+    "No changes outside the authorized target paths and named GACP result paths."
+  ],
+  "operation_order": [
+    "Verify and retrieve the GACP handoff and manifest.",
+    "Clone or safely synchronize CKF on the pre-created working branch and read its governing artifacts completely.",
+    "Create the bounded Applications backend governance, coordination, evidence, and directory structure.",
+    "Validate, commit, and normally push the authorized target changes on the working branch.",
+    "Publish the durable JSON and Markdown results on the named GACP result branch.",
+    "Stop for ChatGPT independent review and Blaine's acceptance before migrating personal authority artifacts or producing the first governed application."
+  ],
+  "next_gate": "ChatGPT retrieves the target branch and durable GACP result directly from Git, independently assesses the implementation, and summarizes it for Blaine. Owner acceptance is required before merge to CKF main, personal artifact migration, or the first governed application."
+}
