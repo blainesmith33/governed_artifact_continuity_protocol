@@ -45,10 +45,10 @@
     "target_repository_root": "runtime-repository-root",
     "requested_local_checkout": "/run/media/deck/WD5T_ARC/Repositories/movie_library",
     "media_source": "The target repository's configured MOVIE_LIBRARY_ROOT; the prior authoritative value was /run/media/deck/20_TB/media_library/movies/. Verify the actual directly mounted source before any scan or move and stop if unavailable or different without owner authorization.",
-    "quarantine_root": "Resolve as a sibling of MOVIE_LIBRARY_ROOT named movie_quarantine, on the same filesystem as the active movie library.",
+    "quarantine_root": "/run/media/deck/20_TB/media_library/Quarantine/",
     "quarantine_classes": {
-      "safe_to_delete": "movie_quarantine/safe-to-delete",
-      "keep_for_later": "movie_quarantine/keep-for-later"
+      "safe_to_delete": "Use the existing owner-created safe-to-delete class directory under /run/media/deck/20_TB/media_library/Quarantine/. Detect and record its exact existing basename; do not create a parallel spelling variant.",
+      "keep_for_later": "Use the existing owner-created keep-for-later class directory under /run/media/deck/20_TB/media_library/Quarantine/. Detect and record its exact existing basename; do not create a parallel spelling variant."
     }
   },
   "required_bootstrap": [
@@ -87,8 +87,9 @@
     "Implement and test checkpointed duplicate analysis before resuming real long-running hashing or comparison.",
     "Persist atomic checkpoints after each completed pair/group and at most every 60 seconds or 1 GiB of verified comparison work, including verified byte offsets for active pairs.",
     "Produce a complete dry-run quarantine manifest before moving anything.",
+    "Treat /run/media/deck/20_TB/media_library/Quarantine/ as the owner-created authoritative quarantine root. Inventory its existing class directories and contents before use; preserve all pre-existing contents and stop on any class ambiguity or destination collision.",
     "The manifest must record operation ID, class, inventory IDs, source-relative path, absolute runtime-resolved source, destination-relative path, size, expected mtime/inode/device where available, SHA-256 for exact duplicates, byte-comparison result, movie identity evidence, selected survivor, reason, associated sidecars, and rollback destination.",
-    "Validate that the quarantine root and source are on the same filesystem. Use atomic rename moves only; do not fall back to copy-and-delete.",
+    "Validate that /run/media/deck/20_TB/media_library/Quarantine/ and the active movie source are on the same filesystem. Use atomic rename moves only; do not fall back to copy-and-delete.",
     "Never overwrite or merge with an existing destination. Use deterministic collision-free paths preserving the original relative structure and inventory identity.",
     "Move a whole movie folder only when it contains one confirmed movie unit and no unrelated content. Otherwise move only the confirmed media and reliably associated sidecars.",
     "Preserve associated subtitles, NFO files, artwork, and other sidecars with the quarantined copy when their relationship is reliable; leave ambiguous sidecars in place and report them.",
@@ -152,7 +153,7 @@
   "stop_conditions": [
     "The fetched target history is not a safe descendant of the expected durable state and cannot be reconciled without rewriting history.",
     "The configured media source is unavailable, not directly mounted, unreadable, or differs materially from the prior authoritative source without owner authorization.",
-    "The quarantine destination is not on the same filesystem as the source.",
+    "The owner-created quarantine root /run/media/deck/20_TB/media_library/Quarantine/ is unavailable, unreadable, unexpectedly structured, or not on the same filesystem as the source.",
     "A source file changed after analysis or does not match the manifest immediately before its move.",
     "The selected active survivor is missing, unreadable, incomplete, or materially ambiguous.",
     "A destination collision or unrelated mixed-folder content cannot be resolved deterministically without risk.",
