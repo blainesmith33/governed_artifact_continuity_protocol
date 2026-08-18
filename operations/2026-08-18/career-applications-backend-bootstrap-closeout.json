@@ -1,0 +1,127 @@
+{
+  "protocol": "GACP",
+  "manifest_version": "1.0",
+  "operation_id": "career-applications-backend-bootstrap-closeout-20260818",
+  "created_at": "2026-08-18T23:38:50.082Z",
+  "source_environment": "ChatGPT governed handoff at GACP commit f29a38f7eb84ed11c40cb6f780999f0201f4e689",
+  "destination": {
+    "project": "Applications using the Career Knowledge Framework",
+    "repository": "blainesmith33/career-knowledge-framework",
+    "local_path": "runtime-repository-root",
+    "remote": "origin",
+    "branch": "agent/applications-governance-bootstrap-20260818",
+    "upstream": "origin/agent/applications-governance-bootstrap-20260818"
+  },
+  "scope": {
+    "allowed_actions": [
+      "inspect",
+      "validate",
+      "generate",
+      "write",
+      "stage",
+      "commit",
+      "push"
+    ],
+    "allowed_paths": [
+      "AGENTS.md",
+      "coordination/CURRENT_TASK.md",
+      "evidence/applications-backend-bootstrap.json",
+      "evidence/gacp-applications-backend-closeout-receipt.json"
+    ],
+    "candidate_paths": [
+      "coordination/CURRENT_TASK.md",
+      "evidence/applications-backend-bootstrap.json"
+    ],
+    "excluded_paths": [
+      ".gitignore",
+      "README.md",
+      "GETTING_STARTED.md",
+      "framework",
+      "templates",
+      "schemas",
+      "tools",
+      "applications",
+      "personal",
+      "governance",
+      "coordination/PROMPT_RECEIPT.json",
+      "evidence/gacp-applications-backend-receipt.json"
+    ],
+    "base_commit": "a118047952e5f2afad8a88afc0cc2186320fd849"
+  },
+  "execution": {
+    "commit_message": "Close Applications backend bootstrap state",
+    "receipt_commit_message": "Record Applications backend close-out receipt",
+    "require_candidate_changes": true,
+    "ready_for_real_migration": false
+  },
+  "artifacts": [
+    {
+      "path": "AGENTS.md",
+      "role": "protected CKF agent-governance baseline for the close-out operation",
+      "integration_mode": "exact-content",
+      "destination_path": "AGENTS.md",
+      "media_type": "text/markdown",
+      "bytes": 2785,
+      "sha256": "fa63492cc3e2dea0ac406430970e07f5d8ca0182ea91179967ab7fc465c5557e",
+      "approval_status": "approved-existing-baseline",
+      "approval_reference": "CKF working-branch commit a118047952e5f2afad8a88afc0cc2186320fd849",
+      "dependencies": [
+        "GACP AGENTS.md",
+        "GACP_File_First_Governed_Handoff_Workflow.md",
+        "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Authorization_2026-08-18.json"
+      ]
+    }
+  ],
+  "sensitivity": {
+    "classification": "private",
+    "public_repository": false,
+    "publication_authorized": true
+  },
+  "validation": {
+    "require_clean_tracked": true,
+    "allow_untracked_paths": [],
+    "protected_files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "fa63492cc3e2dea0ac406430970e07f5d8ca0182ea91179967ab7fc465c5557e"
+      }
+    ]
+  },
+  "authorization": {
+    "start_authorized": true,
+    "authorized_by": "owner",
+    "approval_reference": "Blaine Smith explicitly authorized the bootstrap close-out correction in ChatGPT on 2026-08-18; preserved at GACP commit f29a38f7eb84ed11c40cb6f780999f0201f4e689",
+    "current_gate": "acceptance"
+  },
+  "result": {
+    "receipt_path": "evidence/gacp-applications-backend-closeout-receipt.json"
+  },
+  "external_governed_inputs": [
+    {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "branch": "gacp/career-applications-backend-bootstrap-closeout-20260818",
+      "commit": "f29a38f7eb84ed11c40cb6f780999f0201f4e689",
+      "path": "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Authorization_2026-08-18.json",
+      "role": "owner-authorized governed close-out instruction",
+      "media_type": "application/json",
+      "bytes": 8575,
+      "sha256": "467746bec78ed26388c66def2a0e935e9c9071898f758e50ee23dca10637f67a",
+      "approval_status": "approved"
+    },
+    {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "branch": "gacp/career-applications-backend-bootstrap-corrected-result-20260818",
+      "commit": "cb5c9e409582645605f9d937f6dafc1cea2e04e6",
+      "path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Corrected_Result_2026-08-18.json",
+      "role": "verified prior bootstrap result",
+      "media_type": "application/json",
+      "approval_status": "reviewed-input"
+    }
+  ],
+  "closes_operation": "career-applications-backend-bootstrap-corrected-20260818",
+  "durable_result": {
+    "branch": "gacp/career-applications-backend-bootstrap-closeout-result-20260818",
+    "json_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Result_2026-08-18.json",
+    "markdown_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Result_2026-08-18.md"
+  }
+}
