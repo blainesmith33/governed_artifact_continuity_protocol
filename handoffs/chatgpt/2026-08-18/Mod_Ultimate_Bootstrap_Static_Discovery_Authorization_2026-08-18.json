@@ -1,0 +1,191 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "artifact_class": "owner-authorized governed cross-repository bootstrap and read-only static-discovery instruction",
+  "operation_id": "mod-ultimate-bootstrap-static-discovery-20260818",
+  "created_at": "2026-08-18",
+  "owner_authorization": {
+    "source": "Blaine's explicit ChatGPT instructions on 2026-08-18 to create mod_ultimate, govern the work through GACP, use Git/GACP for ChatGPT-to-Codex and Codex-to-ChatGPT communication, bootstrap documentation, and inspect the functioning reference systems without modifying them.",
+    "authorized_phase": "Initialize the project from the ChatGPT-created bootstrap commit, create project documentation and evidence records, and perform bounded read-only static inspection of the functioning Vanilla, Worgoblin, ARAC, and Faction Free reference deployments.",
+    "publication": "Scoped documentation commits and normal pushes are authorized only on the named mod_ultimate working branch. A durable Codex result commit and normal push are authorized only on the named GACP result branch.",
+    "prohibited_authority": "No implementation, database mutation, service action, DBC/client modification, reference-repository change, merge to either main branch, force push, history rewrite, or destructive action is authorized."
+  },
+  "repositories": {
+    "target": {
+      "repository": "blainesmith33/mod_ultimate",
+      "local_path": "/run/media/deck/WD5T_ARC/Repositories/mod_ultimate",
+      "canonical_branch": "main",
+      "bootstrap_commit": "3fad212efba8cf5c9b26fc2e982755160e91ee3f",
+      "working_branch": "agent/ultimate-bootstrap-static-discovery-20260818",
+      "expected_remote": "origin",
+      "source_of_truth": "Project requirements, evidence, design, and future implementation."
+    },
+    "gacp": {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "local_path": "/run/media/deck/WD5T_ARC/Repositories/governed_artifact_continuity_protocol",
+      "handoff_branch": "gacp/mod-ultimate-bootstrap-static-discovery-20260818",
+      "baseline_commit": "c9af9916ee1c9c409b1399e6aabab508a27cbaeb",
+      "result_branch": "gacp/mod-ultimate-bootstrap-static-discovery-result-20260818",
+      "source_of_truth": "Durable governance, authorization, handoff, receipt, exception, and result communication."
+    }
+  },
+  "authoritative_bootstrap_state": {
+    "target_remote": "The previously empty private target repository now has a ChatGPT-created README bootstrap commit and a pre-created isolated working branch.",
+    "target_local": "The earlier local path was a non-Git directory containing empty protected placeholders. It is not authoritative. Before Codex resumes, the operator must replace that non-worktree path with a real clone of the named working branch while preserving the old directory as a recoverable backup.",
+    "gacp": "The governed handoff and operation manifest are published on the named isolated GACP handoff branch. GACP main is not modified by this operation."
+  },
+  "required_bootstrap": [
+    "Operate from the real clone at /run/media/deck/WD5T_ARC/Repositories/mod_ultimate on branch agent/ultimate-bootstrap-static-discovery-20260818.",
+    "Fetch the GACP repository without merging and retrieve this exact handoff plus operations/2026-08-18/mod-ultimate-bootstrap-static-discovery.json from branch gacp/mod-ultimate-bootstrap-static-discovery-20260818.",
+    "Verify both repositories' identities, remotes, branches, upstreams, fetched commit state, divergence, index, worktree, and protected/untracked paths.",
+    "Read GACP AGENTS.md, GACP_File_First_Governed_Handoff_Workflow.md, docs/GACP_Codex_Execution_Adapter.md, this handoff, and its operation manifest completely.",
+    "Verify the handoff bytes and SHA-256 against the operation manifest.",
+    "Read target README.md and any applicable target AGENTS.md completely.",
+    "Treat this Git artifact, not chat text, as the substantive Codex instruction.",
+    "Stop on any repository identity, commit, branch, upstream, hash, cleanliness, authorization, sensitivity, or scope mismatch."
+  ],
+  "project_purpose": {
+    "summary": "blAIne Ultimate is an original unified AzerothCore module and supporting integration package. It will reimplement the proven behavior of the functioning Worgoblin, ARAC, and Faction Free systems as one coherent project instead of stacking them as dependencies.",
+    "required_capabilities": [
+      "Functional playable Worgen and Goblins.",
+      "All supported race/class combinations demonstrated by the functioning ARAC reference realm.",
+      "Cross-faction cooperation for groups, raids, guilds, chat, mail, trade, friends, invitations, queues, and cooperative play.",
+      "Open questing and independently earned real reputation across major Horde and Alliance factions.",
+      "Preserved world faction identity, explicit local hostility, scripted enemies, and quest-target attackability."
+    ],
+    "faction_and_reputation_rule": [
+      "Player cooperation is architecturally separate from NPC allegiance, team identity, quest eligibility, reputation, and hostility.",
+      "An Orc entering Stormwind begins Neutral with Stormwind, not Hostile and not automatically Friendly.",
+      "Stormwind guards and ordinary eligible NPCs do not attack the Orc merely because of race or original team.",
+      "The Orc can accept the same eligible Stormwind quests and receives the same actual Stormwind reputation rewards as a normally eligible Dwarf.",
+      "Reputation uses AzerothCore's real faction reputation system and progresses independently for each character and faction.",
+      "Explicitly hostile local factions, camps, scripted enemies, and quest targets remain Hostile and attackable.",
+      "Alliance- or Horde-associated creature models are not made universally friendly from broad association alone."
+    ]
+  },
+  "static_discovery_scope": {
+    "reference_root": "/home/deck/Azerothcore/",
+    "references": [
+      "Vanilla",
+      "Worgoblin (including possible filesystem spelling wargoblin)",
+      "ARAC",
+      "Faction Free"
+    ],
+    "rule": "Determine actual paths from bounded evidence. Use Vanilla as the baseline for each modified reference. Do not assume names beyond search hints.",
+    "inventory": [
+      "AzerothCore commits, branches, remotes, divergence, and worktree state.",
+      "Module repositories, commits, source layouts, registered hooks, configuration, and CMake/build integration.",
+      "Direct core modifications or patch sets.",
+      "SQL installation and migration files and evident world/characters/auth dependencies.",
+      "Realm configuration differences relevant to behavior, with secrets redacted.",
+      "Docker, service, image, and deployment definitions.",
+      "Realm-specific DBC overlays and client-side data or patch requirements.",
+      "Installation ordering assumptions, logs, build records, and validation evidence.",
+      "Feature overlap and conflicts among Worgoblin, ARAC, and Faction Free.",
+      "Code or data affecting team identity, player cooperation, NPC reaction, quest eligibility, reputation, race/class availability, character creation, and starting data."
+    ],
+    "classification": [
+      "Proven evidence",
+      "Reasoned inference",
+      "Unknown requiring runtime validation"
+    ],
+    "implementation_origin_categories": [
+      "Module hooks",
+      "Direct core changes",
+      "SQL/database content",
+      "DBC/client data",
+      "Configuration",
+      "Scripts",
+      "Deployment ordering",
+      "Combination"
+    ]
+  },
+  "authorized_target_paths": [
+    "README.md",
+    "coordination/CURRENT_TASK.md",
+    "docs/ULTIMATE-REQUIREMENTS.md",
+    "docs/REFERENCE-INVENTORY.md",
+    "docs/FEATURE-COMPATIBILITY-MATRIX.md",
+    "docs/FACTION-AND-REPUTATION-MODEL.md",
+    "docs/RUNTIME-VALIDATION-BACKLOG.md",
+    "evidence/static-inspection-manifest.json"
+  ],
+  "required_deliverables": {
+    "project": [
+      "README.md updated only if necessary to link governed project artifacts.",
+      "coordination/CURRENT_TASK.md pointing to this exact GACP handoff branch, commit, handoff path, operation manifest, target working branch, and current phase.",
+      "docs/ULTIMATE-REQUIREMENTS.md",
+      "docs/REFERENCE-INVENTORY.md",
+      "docs/FEATURE-COMPATIBILITY-MATRIX.md",
+      "docs/FACTION-AND-REPUTATION-MODEL.md",
+      "docs/RUNTIME-VALIDATION-BACKLOG.md",
+      "evidence/static-inspection-manifest.json"
+    ],
+    "compatibility_matrix_must_show": [
+      "Source reference for each feature.",
+      "Relevant source, SQL, DBC/client, configuration, and deployment components.",
+      "Overlapping modifications and direct conflicts.",
+      "Likely standard module-hook implementation.",
+      "Potential unavoidable core changes.",
+      "Required client or DBC integration.",
+      "Unknowns requiring runtime proof."
+    ],
+    "gacp_result": {
+      "branch": "gacp/mod-ultimate-bootstrap-static-discovery-result-20260818",
+      "json_path": "handoffs/codex/2026-08-18/Mod_Ultimate_Bootstrap_Static_Discovery_Result_2026-08-18.json",
+      "markdown_path": "handoffs/codex/2026-08-18/Mod_Ultimate_Bootstrap_Static_Discovery_Result_2026-08-18.md",
+      "required_contents": [
+        "PASS, BLOCKED, or FAIL.",
+        "Exact target and GACP branches and commits.",
+        "Created and changed paths.",
+        "Reference repositories and exact commits identified.",
+        "Dirty or divergent reference worktrees observed without modification.",
+        "Proven conflicts, reasoned inferences, and important unknowns.",
+        "Runtime validation backlog.",
+        "Validation and local/remote synchronization evidence.",
+        "Confirmation that no reference system, service, database, DBC/client file, or implementation file was modified."
+      ]
+    }
+  },
+  "safety_boundaries": [
+    "Do not start, stop, restart, rebuild, or modify any service or container.",
+    "Do not modify anything under /home/deck/Azerothcore or any reference repository.",
+    "Do not clean, reset, stash, checkout over, or otherwise alter dirty reference worktrees.",
+    "Do not connect to or modify any live database and do not inspect mutable raw MySQL data files as source artifacts.",
+    "Do not copy reference source code into mod_ultimate.",
+    "Do not create module scaffolding, implementation code, SQL migrations, DBC/client patches, compiled artifacts, or deploy Ultimate.",
+    "Do not run unbounded recursive hashing or scans across maps, vmaps, mmaps, Cameras, build caches, database datadirs, or other large unrelated trees.",
+    "Do not commit credentials, tokens, connection strings, private keys, account data, character data, raw transcripts, or machine-local secrets.",
+    "Redact sensitive configuration values while preserving evidence that a setting exists.",
+    "Writes are confined to the authorized target paths on the named target branch and the two named GACP result paths on the named result branch.",
+    "No merge, force push, history rewrite, branch deletion, or destructive action."
+  ],
+  "validation_requirements": [
+    "Validate JSON syntax and UTF-8/final newline for created text artifacts.",
+    "Run git diff --check and any bounded documentation checks available in the target repository.",
+    "Review complete diffs and staged file lists before publication.",
+    "Verify only authorized paths changed.",
+    "Verify target working branch local and remote commit identity after normal push.",
+    "Verify GACP result branch and both result artifacts are published and retrievable.",
+    "Classify all substantive claims as proven, inferred, or runtime-unknown.",
+    "Do not claim implementation feasibility beyond evidence."
+  ],
+  "stop_conditions": [
+    "The target clone is not on the named working branch at bootstrap commit or a verified safe descendant.",
+    "Either remote identity differs from the named repository.",
+    "Unexpected local changes, untracked content, secrets, or protected data would be overwritten or published.",
+    "A required GACP input is missing or its hash does not match.",
+    "Reference inspection would require mutation, database access, service startup, or an unbounded scan.",
+    "A requested deliverable requires implementation or architectural decisions not supported by evidence.",
+    "Validation fails or publication would exceed the named branches and paths."
+  ],
+  "operation_order": [
+    "Verify target and GACP repository state and governed inputs.",
+    "Perform bounded read-only reference inventory using Vanilla as baseline.",
+    "Create project documentation and machine-readable evidence only.",
+    "Validate and publish the authorized target paths on the named target branch.",
+    "Create and publish the durable result on the named GACP result branch.",
+    "Stop at ChatGPT independent-review and owner-acceptance gate; do not begin implementation."
+  ],
+  "next_gate": "ChatGPT retrieves the published target artifacts and GACP result directly from Git, independently assesses the evidence, and summarizes it for Blaine. Owner acceptance is required before implementation planning or any merge."
+}
