@@ -1,0 +1,123 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "operation_id": "career-applications-backend-bootstrap-closeout-20260818",
+  "created_at": "2026-08-18T23:37:11.209Z",
+  "artifact_class": "governed-integration-instruction",
+  "title": "Career Applications Backend Bootstrap Close-out Authorization",
+  "owner_authorization": {
+    "authorized_by": "Blaine Smith",
+    "authorization_date": "2026-08-18",
+    "authorization_statement": "Authorize the bootstrap close-out correction.",
+    "authority_scope": "Correct stale completion and publication state on the existing CKF bootstrap working branch, publish scoped evidence, and stop for independent review and owner acceptance before merge."
+  },
+  "repositories": {
+    "target": {
+      "repository": "blainesmith33/career-knowledge-framework",
+      "canonical_branch": "main",
+      "canonical_commit": "a8f0cfc0df5902364e53c73ead0240ae75e69001",
+      "working_branch": "agent/applications-governance-bootstrap-20260818",
+      "required_start_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+      "local_path": "/run/media/deck/WD5T_ARC/Repositories/career-knowledge-framework"
+    },
+    "gacp": {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "canonical_branch": "main",
+      "canonical_commit": "c9af9916ee1c9c409b1399e6aabab508a27cbaeb",
+      "authorization_branch": "gacp/career-applications-backend-bootstrap-closeout-20260818"
+    }
+  },
+  "verified_prior_state": {
+    "bootstrap_operation": "career-applications-backend-bootstrap-corrected-20260818",
+    "bootstrap_implementation_commit": "fa7ffd5cb302ea1a71b438d0fd30e7ac2cf9006d",
+    "bootstrap_receipt_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "durable_result_branch": "gacp/career-applications-backend-bootstrap-corrected-result-20260818",
+    "durable_result_commit": "cb5c9e409582645605f9d937f6dafc1cea2e04e6",
+    "durable_result_json": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Corrected_Result_2026-08-18.json",
+    "substantive_assessment": "PASS. The backend structure, CKF authority chain, application controls, truthfulness controls, branch isolation, and no-main-change exclusions are sound.",
+    "required_closeout_correction": [
+      "coordination/CURRENT_TASK.md still says the bootstrap is pending Codex execution and instructs repetition of completed work.",
+      "evidence/applications-backend-bootstrap.json still reports candidate-validated and controller_publication PENDING despite verified publication and durable result."
+    ]
+  },
+  "authorized_target_work": [
+    {
+      "path": "coordination/CURRENT_TASK.md",
+      "requirements": [
+        "Mark career-applications-backend-bootstrap-corrected-20260818 complete on the working branch.",
+        "Record CKF implementation commit fa7ffd5cb302ea1a71b438d0fd30e7ac2cf9006d and receipt commit a118047952e5f2afad8a88afc0cc2186320fd849.",
+        "Record durable GACP result commit cb5c9e409582645605f9d937f6dafc1cea2e04e6 and its JSON and Markdown paths.",
+        "Remove all language instructing Codex to repeat the completed bootstrap.",
+        "Set the next planned governed task to career artifact inventory and MEL-first accuracy audit, awaiting a separate owner start authorization after merge acceptance.",
+        "Record the deferred owner direction that, after the personal workflow is proven, a sanitized free and open-source self-service distribution with appropriate README documentation is intended; no public release or repository visibility change is authorized by this operation."
+      ]
+    },
+    {
+      "path": "evidence/applications-backend-bootstrap.json",
+      "requirements": [
+        "Set status to complete-pending-owner-acceptance.",
+        "Record CKF implementation commit fa7ffd5cb302ea1a71b438d0fd30e7ac2cf9006d, final receipt commit a118047952e5f2afad8a88afc0cc2186320fd849, and verified remote branch commit a118047952e5f2afad8a88afc0cc2186320fd849.",
+        "Record durable GACP result commit cb5c9e409582645605f9d937f6dafc1cea2e04e6 and result artifact paths.",
+        "Change controller_publication from PENDING to PASS.",
+        "Record ChatGPT independent substantive review as PASS_WITH_CLOSEOUT_CORRECTION_REQUIRED and this correction as owner-authorized; do not claim final corrected-state review before it occurs.",
+        "Replace the obsolete next gate with ChatGPT review of the close-out result followed by Blaine's explicit merge acceptance.",
+        "Preserve prior validation evidence, exclusions, and repository identities."
+      ]
+    },
+    {
+      "path": "evidence/gacp-applications-backend-closeout-receipt.json",
+      "requirements": [
+        "Create the deterministic GACP runner receipt for this close-out operation."
+      ]
+    }
+  ],
+  "validation_requirements": [
+    "Verify both repository identities, remotes, branches, upstreams, and exact starting commits.",
+    "Retrieve and read GACP AGENTS.md, the file-first workflow, this handoff, the operation manifest, the prior durable result, and CKF AGENTS.md.",
+    "Modify only the three authorized target paths.",
+    "Validate JSON syntax, UTF-8, final newlines, Markdown readability, and git diff --check.",
+    "Review the complete staged diff and scan for credentials, tokens, private keys, raw transcripts, unexpected binaries, large files, and unrelated changes.",
+    "Create intentional scoped target commits and normally push only agent/applications-governance-bootstrap-20260818.",
+    "Verify local and remote target branch commit identity after publication.",
+    "Publish retrievable JSON and Markdown durable results on the named GACP result branch.",
+    "Confirm CKF main and GACP main remain unchanged."
+  ],
+  "stop_conditions": [
+    "The target working branch is not exactly at a118047952e5f2afad8a88afc0cc2186320fd849 before modification.",
+    "Either repository identity or expected remote differs.",
+    "Unexpected local changes, unrelated content, or protected data would be overwritten or published.",
+    "The prior durable GACP result cannot be retrieved or does not support the recorded completion state.",
+    "Any required change falls outside the three authorized target paths.",
+    "Validation fails or any merge, force push, history rewrite, branch deletion, destructive operation, personal artifact migration, application work, external communication, or repository visibility change would be required."
+  ],
+  "publication_authorization": {
+    "target_working_branch_scoped_commit_and_normal_push": true,
+    "gacp_result_branch_create_commit_and_normal_push": true,
+    "ckf_main_merge": false,
+    "gacp_main_merge": false,
+    "repository_visibility_change": false,
+    "public_open_source_release": false
+  },
+  "durable_result": {
+    "branch": "gacp/career-applications-backend-bootstrap-closeout-result-20260818",
+    "json_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Result_2026-08-18.json",
+    "markdown_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Result_2026-08-18.md",
+    "required_contents": [
+      "PASS, BLOCKED, or FAIL.",
+      "Verified authorization branch, handoff commit, handoff path, operation manifest path, bytes, and SHA-256.",
+      "Verified prior CKF and GACP completion commits.",
+      "Exact target changed paths and final target branch commit.",
+      "Validation, safety scan, publication, and synchronization evidence.",
+      "Confirmation that both main branches, personal artifacts, applications, external systems, and repository visibility remained unchanged.",
+      "Exceptions, limitations, and next owner gate."
+    ]
+  },
+  "exclusions": [
+    "No merge to CKF main or GACP main.",
+    "No modification of framework specifications, templates, application policy, application records, or personal authority artifacts.",
+    "No creation, review, or migration of MEL, CPIL, CCA, RGF, resumes, cover letters, or applications.",
+    "No external application submission, message, third-party interaction, repository visibility change, or public release.",
+    "No force push, history rewrite, branch deletion, destructive filesystem action, credential publication, raw transcript publication, or secret publication."
+  ],
+  "next_gate": "ChatGPT retrieves and independently reviews the corrected CKF branch and durable close-out result. Blaine then decides whether to accept and merge the bootstrap into CKF main. Artifact inventory and the MEL-first audit require a later governed start authorization."
+}
