@@ -1,0 +1,108 @@
+{
+  "protocol": "GACP",
+  "manifest_version": "1.0",
+  "operation_id": "mod-ultimate-bootstrap-static-discovery-20260818",
+  "created_at": "2026-08-18T00:00:00Z",
+  "source_environment": "ChatGPT governed cross-repository handoff at GACP commit 439feb53bd91231fbb5bbb5ecac642151ee6c3ed",
+  "destination": {
+    "project": "blAIne Ultimate",
+    "repository": "blainesmith33/mod_ultimate",
+    "local_path": "runtime-repository-root",
+    "remote": "origin",
+    "branch": "agent/ultimate-bootstrap-static-discovery-20260818",
+    "upstream": "origin/agent/ultimate-bootstrap-static-discovery-20260818"
+  },
+  "scope": {
+    "allowed_actions": [
+      "inspect",
+      "validate",
+      "generate",
+      "write",
+      "stage",
+      "commit",
+      "push"
+    ],
+    "allowed_paths": [
+      "README.md",
+      "coordination/CURRENT_TASK.md",
+      "docs/ULTIMATE-REQUIREMENTS.md",
+      "docs/REFERENCE-INVENTORY.md",
+      "docs/FEATURE-COMPATIBILITY-MATRIX.md",
+      "docs/FACTION-AND-REPUTATION-MODEL.md",
+      "docs/RUNTIME-VALIDATION-BACKLOG.md",
+      "evidence/static-inspection-manifest.json",
+      "evidence/gacp-static-discovery-receipt.json"
+    ],
+    "candidate_paths": [
+      "README.md",
+      "docs/ULTIMATE-REQUIREMENTS.md",
+      "docs/REFERENCE-INVENTORY.md",
+      "docs/FEATURE-COMPATIBILITY-MATRIX.md",
+      "docs/FACTION-AND-REPUTATION-MODEL.md",
+      "docs/RUNTIME-VALIDATION-BACKLOG.md",
+      "evidence/static-inspection-manifest.json"
+    ],
+    "excluded_paths": [
+      ".git",
+      ".agents",
+      ".codex",
+      "src",
+      "modules",
+      "sql",
+      "dbc",
+      "client",
+      "build"
+    ],
+    "base_commit": "c00ba1373830d8e5822ad6ad169f6c2dce862bf8"
+  },
+  "execution": {
+    "commit_message": "Document Ultimate static reference discovery",
+    "receipt_commit_message": "Record governed Ultimate discovery receipt",
+    "require_candidate_changes": true,
+    "ready_for_real_migration": false
+  },
+  "artifacts": [
+    {
+      "path": "coordination/CURRENT_TASK.md",
+      "role": "exact project-local pointer to the owner-authorized GACP handoff",
+      "integration_mode": "exact-content",
+      "destination_path": "coordination/CURRENT_TASK.md",
+      "media_type": "text/markdown",
+      "bytes": 1370,
+      "sha256": "2d30a28ff05d4f88b6f82ed1d642031299ef79e2e803537f6e5620a1e9a95fdf",
+      "approval_status": "approved",
+      "approval_reference": "GACP handoff commit 439feb53bd91231fbb5bbb5ecac642151ee6c3ed and Blaine's explicit 2026-08-18 GACP instruction",
+      "dependencies": [
+        "GACP AGENTS.md",
+        "GACP_File_First_Governed_Handoff_Workflow.md",
+        "docs/GACP_Codex_Execution_Adapter.md",
+        "handoffs/chatgpt/2026-08-18/Mod_Ultimate_Bootstrap_Static_Discovery_Authorization_2026-08-18.json"
+      ]
+    }
+  ],
+  "sensitivity": {
+    "classification": "private",
+    "public_repository": false,
+    "publication_authorized": true
+  },
+  "validation": {
+    "require_clean_tracked": true,
+    "allow_untracked_paths": [],
+    "protected_files": [
+      {
+        "path": "coordination/CURRENT_TASK.md",
+        "sha256": "2d30a28ff05d4f88b6f82ed1d642031299ef79e2e803537f6e5620a1e9a95fdf"
+      }
+    ]
+  },
+  "authorization": {
+    "start_authorized": true,
+    "authorized_by": "owner",
+    "approval_reference": "Blaine's explicit ChatGPT instructions on 2026-08-18, preserved in GACP handoff commit 439feb53bd91231fbb5bbb5ecac642151ee6c3ed",
+    "current_gate": "acceptance"
+  },
+  "result": {
+    "receipt_path": "evidence/gacp-static-discovery-receipt.json",
+    "summary_path": "docs/REFERENCE-INVENTORY.md"
+  }
+}
