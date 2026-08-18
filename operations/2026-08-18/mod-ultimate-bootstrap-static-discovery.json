@@ -116,5 +116,12 @@
       "sha256": "48eaf767967d71a6dd1e0d418f3740be58c6e4c14453205259169c98b6cc1613",
       "approval_status": "approved"
     }
+  ],
+  "known_environment_constraints": [
+    {
+      "issue": "The Steam Deck's default SSH processing reports bad owner or permissions for /etc/ssh/ssh_config.d/20-systemd-ssh-proxy.conf.",
+      "approved_bounded_workaround": "For Git fetch, ls-remote, clone, and normal push only, use a per-command override equivalent to git -c core.sshCommand='ssh -F /dev/null'. Do not alter system SSH configuration.",
+      "evidence": "The prior blocked Codex run successfully verified both remotes with this per-command override."
+    }
   ]
 }
