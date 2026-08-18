@@ -1,0 +1,144 @@
+{
+  "protocol": "GACP",
+  "handoff_version": "1.0",
+  "operation_id": "career-applications-backend-main-integration-20260818",
+  "created_at": "2026-08-18T23:51:29.548Z",
+  "artifact_class": "governed-integration-instruction",
+  "title": "Career Applications Backend Owner Acceptance and CKF Main Integration",
+  "owner_authorization": {
+    "authorized_by": "Blaine Smith",
+    "authorization_date": "2026-08-18",
+    "authorization_statement": "I accept the corrected Applications backend bootstrap and authorize its governed merge into CKF main.",
+    "authorized_effect": "Record final review and owner acceptance, create the scoped final CKF evidence commits on the verified working branch, then normally fast-forward CKF main to the verified final branch tip."
+  },
+  "independent_review": {
+    "performed_by": "ChatGPT",
+    "reviewed_at": "2026-08-18",
+    "status": "PASS",
+    "reviewed_ckf_tip": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3",
+    "reviewed_gacp_result": "1e78d3393f47037efabd95c7d99ef92d0e3f40b6",
+    "findings": [
+      "The stale pending-execution state is removed.",
+      "Controller publication is PASS and the final corrected records accurately identify the completed bootstrap and next owner gate.",
+      "The CKF branch is five commits ahead of main and zero behind.",
+      "No personal artifacts, application content, external actions, visibility changes, or public release occurred.",
+      "The corrected bootstrap is suitable for owner acceptance and integration into CKF main."
+    ]
+  },
+  "repositories": {
+    "target": {
+      "repository": "blainesmith33/career-knowledge-framework",
+      "local_path": "/run/media/deck/WD5T_ARC/Repositories/career-knowledge-framework",
+      "remote": "origin",
+      "canonical_branch": "main",
+      "required_main_commit": "a8f0cfc0df5902364e53c73ead0240ae75e69001",
+      "working_branch": "agent/applications-governance-bootstrap-20260818",
+      "required_working_branch_commit": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3"
+    },
+    "gacp": {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "canonical_branch": "main",
+      "required_main_commit": "c9af9916ee1c9c409b1399e6aabab508a27cbaeb",
+      "authorization_branch": "gacp/career-applications-backend-main-integration-20260818"
+    }
+  },
+  "accepted_inputs": {
+    "original_bootstrap_result_commit": "cb5c9e409582645605f9d937f6dafc1cea2e04e6",
+    "closeout_ckf_tip": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3",
+    "closeout_result_branch": "gacp/career-applications-backend-bootstrap-closeout-result-20260818",
+    "closeout_result_commit": "1e78d3393f47037efabd95c7d99ef92d0e3f40b6",
+    "closeout_result_json": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Result_2026-08-18.json",
+    "accepted_scope": "All five commits on agent/applications-governance-bootstrap-20260818 from CKF main a8f0cfc0df5902364e53c73ead0240ae75e69001 through f4f9b454ba244dff105dd3f3e37cb4c8770575e3, plus only the final acceptance/evidence and runner-receipt commits authorized here."
+  },
+  "authorized_target_work": [
+    {
+      "path": "coordination/CURRENT_TASK.md",
+      "requirements": [
+        "Change the bootstrap status from complete pending owner acceptance to owner accepted and integrated into CKF main.",
+        "Record ChatGPT final corrected-state review PASS, Blaine's owner acceptance, the accepted working-branch tip f4f9b454ba244dff105dd3f3e37cb4c8770575e3, and this main-integration operation.",
+        "State that the next planned task is the career artifact inventory and MEL-first accuracy audit and remains unstarted until separately authorized.",
+        "Preserve the deferred free and open-source self-service direction without authorizing a visibility change or public release."
+      ]
+    },
+    {
+      "path": "evidence/applications-backend-bootstrap.json",
+      "requirements": [
+        "Set status to accepted-and-integrated.",
+        "Set review.final_corrected_state_review to PASS.",
+        "Add owner acceptance status ACCEPTED with Blaine Smith, date 2026-08-18, the exact authorization statement, accepted CKF tip f4f9b454ba244dff105dd3f3e37cb4c8770575e3, and reviewed GACP result 1e78d3393f47037efabd95c7d99ef92d0e3f40b6.",
+        "Add a canonical integration record naming CKF main, the pre-integration main commit a8f0cfc0df5902364e53c73ead0240ae75e69001, fast-forward-only integration, and the final commit source as the main-integration runner receipt and durable GACP result.",
+        "Set the next gate to separate owner authorization for the career artifact inventory and MEL-first accuracy audit.",
+        "Preserve prior evidence, validations, exclusions, and provenance."
+      ]
+    },
+    {
+      "path": "evidence/gacp-applications-backend-main-integration-receipt.json",
+      "requirements": [
+        "Create the deterministic GACP runner receipt for the final acceptance/evidence commits."
+      ]
+    }
+  ],
+  "execution_order": [
+    "Verify and fetch both repositories without merging or rebasing.",
+    "Verify CKF origin/main is exactly a8f0cfc0df5902364e53c73ead0240ae75e69001 and origin/agent/applications-governance-bootstrap-20260818 is exactly f4f9b454ba244dff105dd3f3e37cb4c8770575e3.",
+    "Prove main is an ancestor of the working branch, the branch is five commits ahead and zero behind, and the complete diff matches the accepted bootstrap scope.",
+    "Check out the clean working branch at f4f9b454ba244dff105dd3f3e37cb4c8770575e3 and apply only the two authorized content updates.",
+    "Run the authoritative GACP manifest to validate, commit, normally push the working-branch updates, create the separate runner receipt commit, and verify the final working-branch remote tip.",
+    "Recheck the complete branch-to-main diff, validation, safety, and exact remote refs.",
+    "Normally fast-forward CKF main to the verified final working-branch receipt commit. No force push, merge commit, rebase, squash, or history rewrite is permitted.",
+    "Verify local main, origin/main, and the verified final working-branch tip are identical.",
+    "Publish the durable JSON and Markdown result on the named GACP result branch.",
+    "Stop. Do not begin the artifact inventory or MEL audit."
+  ],
+  "validation_requirements": [
+    "Read GACP AGENTS.md, the file-first workflow, this handoff, its manifest, the close-out result, and CKF AGENTS.md.",
+    "Verify all named commit identities, branch lineage, remotes, upstreams, clean state, and protected AGENTS.md hash.",
+    "Modify only the three authorized target paths.",
+    "Validate JSON, UTF-8, final newlines, Markdown readability, git diff --check, exact candidate scope, and runner receipt.",
+    "Scan all staged content for credentials, tokens, private keys, raw transcripts, unexpected binaries, large files, unrelated changes, and personal career content.",
+    "Use normal non-force pushes only and verify every resulting remote ref.",
+    "Confirm GACP main remains c9af9916ee1c9c409b1399e6aabab508a27cbaeb.",
+    "Confirm no personal artifacts, application content, external action, visibility change, public release, destructive action, or branch deletion occurred."
+  ],
+  "stop_conditions": [
+    "CKF main or the working branch differs from the required commits.",
+    "The working branch is not a clean fast-forward descendant of main or the accepted five-commit diff has changed.",
+    "Either repository identity or remote differs.",
+    "Unexpected local changes or unrelated content would be overwritten or published.",
+    "The final review or owner acceptance cannot be verified from this handoff.",
+    "Any required change exceeds the three authorized target paths.",
+    "Validation, safety, receipt creation, normal push, or remote verification fails.",
+    "A force push, rebase, squash, merge commit, history rewrite, branch deletion, destructive action, personal artifact migration, application work, external action, GACP main change, repository visibility change, or public release would be required."
+  ],
+  "publication_authorization": {
+    "ckf_working_branch_scoped_commits_and_normal_push": true,
+    "ckf_main_fast_forward_only_normal_push": true,
+    "gacp_result_branch_create_commit_and_normal_push": true,
+    "gacp_main_merge": false,
+    "branch_deletion": false,
+    "repository_visibility_change": false,
+    "public_open_source_release": false
+  },
+  "durable_result": {
+    "branch": "gacp/career-applications-backend-main-integration-result-20260818",
+    "json_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Main_Integration_Result_2026-08-18.json",
+    "markdown_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Main_Integration_Result_2026-08-18.md",
+    "required_contents": [
+      "PASS, BLOCKED, or FAIL.",
+      "Exact authorization and manifest commits, paths, handoff bytes, and SHA-256.",
+      "Verified pre-integration CKF main and accepted working-branch commits.",
+      "Final acceptance implementation commit, runner receipt commit, final origin/main commit, and working-branch/main equality.",
+      "Exact changed paths, validation, safety, publication, and synchronization evidence.",
+      "Confirmation that GACP main and every exclusion remained unchanged.",
+      "Exceptions, limitations, and the next governed gate."
+    ]
+  },
+  "exclusions": [
+    "No GACP main merge or modification.",
+    "No change to CKF framework specifications, templates, application policy, application records, or personal authority artifacts beyond the accepted five-commit bootstrap diff.",
+    "No artifact inventory, MEL, CPIL, CCA, RGF, resume, cover letter, or application work.",
+    "No external application submission, message, third-party interaction, visibility change, or public release.",
+    "No force push, rebase, squash, merge commit, history rewrite, branch deletion, destructive action, credential publication, raw transcript publication, or secret publication."
+  ],
+  "next_gate": "After successful verified CKF main integration and ChatGPT review of the durable result, the bootstrap phase is complete. A separate owner authorization is required to begin the career artifact inventory and MEL-first accuracy audit."
+}
