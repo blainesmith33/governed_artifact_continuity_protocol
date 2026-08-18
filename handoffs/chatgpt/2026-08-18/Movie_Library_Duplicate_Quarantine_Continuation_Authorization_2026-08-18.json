@@ -11,7 +11,10 @@
       "Use GACP as the durable ChatGPT-to-Codex and Codex-to-ChatGPT communication backend.",
       "Quarantine every confirmed extra duplicate copy while retaining one selected survivor in the active movie library.",
       "Classify byte-identical extra copies under a safe-to-delete quarantine and byte-different confirmed same-movie extra copies under a keep-for-later quarantine.",
-      "Permanent deletion is not authorized."
+      "Permanent deletion is not authorized.",
+      "After duplicate quarantine, normalize the entire surviving active movie library to the previously approved canonical folder and filename convention.",
+      "The active movie library must contain one selected movie unit per confirmed movie identity. Alternate encodes, resolutions, qualities, cuts, editions, containers, sources, and audio configurations for the same movie do not remain active; byte-different extras go to keep-for-later.",
+      "Reliably associated subtitles and sidecars are renamed with the surviving movie. Permanent deletion remains unauthorized."
     ]
   },
   "repositories": {
@@ -22,7 +25,7 @@
     "canonical_branch": "main",
     "expected_remote": "origin",
     "last_known_main_commit": "ef5d863482e5ad83cb9e132e8b4fd6e8defb0ccf",
-    "latest_commit_subject": "Point movie library continuation to GACP quarantine handoff",
+    "latest_commit_subject": "Authorize canonical single-copy movie library",
     "durable_completed_work": [
       "Repository scaffolding and read-only scan tooling were committed.",
       "The authoritative inventory was committed at dc5683d2ba3a2bf475151bf75bc5ddf6006cd3bb.",
@@ -39,8 +42,8 @@
       "The checkpointed duplicate analyzer implementation and its interruption/resumption tests are not present on main.",
       "A prior machine-local byte-comparison run was interrupted after approximately 105 GB of reads; no uncommitted or ignored runtime state from that former checkout may be assumed to exist."
     ],
-    "resume_rule": "Trust current fetched Git evidence. Preserve usable committed inventory and identity results, revalidate them against the current media source, and repeat only missing, invalid, or changed work.",
-    "expected_current_main_commit": "b3b033179e3bff56faf06c677d6365c6d3e52587",
+    "resume_rule": "Trust current fetched Git evidence. Preserve usable committed inventory and identity results, revalidate them against the current media source, repeat only missing, invalid, or changed work, quarantine confirmed extras, then normalize the surviving active library.",
+    "expected_current_main_commit": "3253ffa102ad935d19bafdbd41fd9fa50d34489b",
     "prior_analysis_baseline": "ef5d863482e5ad83cb9e132e8b4fd6e8defb0ccf"
   },
   "runtime_bindings": {
@@ -80,8 +83,8 @@
         "quality, edition, language, cut, and completeness evaluated",
         "source identity revalidated immediately before quarantine"
       ],
-      "active_library_action": "Retain the preferred complete copy in the active library using documented deterministic quality and completeness criteria.",
-      "quarantine_action": "Move other confirmed same-movie versions to keep-for-later, preserving the ability to restore or reconsider them.",
+      "active_library_action": "Retain exactly one preferred complete version per confirmed movie identity in the active library using documented deterministic quality and completeness criteria. Different verified movies, sequels, remakes, and releases remain distinct.",
+      "quarantine_action": "Move every other confirmed same-movie version—including alternate encodes, resolutions, qualities, cuts, editions, containers, sources, and audio configurations—to keep-for-later, preserving recovery and later reconsideration.",
       "ambiguous_cases": "Do not quarantine suspected matches whose identity or survivor choice remains materially ambiguous; place them in manual review and report why confirmation is incomplete."
     }
   },
@@ -99,7 +102,7 @@
     "Provide and test a rollback command before the first real move.",
     "Handle interruption safely: never record a move as complete until the filesystem state is verified and durably journaled; reconcile source and destination on resume.",
     "After execution, verify every manifest row, verify all active survivors remain readable, verify no unlisted path moved, and reconcile counts and bytes.",
-    "Do not change permissions, ownership, timestamps beyond unavoidable filesystem rename semantics, container bytes, embedded metadata, or active survivor names in this phase."
+    "Do not change permissions, ownership, timestamps beyond unavoidable filesystem rename semantics, container bytes, or embedded metadata. Active survivor paths may change only through the separately validated canonical rename transaction authorized by this handoff."
   ],
   "authorized_target_work": [
     "Normal clone/fetch and fast-forward-only synchronization of the target main branch.",
@@ -109,7 +112,9 @@
     "Creation of duplicate candidates, exact-duplicate groups, distinct-version groups, survivor decisions, manual-review queues, quarantine manifests, reports, schemas, scripts, rollback tooling, and durable run records.",
     "Intentional scoped commits and normal pushes to target main after checking staged files for media, secrets, unexpected large files, and unrelated changes.",
     "Execution of the recoverable quarantine exactly according to the validated manifest and safety contract.",
-    "Creation, commit, and normal push of the named durable GACP result branch and result artifact."
+    "Creation, commit, and normal push of the named durable GACP result branch and result artifact.",
+    "Creation and execution of a complete post-quarantine whole-library canonical rename manifest for every verified surviving movie and reliably associated sidecar.",
+    "Creation and testing of transaction-safe rename and rename-rollback tooling."
   ],
   "publication_authorization": {
     "target_scoped_commits_and_normal_push_to_main": true,
@@ -118,7 +123,7 @@
     "gacp_result_branch_create_commit_and_normal_push": true,
     "gacp_main_merge": false,
     "permanent_deletion": false,
-    "active_library_bulk_rename": false,
+    "active_library_bulk_rename": true,
     "metadata_embedding_or_sidecar_generation_in_active_library": false,
     "jellyfin_installation_or_configuration": false
   },
@@ -141,7 +146,16 @@
     "scripts/analyze_duplicates.py",
     "scripts/quarantine_duplicates.py",
     "scripts/rollback_quarantine.py",
-    "automated interruption/resumption, dry-run, collision, journal, and rollback tests"
+    "automated interruption/resumption, dry-run, collision, journal, and rollback tests",
+    "config/naming_policy.md updated to the single-copy canonical-library rule",
+    "plans/canonical_rename_manifest.csv",
+    "plans/canonical_rename_manifest.json",
+    "logs/canonical_rename_journal.jsonl",
+    "reports/canonical_library_report.md",
+    "scripts/apply_canonical_renames.py",
+    "scripts/rollback_canonical_renames.py",
+    "schemas/canonical_rename_manifest.schema.json",
+    "automated canonical-rename dry-run, collision, interruption/resume, and rollback tests"
   ],
   "validation_requirements": [
     "Prove interrupted and uninterrupted duplicate-analysis fixture runs produce identical final results.",
@@ -150,7 +164,12 @@
     "Run target repository tests and git diff --check.",
     "Record exact counts and bytes for active survivors, safe-to-delete items, keep-for-later items, hard links, manual-review items, errors, and blocked items.",
     "Verify target local and origin/main commit identity after publication.",
-    "Verify the GACP result branch and result artifact are published and retrievable."
+    "Verify the GACP result branch and result artifact are published and retrievable.",
+    "Prove the post-quarantine active inventory has no second active version for any confirmed movie identity.",
+    "Prove the rename manifest covers every verified surviving movie not already canonical.",
+    "Prove rename interruption/resume and rollback fixtures preserve bytes and restore original paths.",
+    "Reinventory after renaming and report canonical, unresolved, ambiguous, unidentified, mismatch, collision, missing, unreadable, and unexpected-path counts.",
+    "Do not claim full completion while any confirmed duplicate remains active or any verified surviving movie remains noncanonical."
   ],
   "stop_conditions": [
     "The fetched target main is not at or a safe descendant of b3b033179e3bff56faf06c677d6365c6d3e52587 and cannot be reconciled without rewriting history.",
@@ -160,9 +179,11 @@
     "The selected active survivor is missing, unreadable, incomplete, or materially ambiguous.",
     "A destination collision or unrelated mixed-folder content cannot be resolved deterministically without risk.",
     "Checkpoint, dry-run, interruption, journal, rollback, or repository tests fail.",
-    "Any operation would permanently delete media, overwrite content, modify media bytes, rename active survivors, or exceed this handoff.",
+    "Any operation would permanently delete media, overwrite content, modify media bytes, rename an unverified or ambiguous movie automatically, or exceed this handoff.",
     "Unexpected sensitive content, secrets, media files, or large machine-local datasets would be committed.",
-    "Any force push, history rewrite, or unapproved GACP main merge would be required."
+    "Any force push, history rewrite, or unapproved GACP main merge would be required.",
+    "A canonical destination collision remains after duplicate quarantine and cannot be safely resolved without guessing or overwrite.",
+    "The rename manifest, journal, interruption/resume, rollback, or post-rename reinventory validation fails."
   ],
   "durable_result": {
     "gacp_branch": "gacp/movie-library-duplicate-quarantine-continuation-result-20260818",
@@ -177,7 +198,10 @@
       "Manifest, journal, rollback, interruption/resume, and post-execution verification evidence.",
       "Counts and bytes moved into safe-to-delete and keep-for-later.",
       "Confirmation that no permanent deletion, active-library bulk rename, media-byte modification, metadata embedding, sidecar generation, or Jellyfin installation occurred.",
-      "Exceptions, blockers, and the next owner review gate."
+      "Exceptions, blockers, and the next owner review gate.",
+      "Canonical rename manifest and journal paths, counts renamed/already canonical/manual-review/blocked, and rollback evidence.",
+      "Post-rename proof of the one-active-copy invariant for confirmed identities and naming-convention compliance for verified survivors.",
+      "Exact unresolved identity or naming blockers preventing full completion, without false completion claims."
     ]
   },
   "exclusions": [
@@ -186,9 +210,51 @@
     "No quarantine of merely suspected or ambiguous same-movie matches.",
     "No copy-and-delete fallback across filesystems.",
     "No overwrite, collision merge, media conversion, transcoding, remuxing, or embedded metadata change.",
-    "No active-library naming normalization or bulk rename in this phase.",
     "No Jellyfin installation, configuration, exposure, or media write access.",
-    "No publication of media, provider caches, credentials, raw transcripts, private local configuration, or machine-local runtime databases."
+    "No publication of media, provider caches, credentials, raw transcripts, private local configuration, or machine-local runtime databases.",
+    "No automatic rename of ambiguous, unidentified, probable-only, or mismatch-suspected movies without sufficient verification.",
+    "No claim that the library is fully canonical while unresolved duplicate, identity, collision, or rename exceptions remain."
   ],
-  "next_gate": "ChatGPT retrieves and independently reviews the target repository results and the durable GACP result. Blaine then reviews the quarantine report. Permanent deletion remains a separate explicit owner gate."
+  "next_gate": "ChatGPT retrieves and independently reviews the target repository results and the durable GACP result. Blaine reviews quarantine and canonical-library reports. Permanent deletion of safe-to-delete content remains a separate explicit owner gate.",
+  "canonical_active_library": {
+    "required_invariant": "After successful completion, MOVIE_LIBRARY_ROOT contains exactly one selected active movie unit per confirmed movie identity and no additional version of that same movie.",
+    "naming_convention": {
+      "folder": "Official Title (Year)",
+      "file": "Official Title (Year) [Edition] [Resolution] [Video Codec].ext",
+      "qualifier_rule": "Bracketed qualifiers are optional and emitted only when reliably verified.",
+      "extension_rule": "Preserve the original media extension.",
+      "punctuation_rule": "Use the project's consistent filesystem-safe punctuation mapping without changing the verified official title more than filesystem safety requires.",
+      "sidecar_rule": "Rename reliably associated subtitles, NFO files, artwork, and other sidecars consistently with the surviving movie. Do not guess ambiguous associations."
+    },
+    "identity_rule": "Do not fabricate. Exhaust authorized local and reputable read-only verification methods. Genuinely ambiguous or unidentified cases remain in explicit manual review and prevent a false claim that the final invariant is fully achieved.",
+    "multipart_rule": "Preserve genuine multipart/disc structures required for one movie as a single movie unit; do not misclassify required component files as duplicate movies.",
+    "collision_rule": "Recompute rename collisions after quarantine. Never overwrite or merge paths. Stop on any remaining collision that cannot be deterministically and safely resolved.",
+    "superseded_rule": "The earlier policy that different hashes, qualities, cuts, and editions remain simultaneously active is superseded for this operation. They remain preserved in keep-for-later instead."
+  },
+  "operation_order": [
+    "Verify repositories, mounts, source, quarantine root, committed artifacts, and runtime state.",
+    "Implement and pass checkpoint/interruption tests for long-running analysis.",
+    "Revalidate the inventory and movie identities.",
+    "Complete exact-byte and same-movie distinct-version grouping.",
+    "Select one active survivor per confirmed movie identity.",
+    "Generate and validate the complete quarantine transaction manifest and rollback plan.",
+    "Execute and verify recoverable quarantine.",
+    "Reinventory the post-quarantine active library and prove duplicate-free status for all confirmed identities.",
+    "Generate a canonical rename manifest against the post-quarantine paths.",
+    "Validate identity, sidecar associations, collision freedom, interruption safety, transaction journaling, and rollback.",
+    "Execute the whole-library canonical rename transaction.",
+    "Reinventory and verify names, active-copy uniqueness, path integrity, readability, counts, bytes, journals, and Git artifacts.",
+    "Publish scoped target results and the required GACP durable result."
+  ],
+  "rename_safety_contract": [
+    "Produce complete CSV and JSON rename manifests from the verified post-quarantine inventory before changing any active path.",
+    "Record inventory ID, verified stable identity, old and new relative paths, expected size/hash/mtime/device/inode where available, sidecar associations, collision status, and rollback path.",
+    "Require every automatic rename row to have verified title and year. Bracketed edition, resolution, and codec values must be reliably known.",
+    "Revalidate each source immediately before rename and never overwrite, merge, or silently replace a target.",
+    "Use deterministic two-phase temporary names where needed to resolve case-only changes and rename cycles without collision.",
+    "Use same-filesystem atomic renames, an append-only fsynced transaction journal, interruption reconciliation, and a tested rollback command.",
+    "Move or rename a whole movie folder only when it contains one confirmed movie unit and no unrelated content.",
+    "Rename reliably associated sidecars with the movie; leave ambiguous associations untouched and report them.",
+    "After execution, prove that every completed row reached its intended path, every movie remains readable, no unlisted path moved, and the entire active tree was reinventoried."
+  ]
 }
