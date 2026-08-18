@@ -1,0 +1,135 @@
+{
+  "protocol": "GACP",
+  "manifest_version": "1.0",
+  "operation_id": "career-applications-backend-main-integration-20260818",
+  "created_at": "2026-08-18T23:52:13.301Z",
+  "source_environment": "ChatGPT governed handoff at GACP commit c6a52679b23f98480932e67685346cdd73550756",
+  "destination": {
+    "project": "Applications using the Career Knowledge Framework",
+    "repository": "blainesmith33/career-knowledge-framework",
+    "local_path": "runtime-repository-root",
+    "remote": "origin",
+    "branch": "agent/applications-governance-bootstrap-20260818",
+    "upstream": "origin/agent/applications-governance-bootstrap-20260818"
+  },
+  "scope": {
+    "allowed_actions": [
+      "inspect",
+      "validate",
+      "synchronize",
+      "generate",
+      "write",
+      "stage",
+      "commit",
+      "push"
+    ],
+    "allowed_paths": [
+      "AGENTS.md",
+      "coordination/CURRENT_TASK.md",
+      "evidence/applications-backend-bootstrap.json",
+      "evidence/gacp-applications-backend-main-integration-receipt.json"
+    ],
+    "candidate_paths": [
+      "coordination/CURRENT_TASK.md",
+      "evidence/applications-backend-bootstrap.json"
+    ],
+    "excluded_paths": [
+      ".gitignore",
+      "README.md",
+      "GETTING_STARTED.md",
+      "framework",
+      "templates",
+      "schemas",
+      "tools",
+      "applications",
+      "personal",
+      "governance",
+      "coordination/PROMPT_RECEIPT.json",
+      "evidence/gacp-applications-backend-receipt.json",
+      "evidence/gacp-applications-backend-closeout-receipt.json"
+    ],
+    "base_commit": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3"
+  },
+  "execution": {
+    "commit_message": "Record Applications backend owner acceptance",
+    "receipt_commit_message": "Record Applications backend main integration receipt",
+    "require_candidate_changes": true,
+    "ready_for_real_migration": false
+  },
+  "artifacts": [
+    {
+      "path": "AGENTS.md",
+      "role": "protected CKF agent-governance baseline for owner acceptance and main integration",
+      "integration_mode": "exact-content",
+      "destination_path": "AGENTS.md",
+      "media_type": "text/markdown",
+      "bytes": 2785,
+      "sha256": "fa63492cc3e2dea0ac406430970e07f5d8ca0182ea91179967ab7fc465c5557e",
+      "approval_status": "approved-existing-baseline",
+      "approval_reference": "Accepted CKF working-branch tip f4f9b454ba244dff105dd3f3e37cb4c8770575e3",
+      "dependencies": [
+        "GACP AGENTS.md",
+        "GACP_File_First_Governed_Handoff_Workflow.md",
+        "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Main_Integration_Authorization_2026-08-18.json"
+      ]
+    }
+  ],
+  "sensitivity": {
+    "classification": "private",
+    "public_repository": false,
+    "publication_authorized": true
+  },
+  "validation": {
+    "require_clean_tracked": true,
+    "allow_untracked_paths": [],
+    "protected_files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "fa63492cc3e2dea0ac406430970e07f5d8ca0182ea91179967ab7fc465c5557e"
+      }
+    ]
+  },
+  "authorization": {
+    "start_authorized": true,
+    "authorized_by": "owner",
+    "approval_reference": "Blaine Smith accepted the corrected Applications backend and authorized its governed merge into CKF main on 2026-08-18; preserved at GACP commit c6a52679b23f98480932e67685346cdd73550756",
+    "current_gate": "complete"
+  },
+  "result": {
+    "receipt_path": "evidence/gacp-applications-backend-main-integration-receipt.json"
+  },
+  "external_governed_inputs": [
+    {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "branch": "gacp/career-applications-backend-main-integration-20260818",
+      "commit": "c6a52679b23f98480932e67685346cdd73550756",
+      "path": "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Main_Integration_Authorization_2026-08-18.json",
+      "role": "owner acceptance and CKF main-integration authorization",
+      "media_type": "application/json",
+      "bytes": 10251,
+      "sha256": "6371fe52c6491fbbaaba14197b172d289b1614943cf558f917cedfb4475764c5",
+      "approval_status": "approved"
+    },
+    {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "branch": "gacp/career-applications-backend-bootstrap-closeout-result-20260818",
+      "commit": "1e78d3393f47037efabd95c7d99ef92d0e3f40b6",
+      "path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Closeout_Result_2026-08-18.json",
+      "role": "independently reviewed close-out result",
+      "media_type": "application/json",
+      "approval_status": "reviewed-and-accepted"
+    }
+  ],
+  "main_integration": {
+    "canonical_branch": "main",
+    "required_preintegration_commit": "a8f0cfc0df5902364e53c73ead0240ae75e69001",
+    "method": "normal non-force fast-forward only",
+    "source": "final verified receipt commit produced on agent/applications-governance-bootstrap-20260818",
+    "authorize_after_runner_pass": true
+  },
+  "durable_result": {
+    "branch": "gacp/career-applications-backend-main-integration-result-20260818",
+    "json_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Main_Integration_Result_2026-08-18.json",
+    "markdown_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Main_Integration_Result_2026-08-18.md"
+  }
+}
