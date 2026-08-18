@@ -1,0 +1,108 @@
+{
+  "protocol": "GACP",
+  "result_version": "1.0",
+  "operation_id": "career-applications-backend-bootstrap-corrected-20260818",
+  "created_at": "2026-08-18T23:24:28Z",
+  "status": "PASS",
+  "gacp_input": {
+    "repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "branch": "gacp/career-applications-backend-bootstrap-corrected-20260818",
+    "operation_commit": "53b045c88b56283678c548be9cfe71520ffbfb28",
+    "handoff_commit": "2c5d361a9f9cfad3d2cd053bd2a5d2a6c909b3ef",
+    "handoff_path": "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Bootstrap_Authorization_2026-08-18.json",
+    "manifest_path": "operations/2026-08-18/career-applications-backend-bootstrap-corrected.json",
+    "handoff_bytes": 13380,
+    "handoff_sha256": "c59bf4323560abb7a7849944916c6a775cfd26c18f90b730567bd29009bf47dc",
+    "handoff_integrity": "PASS",
+    "manifest_validation": "PASS",
+    "superseded_operation_executed": false
+  },
+  "target": {
+    "repository": "blainesmith33/career-knowledge-framework",
+    "local_path": "/run/media/deck/WD5T_ARC/Repositories/career-knowledge-framework",
+    "remote": "origin",
+    "canonical_branch": "main",
+    "canonical_commit": "a8f0cfc0df5902364e53c73ead0240ae75e69001",
+    "working_branch": "agent/applications-governance-bootstrap-20260818",
+    "bootstrap_pointer_commit": "1fa26b23086cdda05177b18c13350beabbd32364",
+    "implementation_commit": "fa7ffd5cb302ea1a71b438d0fd30e7ac2cf9006d",
+    "receipt_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "remote_branch_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "synchronization": "PASS",
+    "final_worktree": "clean"
+  },
+  "implementation": {
+    "summary": "Created the minimum GACP-aware CKF Applications governance, coordination, evidence, personal-authority location, application lifecycle directories, and provenance-first application record template.",
+    "changed_paths": [
+      ".gitignore",
+      "AGENTS.md",
+      "README.md",
+      "applications/README.md",
+      "applications/active/.gitkeep",
+      "applications/archive/.gitkeep",
+      "applications/templates/application_record.template.md",
+      "coordination/PROMPT_RECEIPT.json",
+      "evidence/applications-backend-bootstrap.json",
+      "governance/APPLICATION_ARTIFACT_POLICY.md",
+      "governance/GACP_APPLICATIONS_WORKFLOW.md",
+      "personal/README.md",
+      "personal/authoritative/.gitkeep"
+    ],
+    "receipt_path": "evidence/gacp-applications-backend-receipt.json"
+  },
+  "validation": [
+    {
+      "name": "required-governance-reading",
+      "status": "PASS"
+    },
+    {
+      "name": "repository-identity-branch-lineage-and-upstream",
+      "status": "PASS"
+    },
+    {
+      "name": "protected-current-task-sha256",
+      "status": "PASS"
+    },
+    {
+      "name": "candidate-and-staged-scope",
+      "status": "PASS"
+    },
+    {
+      "name": "json-utf8-final-newline-and-diff-check",
+      "status": "PASS"
+    },
+    {
+      "name": "credential-secret-binary-and-large-file-scan",
+      "status": "PASS"
+    },
+    {
+      "name": "gacp-receipt-validation",
+      "status": "PASS"
+    },
+    {
+      "name": "normal-push-and-remote-ref-verification",
+      "status": "PASS"
+    }
+  ],
+  "publication": {
+    "target_branch": "agent/applications-governance-bootstrap-20260818",
+    "target_status": "published-and-verified",
+    "gacp_result_branch": "gacp/career-applications-backend-bootstrap-corrected-result-20260818",
+    "json_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Corrected_Result_2026-08-18.json",
+    "markdown_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Corrected_Result_2026-08-18.md",
+    "gacp_result_commit": "containing-commit"
+  },
+  "exceptions": [],
+  "limitations": [
+    "The bootstrap does not migrate or approve personal MEL, CPIL, CCA, or RGF instances.",
+    "The operation is not ready for real personal-artifact migration or the first governed application until owner acceptance."
+  ],
+  "exclusions_confirmed": {
+    "ckf_main_changed": false,
+    "gacp_main_changed": false,
+    "external_application_submitted": false,
+    "external_message_or_third_party_action": false,
+    "force_push_history_rewrite_branch_deletion_or_destructive_action": false
+  },
+  "next_gate": "ChatGPT independently retrieves and assesses the CKF branch and this durable GACP result, then presents the implementation for Blaine's acceptance. Owner acceptance is required before merge to CKF main, personal authority migration, or the first governed application."
+}
