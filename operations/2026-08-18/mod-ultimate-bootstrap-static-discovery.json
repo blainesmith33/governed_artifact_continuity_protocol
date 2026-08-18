@@ -103,5 +103,18 @@
   "result": {
     "receipt_path": "evidence/gacp-static-discovery-receipt.json",
     "summary_path": "docs/REFERENCE-INVENTORY.md"
-  }
+  },
+  "external_governed_inputs": [
+    {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "branch": "gacp/mod-ultimate-bootstrap-static-discovery-20260818",
+      "commit": "439feb53bd91231fbb5bbb5ecac642151ee6c3ed",
+      "path": "handoffs/chatgpt/2026-08-18/Mod_Ultimate_Bootstrap_Static_Discovery_Authorization_2026-08-18.json",
+      "role": "owner-authorized governed instruction",
+      "media_type": "application/json",
+      "bytes": 13216,
+      "sha256": "48eaf767967d71a6dd1e0d418f3740be58c6e4c14453205259169c98b6cc1613",
+      "approval_status": "approved"
+    }
+  ]
 }
