@@ -43,7 +43,6 @@
       "evidence/static-inspection-manifest.json"
     ],
     "excluded_paths": [
-      ".git",
       ".agents",
       ".codex",
       "src",
