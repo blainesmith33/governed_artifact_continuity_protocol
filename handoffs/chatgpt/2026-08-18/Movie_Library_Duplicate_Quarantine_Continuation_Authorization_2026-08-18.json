@@ -22,7 +22,7 @@
     "canonical_branch": "main",
     "expected_remote": "origin",
     "last_known_main_commit": "ef5d863482e5ad83cb9e132e8b4fd6e8defb0ccf",
-    "latest_commit_subject": "Require durable checkpointing for long-running analysis",
+    "latest_commit_subject": "Point movie library continuation to GACP quarantine handoff",
     "durable_completed_work": [
       "Repository scaffolding and read-only scan tooling were committed.",
       "The authoritative inventory was committed at dc5683d2ba3a2bf475151bf75bc5ddf6006cd3bb.",
@@ -33,13 +33,15 @@
       "Mandatory checkpoint/resume requirements were committed at ef5d863482e5ad83cb9e132e8b4fd6e8defb0ccf."
     ],
     "incomplete_or_stale_state": [
-      "coordination/CURRENT_TASK.md still describes TASK-0001 as ready and read-only and must be superseded by this handoff.",
+      "coordination/CURRENT_TASK.md was superseded on main at b3b033179e3bff56faf06c677d6365c6d3e52587 and now points to this GACP handoff.",
       "No final coordination/runs/TASK-0001-report.md is present on main.",
       "No durable exact-duplicate result artifacts are present on main.",
       "The checkpointed duplicate analyzer implementation and its interruption/resumption tests are not present on main.",
       "A prior machine-local byte-comparison run was interrupted after approximately 105 GB of reads; no uncommitted or ignored runtime state from that former checkout may be assumed to exist."
     ],
-    "resume_rule": "Trust current fetched Git evidence. Preserve usable committed inventory and identity results, revalidate them against the current media source, and repeat only missing, invalid, or changed work."
+    "resume_rule": "Trust current fetched Git evidence. Preserve usable committed inventory and identity results, revalidate them against the current media source, and repeat only missing, invalid, or changed work.",
+    "expected_current_main_commit": "b3b033179e3bff56faf06c677d6365c6d3e52587",
+    "prior_analysis_baseline": "ef5d863482e5ad83cb9e132e8b4fd6e8defb0ccf"
   },
   "runtime_bindings": {
     "target_repository_root": "runtime-repository-root",
@@ -151,7 +153,7 @@
     "Verify the GACP result branch and result artifact are published and retrievable."
   ],
   "stop_conditions": [
-    "The fetched target history is not a safe descendant of the expected durable state and cannot be reconciled without rewriting history.",
+    "The fetched target main is not at or a safe descendant of b3b033179e3bff56faf06c677d6365c6d3e52587 and cannot be reconciled without rewriting history.",
     "The configured media source is unavailable, not directly mounted, unreadable, or differs materially from the prior authoritative source without owner authorization.",
     "The owner-created quarantine root /run/media/deck/20_TB/media_library/Quarantine/ is unavailable, unreadable, unexpectedly structured, or not on the same filesystem as the source.",
     "A source file changed after analysis or does not match the manifest immediately before its move.",
