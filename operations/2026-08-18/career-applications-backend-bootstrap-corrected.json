@@ -1,0 +1,136 @@
+{
+  "protocol": "GACP",
+  "manifest_version": "1.0",
+  "operation_id": "career-applications-backend-bootstrap-corrected-20260818",
+  "created_at": "2026-08-18T23:15:57Z",
+  "source_environment": "ChatGPT governed handoff at GACP commit 2c5d361a9f9cfad3d2cd053bd2a5d2a6c909b3ef",
+  "destination": {
+    "project": "Applications using the Career Knowledge Framework",
+    "repository": "blainesmith33/career-knowledge-framework",
+    "local_path": "runtime-repository-root",
+    "remote": "origin",
+    "branch": "agent/applications-governance-bootstrap-20260818",
+    "upstream": "origin/agent/applications-governance-bootstrap-20260818"
+  },
+  "scope": {
+    "allowed_actions": [
+      "inspect",
+      "validate",
+      "generate",
+      "write",
+      "stage",
+      "commit",
+      "push"
+    ],
+    "allowed_paths": [
+      ".gitignore",
+      "AGENTS.md",
+      "README.md",
+      "coordination/CURRENT_TASK.md",
+      "coordination/PROMPT_RECEIPT.json",
+      "governance/GACP_APPLICATIONS_WORKFLOW.md",
+      "governance/APPLICATION_ARTIFACT_POLICY.md",
+      "evidence/applications-backend-bootstrap.json",
+      "evidence/gacp-applications-backend-receipt.json",
+      "personal/README.md",
+      "personal/authoritative/.gitkeep",
+      "applications/README.md",
+      "applications/active/.gitkeep",
+      "applications/archive/.gitkeep",
+      "applications/templates/application_record.template.md"
+    ],
+    "candidate_paths": [
+      ".gitignore",
+      "AGENTS.md",
+      "README.md",
+      "coordination/PROMPT_RECEIPT.json",
+      "governance/GACP_APPLICATIONS_WORKFLOW.md",
+      "governance/APPLICATION_ARTIFACT_POLICY.md",
+      "evidence/applications-backend-bootstrap.json",
+      "personal/README.md",
+      "personal/authoritative/.gitkeep",
+      "applications/README.md",
+      "applications/active/.gitkeep",
+      "applications/archive/.gitkeep",
+      "applications/templates/application_record.template.md"
+    ],
+    "excluded_paths": [
+      ".agents",
+      ".codex",
+      "docs",
+      "framework",
+      "schemas",
+      "templates",
+      "tools",
+      "examples"
+    ],
+    "base_commit": "1fa26b23086cdda05177b18c13350beabbd32364"
+  },
+  "execution": {
+    "commit_message": "Bootstrap governed Applications backend",
+    "receipt_commit_message": "Record governed Applications backend receipt",
+    "require_candidate_changes": true,
+    "ready_for_real_migration": false
+  },
+  "artifacts": [
+    {
+      "path": "coordination/CURRENT_TASK.md",
+      "role": "exact project-local pointer to the corrected owner-authorized GACP handoff",
+      "integration_mode": "exact-content",
+      "destination_path": "coordination/CURRENT_TASK.md",
+      "media_type": "text/markdown",
+      "bytes": 1311,
+      "sha256": "7d2c0c67be6035ea7ebb00bfcf7c56e7bd765a87cc349da67d958996e71c5aa4",
+      "approval_status": "approved",
+      "approval_reference": "GACP handoff commit 2c5d361a9f9cfad3d2cd053bd2a5d2a6c909b3ef and Blaine's explicit 2026-08-18 Applications backend authorization",
+      "dependencies": [
+        "GACP AGENTS.md",
+        "GACP_File_First_Governed_Handoff_Workflow.md",
+        "docs/GACP_Codex_Execution_Adapter.md",
+        "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Bootstrap_Authorization_2026-08-18.json"
+      ]
+    }
+  ],
+  "sensitivity": {
+    "classification": "private",
+    "public_repository": false,
+    "publication_authorized": true
+  },
+  "validation": {
+    "require_clean_tracked": true,
+    "allow_untracked_paths": [],
+    "protected_files": [
+      {
+        "path": "coordination/CURRENT_TASK.md",
+        "sha256": "7d2c0c67be6035ea7ebb00bfcf7c56e7bd765a87cc349da67d958996e71c5aa4"
+      }
+    ]
+  },
+  "authorization": {
+    "start_authorized": true,
+    "authorized_by": "owner",
+    "approval_reference": "Blaine's explicit ChatGPT instructions on 2026-08-18, preserved in GACP handoff commit 2c5d361a9f9cfad3d2cd053bd2a5d2a6c909b3ef",
+    "current_gate": "acceptance"
+  },
+  "result": {
+    "receipt_path": "evidence/gacp-applications-backend-receipt.json"
+  },
+  "external_governed_inputs": [
+    {
+      "repository": "blainesmith33/governed_artifact_continuity_protocol",
+      "branch": "gacp/career-applications-backend-bootstrap-corrected-20260818",
+      "commit": "2c5d361a9f9cfad3d2cd053bd2a5d2a6c909b3ef",
+      "path": "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Bootstrap_Authorization_2026-08-18.json",
+      "role": "corrected owner-authorized governed instruction",
+      "media_type": "application/json",
+      "bytes": 13380,
+      "sha256": "c59bf4323560abb7a7849944916c6a775cfd26c18f90b730567bd29009bf47dc",
+      "approval_status": "approved"
+    }
+  ],
+  "supersedes": {
+    "branch": "gacp/career-applications-backend-bootstrap-20260818",
+    "commit": "1caf96ed382776d093b116bbecc98ce1e5859e31",
+    "reason": "The earlier manifest used unsupported GACP 0.3.0 action names, a nonstandard gate, and an external handoff as a target-local artifact."
+  }
+}
