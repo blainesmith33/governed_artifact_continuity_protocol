@@ -1,0 +1,125 @@
+{
+  "protocol": "GACP",
+  "result_version": "1.0",
+  "operation_id": "career-applications-backend-main-integration-20260818",
+  "created_at": "2026-08-19T00:00:54Z",
+  "status": "PASS",
+  "authorization": {
+    "repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "branch": "gacp/career-applications-backend-main-integration-20260818",
+    "handoff_commit": "c6a52679b23f98480932e67685346cdd73550756",
+    "handoff_path": "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Main_Integration_Authorization_2026-08-18.json",
+    "handoff_bytes": 10251,
+    "handoff_sha256": "6371fe52c6491fbbaaba14197b172d289b1614943cf558f917cedfb4475764c5",
+    "manifest_commit": "ca5779f10897839c2ef98047f3b2acf4757e437e",
+    "manifest_path": "operations/2026-08-18/career-applications-backend-main-integration.json",
+    "manifest_sha256": "a5a01a1ef6004b8878441b83805af064870c344511e4917bedb912f2c481b9a5",
+    "handoff_integrity": "PASS",
+    "manifest_validation": "PASS"
+  },
+  "verified_preintegration": {
+    "ckf_repository": "blainesmith33/career-knowledge-framework",
+    "main_commit": "a8f0cfc0df5902364e53c73ead0240ae75e69001",
+    "working_branch": "agent/applications-governance-bootstrap-20260818",
+    "accepted_working_branch_commit": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3",
+    "main_is_ancestor": true,
+    "behind_main": 0,
+    "ahead_of_main": 5,
+    "worktree_and_index": "clean",
+    "closeout_result_commit": "1e78d3393f47037efabd95c7d99ef92d0e3f40b6",
+    "closeout_result_status": "PASS"
+  },
+  "acceptance_and_integration": {
+    "owner_acceptance": "ACCEPTED",
+    "chatgpt_final_corrected_state_review": "PASS",
+    "acceptance_implementation_commit": "0d911a332c4288288b3405b7e10af8c1c029f4b9",
+    "runner_receipt_commit": "6f1939c05cd2b743af83d7009ca1ce27bae3aba7",
+    "runner_receipt_path": "evidence/gacp-applications-backend-main-integration-receipt.json",
+    "final_origin_main_commit": "6f1939c05cd2b743af83d7009ca1ce27bae3aba7",
+    "final_local_main_commit": "6f1939c05cd2b743af83d7009ca1ce27bae3aba7",
+    "final_working_branch_commit": "6f1939c05cd2b743af83d7009ca1ce27bae3aba7",
+    "working_branch_main_equality": "PASS",
+    "integration_method": "normal non-force fast-forward only",
+    "changed_paths": [
+      "coordination/CURRENT_TASK.md",
+      "evidence/applications-backend-bootstrap.json",
+      "evidence/gacp-applications-backend-main-integration-receipt.json"
+    ],
+    "final_worktree_and_index": "clean"
+  },
+  "validation": [
+    {
+      "name": "governance-handoff-manifest-and-prior-result-reading",
+      "status": "PASS"
+    },
+    {
+      "name": "repository-identity-remote-commit-lineage-and-divergence",
+      "status": "PASS"
+    },
+    {
+      "name": "protected-agents-sha256",
+      "status": "PASS"
+    },
+    {
+      "name": "accepted-five-commit-diff-review",
+      "status": "PASS"
+    },
+    {
+      "name": "candidate-and-runner-receipt-scope",
+      "status": "PASS"
+    },
+    {
+      "name": "json-utf8-final-newline-markdown-and-diff-check",
+      "status": "PASS"
+    },
+    {
+      "name": "credential-secret-transcript-binary-large-file-unrelated-and-personal-content-scan",
+      "status": "PASS"
+    },
+    {
+      "name": "runner-receipt-validation",
+      "status": "PASS"
+    },
+    {
+      "name": "working-branch-normal-push-and-remote-verification",
+      "status": "PASS"
+    },
+    {
+      "name": "main-normal-fast-forward-and-local-remote-equality",
+      "status": "PASS"
+    }
+  ],
+  "publication": {
+    "ckf_working_branch": "published-and-verified",
+    "ckf_main": "fast-forwarded-and-verified",
+    "gacp_result_branch": "gacp/career-applications-backend-main-integration-result-20260818",
+    "json_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Main_Integration_Result_2026-08-18.json",
+    "markdown_path": "handoffs/codex/2026-08-18/Career_Applications_Backend_Main_Integration_Result_2026-08-18.md",
+    "gacp_result_commit": "containing-commit"
+  },
+  "gacp_main": {
+    "required_commit": "c9af9916ee1c9c409b1399e6aabab508a27cbaeb",
+    "verified_commit": "c9af9916ee1c9c409b1399e6aabab508a27cbaeb",
+    "unchanged": true
+  },
+  "exceptions": [],
+  "limitations": [
+    "The career artifact inventory and MEL-first accuracy audit remain unstarted and require separate owner authorization.",
+    "The deferred free and open-source self-service direction does not authorize a repository visibility change or public release.",
+    "GACP session-archive completeness was not assessed by this operation and remains unverified under the deferred archive-completeness control."
+  ],
+  "exclusions_confirmed": {
+    "gacp_main_changed": false,
+    "force_push_rebase_squash_merge_commit_or_history_rewrite": false,
+    "branch_deleted": false,
+    "artifact_inventory_or_mel_audit_started": false,
+    "personal_artifacts_changed_or_migrated": false,
+    "applications_created_or_modified": false,
+    "external_system_or_third_party_action": false,
+    "repository_visibility_changed": false,
+    "open_source_release_published": false,
+    "destructive_action": false,
+    "credential_secret_or_raw_transcript_published": false
+  },
+  "next_gate": "The Applications backend bootstrap phase is complete. Separate owner authorization is required to begin the career artifact inventory and MEL-first accuracy audit."
+}
