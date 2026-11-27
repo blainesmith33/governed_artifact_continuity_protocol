@@ -8,11 +8,27 @@ GACP defines how documents, specifications, decisions, policies, plans, template
 
 ## Project Status
 
-GACP is currently in the **conceptual and foundational stage**.
+GACP has progressed beyond the conceptual stage. The repository contains a **foundational governance model and a working first-generation operational implementation** for bounded, file-first handoffs between ChatGPT, Git/GitHub, and local Codex environments.
 
-Its purpose, boundaries, initial use case, lifecycle, major responsibilities, and relationship to adjacent systems have been defined. Its formal specifications, schemas, procedures, controls, validation tools, and automation have not yet been fully designed or implemented.
+The current implementation includes:
 
-This repository therefore represents the foundation of the protocol, not a completed production system.
+- Repository-level agent bootstrap and operating rules in `AGENTS.md`.
+- A documented file-first governed handoff workflow.
+- Machine-readable operation-manifest and result-receipt templates.
+- A dependency-free `bin/gacp` runner for manifest validation, repository preflight, scope and safety checks, exact staging, authorized commits, normal pushes, and verification.
+- A reversible `bin/gacp-codex-profile` adapter for bounded cross-repository Codex execution.
+- Automated tests for the runner, Git actions, and Codex profile adapter.
+- Historical handoffs, operation manifests, result receipts, and acceptance evidence.
+
+A cross-session, cross-repository execution acceptance run recorded **PASS** on 2026-08-08. It exercised two fresh Codex sessions, verified local and remote commits, confirmed a clean final working tree, and recorded zero routine manual approval prompts. This demonstrates that bounded routine work need not require a separate owner prompt for every command. It does **not** remove meaningful owner authorization gates or prove that every possible operation can run without intervention.
+
+GACP is **not yet a complete, production-ready continuity platform**. The repository does not demonstrate a finished project/repository registry, portfolio-wide artifact-completeness audit, automated ChatGPT conversation ingestion, session-pressure monitor, automatic Chat/Work/Codex routing, or a complete checkpoint lifecycle integrated with native Codex `/archive`.
+
+The later checkpoint-oriented direction discussed in the archived design conversations—compact current state, separate session history from project checkpoints, progressive disclosure of hot/warm/cold information, and lazy retrieval of raw transcripts—is a **design direction, not an implemented capability**. The existing manifest-driven operational kit remains the implemented baseline.
+
+One governance-document discrepancy remains visible: `AGENTS.md` identifies `GACP_File_First_Governed_Handoff_Workflow.md` as the owner-approved operating baseline, while that workflow's own document-control block still says “Proposed for owner review.” The approval status should be reconciled in the source document and governance record rather than silently inferred here.
+
+Accordingly, GACP is best described as **foundational governance plus a tested operational prototype, with the next continuity/checkpoint design and broader productionization still in progress**.
 
 ## Why GACP Exists
 
@@ -338,6 +354,18 @@ uses a workspace-based permission profile with a narrow GitHub allowlist, and ke
 permissions separate from owner authorization. Setup, verification, disablement, and fresh-session
 acceptance are documented in [docs/GACP_Codex_Execution_Adapter.md](docs/GACP_Codex_Execution_Adapter.md).
 
+The recorded acceptance evidence at
+[`evidence/2026-08-08/git-state-convergence-correction.json`](evidence/2026-08-08/git-state-convergence-correction.json)
+reports PASS for two fresh sessions. The test covered inspection, editing, validation, governed result
+generation, exact staging, commit, normal push, remote-ref verification, and an idempotent fresh-session
+rerun. Both the GACP repository and disposable target repository ended with local and remote commits
+aligned and clean working trees. The measured routine manual-prompt count was zero.
+
+This is evidence for that tested scenario, not a universal guarantee. The profile remains
+`on-request`; technical auto-review is bounded by the configured workspace and allowlist, while
+owner approval remains required for content acceptance, scope changes, exceptions, and actions not
+authorized by the operation manifest.
+
 Public operation manifests use `runtime-repository-root` instead of publishing machine-specific
 checkout paths. The runner resolves that token to the repository in which it is invoked and continues
 to verify repository, remote, branch, upstream, baseline, scope, and publication authority.
@@ -379,16 +407,32 @@ At the broader level, success means that important work is no longer dependent o
 
 ## Development Direction
 
-The immediate development priorities are:
+The next GACP work should build on the existing operational kit rather than repeat the completed
+communication proof or replace the runner without a demonstrated need.
 
-1. Define the formal protocol and governance boundary.
-2. Define artifact classifications and lifecycle state requirements.
-3. Establish project, repository, and expected-artifact registries.
-4. Create repository onboarding and environment-verification procedures.
-5. Define historical recovery and completeness-audit workflows.
-6. Establish provenance, integrity, exception, and evidence formats.
-7. Validate the protocol through existing repository recovery.
-8. Introduce automation only after the governed manual process is understood and repeatable.
+1. **Resolve governance metadata.** Reconcile the approval status/version of the file-first workflow
+   between its document-control block and `AGENTS.md`.
+2. **Define the checkpoint model.** Specify the minimum authoritative project checkpoint, its
+   lifecycle, ownership, update rules, and relationship to operation manifests and result receipts.
+3. **Separate history from current state.** Define how native Codex `/archive` session history is
+   referenced without making every future session reread the full transcript. Do not implement a
+   replacement for the native command.
+4. **Apply progressive disclosure.** Define compact hot state, selectively retrieved warm state, and
+   cold source archives. Raw transcripts remain provenance/evidence, not routine working context.
+5. **Reduce unnecessary model-mediated Git traffic.** Preserve the existing governed Git path where
+   it provides durable inter-agent communication, but avoid repeated full-document reads, duplicate
+   summaries, and large transcript/result transfers when a small checkpoint or reference is enough.
+6. **Validate on real work.** Use a bounded real operation to test checkpoint creation, closeout,
+   reconciliation, and fresh-session resumption. Record measured token/interaction savings rather
+   than assuming them.
+7. **Add registries and broader audits only when scoped.** Define the minimum project/repository
+   inventory and artifact-completeness functions GACP owns, while keeping general chat ingestion,
+   trusted-knowledge promotion, project planning, and system orchestration within their respective
+   systems.
+
+The checkpoint model, token/session monitoring, automatic work routing, and broader portfolio
+reconciliation remain planned or exploratory until corresponding tracked implementation and
+acceptance evidence exists.
 
 ## Summary
 
