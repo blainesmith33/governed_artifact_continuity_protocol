@@ -30,6 +30,10 @@ One governance-document discrepancy remains visible: `AGENTS.md` identifies `GAC
 
 Accordingly, GACP is best described as **foundational governance plus a tested operational prototype, with the next continuity/checkpoint design and broader productionization still in progress**.
 
+The December 9, 2026 [artifact reconciliation](docs/GACP_Artifact_Reconciliation_2026-12-09.md) restored the original operational-kit merge receipt with an identical Git blob hash, recorded two unavailable historical v0.1 manifests as recovery exceptions, and preserved 27 outstanding development candidates. These candidates are not lost completed files or newly authorized tasks. The reconciliation was a targeted manual review, not proof of automated or exhaustive archive completeness.
+
+See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the current baseline, limitations and next priorities.
+
 ## Why GACP Exists
 
 Substantial project work can be produced during AI-assisted conversations without ever becoming part of the durable project record.
@@ -294,13 +298,17 @@ KGI governs broader knowledge infrastructure, stewardship, validation, and respo
 
 GACP supports KGI by keeping approved knowledge artifacts traceable and available across the environments in which they are created and maintained.
 
+### Chat Intelligence and Continuity System (CICS)
+
+CICS addresses conversation intelligence and contextual retrieval. GACP governs the authority, integrity, placement and preservation of resulting project artifacts and checkpoints; it does not replace general conversation indexing or retrieval. Portfolio planning, infrastructure and distributed orchestration likewise remain with their owning systems.
+
 ### Governed Project Repositories
 
 Each governed project retains its own documentation. GACP records how repositories are onboarded, verified, audited, and synchronized; it does not replace them.
 
 ## Initial Real-World Validation
 
-GACP's first implementation will be the governed recovery and documentation of existing project repositories.
+Governed recovery and documentation of existing project repositories is an initial real-world validation objective. The bounded operational kit has already been implemented and historically tested; broader portfolio recovery and registry-based auditing remain incomplete.
 
 The initial effort is intended to:
 
@@ -366,6 +374,8 @@ This is evidence for that tested scenario, not a universal guarantee. The profil
 owner approval remains required for content acceptance, scope changes, exceptions, and actions not
 authorized by the operation manifest.
 
+In the demonstrated controller-managed workflow, fresh Codex sessions edit and validate authorized candidate files while Git metadata remains protected. A trusted host controller independently checks candidate scope and invokes the GACP runner for exact staging, commits, normal pushes and remote-ref verification. A second fresh session verifies convergence and idempotence. This separates technical execution capability from owner authority.
+
 Public operation manifests use `runtime-repository-root` instead of publishing machine-specific
 checkout paths. The runner resolves that token to the repository in which it is invoked and continues
 to verify repository, remote, branch, upstream, baseline, scope, and publication authority.
@@ -429,6 +439,8 @@ communication proof or replace the runner without a demonstrated need.
    inventory and artifact-completeness functions GACP owns, while keeping general chat ingestion,
    trusted-knowledge promotion, project planning, and system orchestration within their respective
    systems.
+
+The remaining work can be grouped into governance reconciliation, checkpoint-oriented continuity, session archive completeness, formal record contracts, and registry/artifact completeness. Revalidate the existing unit tests and live Codex compatibility before relying on the baseline for new operational phases. Archive completeness must be implemented and proven under AGENTS.md before it is claimed enforced; local archival and public transcript publication are separate decisions.
 
 The checkpoint model, token/session monitoring, automatic work routing, and broader portfolio
 reconciliation remain planned or exploratory until corresponding tracked implementation and
